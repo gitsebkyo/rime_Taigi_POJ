@@ -1,0 +1,16 @@
+# Rime schema
+# encoding: utf-8
+# 只給 taigi_poj 的「` 外語→POJ 反查」編譯字典用，不必加進方案選單
+schema:
+  schema_id: taigi_goalaigi_eng
+  name: 外語→POJ
+  version: "1.0"
+engine:
+  processors: [ speller, express_editor ]
+  segmentors: [ abc_segmentor ]
+  translators: [ table_translator ]
+speller:
+  alphabet: 'abcdefghijklmnopqrstuvwxyz'
+translator:
+  dictionary: taigi_goalaigi_eng
+  enable_sentence: false

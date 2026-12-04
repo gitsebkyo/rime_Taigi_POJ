@@ -4,28 +4,44 @@
 schema:
   schema_id: taigi_poj
   name: Pe̍h-ōe-jī
-  version: "2.6"
+  version: "3.7"
   description: Tâi-oan Pe̍h-ōe-jī
   author:
     - Ngô͘ Hê-bí <ngoohebi@gmail.com>
     - William Pan <wpan@berkeley.edu>
     - Sebastian Kyo <>
+  dependencies:
+    - iridium_bpmf      # ~注音反查用你的銥注音詞庫與鍵盤
+    - taigi_poj_extra   # 俗諺＋整詞首字母（3.3 合成一份）
+    - taigi_goalaigi_eng  # ` 外語→POJ 反查
 
 switches:
   - name: ascii_mode
     states: [ "POJ", "En" ]
     reset: 0
+  - name: hanji_output        # 輸出切換：POJ (漢字) ↔ 漢字 (POJ)，Ctrl+Shift+H
+    states: [ "POJ", "漢字" ]
   - name: poj_cap
     states: [ "abc", "Abc" ]
     reset: 0
   - name: poj_upper
     states: [ "abc", "ABC" ]
     reset: 0
+
+ascii_composer:
+  good_old_caps_lock: true
+  switch_key:
+    Caps_Lock: clear
+    Control_L: noop
+    Control_R: noop
+    Eisu_toggle: clear
+    Shift_L: noop
+    Shift_R: noop
     
 engine:
   processors:
     - ascii_composer
-    - recognizer
+    - recognizer        # 認得 ~ 開頭的注音反查
     - key_binder
     - speller
     - navigator
@@ -35,24 +51,37 @@ engine:
   segmentors:
     - ascii_segmentor
     - matcher
+    - affix_segmentor@goalaigi_eng   # ` 開頭：外語→POJ 反查
     - abc_segmentor
     - punct_segmentor
     - fallback_segmentor
   translators:
     - punct_translator
-    - script_translator 
+    - script_translator
+    - lua_translator@*taigi_poj_abbr   # 3.7：簡拼／混打用語料挑整句（gbk → góa beh khì）
+    - table_translator@extra      # 俗諺首字母（aatl）＋整詞首字母（chp → chia̍h-pá）
+    - reverse_lookup_translator   # ~注音反查
+    - table_translator@goalaigi_eng   # ` 外語→POJ 反查（download → táng-ló͘）
   filters:
+    - lua_filter@*taigi_poj_bpmf    # 反查結果：華語詞 → POJ
+    - lua_filter@*taigi_poj_wildcard   # 3.3 萬用字元：? 以外的字母要照你打的
+    - lua_filter@*taigi_poj_filter  # 句子分詞補空格、簡拼句降位、註解改調符
     - uniquifier
-    - lua_filter@poj_case_filter
+    - lua_filter@*taigi_poj_case      # 大小寫切換（3.3 起從 rime.lua 搬進 lua/）
 
 # 核心 Translator 配置
 translator:
   dictionary: taigi_poj            
-  enable_user_dict: false          
-  enable_sentence: false           
-  strict_spelling: true
-  spelling_hints: 8
+  enable_user_dict: true    # 記住你選過的詞與句子，連打越用越準（不想要可改回 false）
+  enable_encoder: false     # 不自動造新詞，只記選過的
+  enable_sentence: true     # 整句連打：一次打一整句再選
+  enable_completion: false
+  strict_spelling: false    # 3.0：讓簡拼的單字也能進整句（混打 goab → góa be̍h）
+  spelling_hints: 120       # 給 taigi_poj_filter 用來分詞；畫面上的數字碼會被換成調符
   preedit_format:
+    # 3.5.5：組字區把 oo 顯示成 o͘（原本只會顯示成 óo、oō 這種）。先換成 o͘，再把聲調數字移到 ͘ 前面，後面的規則就會把調號標在 o 上
+    - 'xform ([oO])[oO] $1͘'
+    - 'xform ([oO])͘(h?)(nn)?([1-9]) $1$4͘$2$3'
     - 'xform ([oO])([aA][inhtINHT])([1-9]) $1$2$3'
     - 'xform ([oO])([eE][hH])([1-9]) $1$2$3'
     - 'xform ([oO][aA])([iI])([1-9]) $1$2$3'
@@ -60,7 +89,7 @@ translator:
     - 'xform ([eE])([aiuAIU])([1-9]) $1$3$2'
     - 'xform ([aA])([iuIU])([1-9]) $1$3$2'
     - 'xform ([uU])([iI])([1-9]) $1$3$2'
-    - 'xform ([iI])([uU])([1-9]) $2$3$1'
+    # （原本這裡有一條 iu 規則會把 chhiu7 顯示成 chhūi、niu5 顯示成 nûi，已刪除；交給下面的通用規則處理）
     - 'xform ([aeiouAEIOUmnMN])(r?m?n*h?g?p?t?k?)([1-9]) $1$3$2'
     - 'xform ([aeioumnAEIOUMN])1 $1'
     - 'xform (ng|NG)1 $1'
@@ -126,6 +155,55 @@ translator:
     - 'xform m7 m̄'
     - 'xform m8 m̍'
 
+# --- 俗諺＋整詞首字母（3.3 起合成 taigi_poj_extra 一份字典）---
+# 俗諺：打每個字的首字母（aatl → Ah-á thiaⁿ lûi.），永遠排最前面
+# 整詞首字母：每個音節打聲母，kh／chh 算一個（chp → chia̍h-pá），排在全拼候選後面、逐音節簡拼前面
+extra:
+  dictionary: taigi_poj_extra
+  enable_sentence: false
+  enable_completion: false
+  enable_user_dict: false
+  initial_quality: -0.5
+
+# --- 外語→POJ 反查 ---
+# 打 ` 再打英文原文或日文羅馬拼音，' 結束。例：`download → táng-ló͘，`banana → ba-ná-nah／バナナ
+# 日文羅馬拼音用 Hepburn，長音省略（ラーメン → ramen），促音重複子音（ラッパ → rappa）
+goalaigi_eng:
+  tag: goalaigi_eng
+  dictionary: taigi_goalaigi_eng
+  prefix: "`"
+  suffix: "'"
+  tips: "〔外語→POJ〕"
+  enable_sentence: false
+  enable_completion: true
+  enable_user_dict: false
+  preedit_format:
+    - 'xform/^`//'
+
+# --- 注音反查 ---
+# 打 ~ 開始，用銥注音（大千）鍵位打華語，可省略聲調；' 結束反查。
+# 例：~2u04su3 → ㄉㄧㄢˋㄋㄠˇ → 候選「tiān-náu　電腦」
+reverse_lookup:
+  dictionary: iridium_bpmf_ext
+  prism: iridium_bpmf
+  prefix: "~"
+  suffix: "'"
+  tips: "〔注音→POJ〕"
+  preedit_format:
+    - 'xform|^~||'
+    - "xlit|1qaz2wsxedcrfv5tgbyhnujm8ik,9ol.0p;/- 6347|ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙㄧㄨㄩㄚㄛㄜㄝㄞㄟㄠㄡㄢㄣㄤㄥㄦˉˊˇˋ˙|"
+
+recognizer:
+  patterns:
+    reverse_lookup: "^~[-1qaz2wsxedcrfv5tgbyhnujm8ik,9ol.0p;/6347]*'?$"
+    goalaigi_eng: "^`[a-z]*'?$"
+
+taigi_poj_filter:
+  show_code: false               # true：註解後面再附上 a1 bo2 這種數字碼
+  option_name: hanji_output      # 漢字／POJ 輸出切換用的開關名稱
+  max_hanji: 4                   # 漢字模式：一個 POJ 詞最多展開幾個同音漢字
+  demote_abbrev_sentence: false  # 首字母打錯時，硬拼出來的句子不排第一
+
 # --- 基礎配置 (保持原本設定) ---
 
 menu:
@@ -133,26 +211,69 @@ menu:
   alternative_select_labels: [ ⇧1, ⇧2, ⇧3, ⇧4, ⇧5, ⇧6, ⇧7, ⇧8, ⇧9 ]
 
 speller:
-  alphabet: 'abceghijklmnoprstuABCEGHIJKLMNOPRSTU123456789-'
-  delimiter: " -"
+  # 補上 POJ 用不到的 d f q v w x y z：打錯時留在組字區（沒有候選、可退格），
+  # 不會像以前那樣把第一個候選連同錯字一起送出去。
+  alphabet: 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890-?'
+  # 3.3：? 和 0 只能接在字母後面（不在組字時照樣是標點／數字）
+  initials: 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'
+  delimiter: " -'"     # 3.2：' 也能手動切音節（跟 - 一樣）
   algebra:
+    # 大寫首字沿用小寫詞庫的拼寫碼
+    - derive/^a/A/
+    - derive/^b/B/
+    - derive/^c/C/
+    - derive/^e/E/
+    - derive/^g/G/
+    - derive/^h/H/
+    - derive/^i/I/
+    - derive/^j/J/
+    - derive/^k/K/
+    - derive/^l/L/
+    - derive/^m/M/
+    - derive/^n/N/
+    - derive/^o/O/
+    - derive/^p/P/
+    - derive/^r/R/
+    - derive/^s/S/
+    - derive/^t/T/
+    - derive/^u/U/
+    # 3.3：? 是任何一個音節的簡拼（萬用字元）
+    - abbrev/^[a-z]+[1-9]$/?/
+    # 3.3：0＝任意調（跟不打調一樣，給習慣教育部輸入法的人用）
+    - derive/^([A-Za-z]+)[1-9]$/${1}0/
     # 聲調過濾與無聲調全拼 (保持在最前)
-    - derive/^([abceghijklmnoprstuABCEGHIJKLMNOPRSTU]).+([1-9])$/$1$2/
+    - abbrev/^([abceghijklmnoprstuABCEGHIJKLMNOPRSTU]).+([1-9])$/$1$2/   # 聲母+調（k3）：原本是 derive，改成 abbrev 降權
     - derive/^([abceghijklmnoprstuABCEGHIJKLMNOPRSTU]+)[1-9]$/$1/ 
     # 優先處理「多字母聲母」的簡拼
-    - derive/^((chh|Chh|CHH|ch|Ch|CH|th|Th|TH|ph|Ph|PH|kh|Kh|KH|ng|Ng|NG)).+$/$1/
+    # 原本是 derive，等於把 kh 當完整音節，連打 goabehkhi 會切成 kh+i；改成 abbrev
+    - abbrev/^((chh|Chh|CHH|ch|Ch|CH|th|Th|TH|ph|Ph|PH|kh|Kh|KH|ng|Ng|NG)).+$/$1/
     # 針對 1、4 聲的特殊縮寫
     - abbrev/^([abceghijklmnoprstuABCEGHIJKLMNOPRSTU]).+[14]$/$1/
     # 處理「單字母聲母」的簡拼
     - abbrev/^([abceghijklmnoprstuABCEGHIJKLMNOPRSTU]).+$/$1/
-    # 雙字、三字詞首字母連打
-    - abbrev/^([a-zA-Z]).+ ([a-zA-Z]).+$/$1$2/
-    - abbrev/^([a-zA-Z]).+ ([a-zA-Z]).+ ([a-zA-Z]).+$/$1$2$3/
+    # 3.2：臺羅拼法也打得進去，輸出仍是 POJ（ts→ch、tsh→chh、ua→oa、ue→oe、ing→eng、ik→ek）
+    # 放在簡拼規則後面，只給全拼用，不影響簡拼
+    - derive/^ch/ts/
+    - derive/^Ch/Ts/
+    - derive/^CH/TS/
+    - derive/oa/ua/
+    - derive/OA/UA/
+    - derive/oe/ue/
+    - derive/OE/UE/
+    - derive/eng([1-9]?)$/ing$1/
+    - derive/ENG([1-9]?)$/ING$1/
+    - derive/ek([1-9]?)$/ik$1/
+    - derive/EK([1-9]?)$/IK$1/
+    # （原本的「雙字、三字詞首字母」兩條規則已移除：拼寫運算只作用在單一音節上，
+    #   那兩條永遠不會成立；多字詞首字母本來就靠上面每個音節的簡拼完成。）
 
 key_binder:
   import_preset: default
   bindings:
     - { accept: Return, send: Shift+Return, when: composing }
+    # 預設 - 在有選單時是「上一頁」，所以打不進去；改回當成手動切音節用（例：goa-beh）
+    - { when: has_menu, accept: minus, send: minus }
+    - { when: composing, accept: apostrophe, send: apostrophe }   # 3.2：' 手動切音節
     - { accept: 1, send: 1, when: composing }
     - { accept: 2, send: 2, when: composing }
     - { accept: 3, send: 3, when: composing }
@@ -162,6 +283,7 @@ key_binder:
     - { accept: 7, send: 7, when: composing }
     - { accept: 8, send: 8, when: composing }
     - { accept: 9, send: 9, when: composing }
+    - { accept: 0, send: 0, when: composing }
     - { when: has_menu, accept: Shift+exclam,      send: Control+1 }
     - { when: has_menu, accept: Shift+at,          send: Control+2 }
     - { when: has_menu, accept: Shift+numbersign,  send: Control+3 }
@@ -175,5 +297,10 @@ key_binder:
     - { accept: Shift+Tab, send: Page_Up, when: composing }
     - { accept: bracketright, send: Page_Down, when: composing }
     - { accept: bracketleft, send: Page_Up, when: composing }
+    # 鼠鬚管按 Ctrl+Shift+字母 時送出的是小寫字母碼，大小寫兩種都綁才保險
     - { accept: "Control+Shift+Z", toggle: poj_cap, when: always }
+    - { accept: "Control+Shift+z", toggle: poj_cap, when: always }
     - { accept: "Control+Shift+X", toggle: poj_upper, when: always }
+    - { accept: "Control+Shift+x", toggle: poj_upper, when: always }
+    - { accept: "Control+Shift+H", toggle: hanji_output, when: always }
+    - { accept: "Control+Shift+h", toggle: hanji_output, when: always }

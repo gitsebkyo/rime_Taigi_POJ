@@ -1,0 +1,31 @@
+patch:
+  # --- 介面佈局設定 ---
+  style/horizontal: true                # 橫向顯示
+  style/text_orientation: horizontal    # 文字方向
+  style/inline_preedit: true            # 在輸入框內預覽拼音
+  # 3.5.6：PingFangSC 沒有 U+0358（o͘ 的點），改用有這個字符的粉圓，PingFangSC 當後備
+  style/font_face: 'Huninn, PingFangSC'          # 主要字體
+  style/comment_font_face: 'Huninn, PingFangSC'  # 備註字體
+  style/label_font_face: 'PingFangSC'            # 編號字體
+  style/font_point: 16                  # 候選字大小
+  style/label_font_point: 12            # 編號 (1,2,3) 大小
+  style/comment_font_point: 14          # 備註 (POJ/漢字) 大小
+  style/comment_spacing: 10             # 候選字與備註之間的間距
+  style/max_width: 1000                 # 關鍵：放寬視窗最大寬度，防止備註被切斷
+  style/color_scheme: macos_light       # 使用下方自定義配色
+
+  # --- 配色方案設定 ---
+  preset_color_schemes/macos_light:
+    name: "Mac仿原生亮色/macos_light"
+    back_color: 0xFFFFFF
+    border_color: 0xFFFFFF
+    text_color: 0x424242
+    hilited_back_color: 0xD75A00        # 選中項背景色
+    hilited_candidate_text_color: 0xFFFFFF
+    candidate_text_color: 0x3c3c3c
+    comment_text_color: 0x4B4B4B         # 備註顏色
+    label_color: 0x999999
+    corner_radius: 5
+    hilited_corner_radius: 5
+    border_height: 4
+    border_width: 4
