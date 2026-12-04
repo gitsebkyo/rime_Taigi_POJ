@@ -1,0 +1,16 @@
+# Rime schema
+# encoding: utf-8
+# 只給 taigi_poj 的俗諺與整詞首字母編譯字典用，不必加進方案選單
+schema:
+  schema_id: taigi_poj_extra
+  name: Pe̍h-ōe-jī 俗諺＋首字母
+  version: "3.3"
+engine:
+  processors: [ speller, express_editor ]
+  segmentors: [ abc_segmentor ]
+  translators: [ table_translator ]
+speller:
+  alphabet: 'abcdefghijklmnopqrstuvwxyz'
+translator:
+  dictionary: taigi_poj_extra
+  enable_sentence: false

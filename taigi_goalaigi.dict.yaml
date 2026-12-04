@@ -1,0 +1,1548 @@
+# Rime dictionary
+# encoding: utf-8
+# 外來語詞典（taigi_goalaigi part2 整理）
+# 日文來源：日文寫法＋POJ；台語漢字來源：台語漢字＋POJ；另附 POJ 全羅寫法。
+# 碼的規則與 taigi_poj 主字典相同（數字聲調，o͘→oo，ⁿ→nn）。主字典已有的同字同碼不重收。
+
+---
+name: taigi_goalaigi
+version: "1.0"
+sort: by_weight
+use_preset_vocabulary: false
+...
+
+桜	sa1 khu2 lah4	5000
+sa-khú-lah	sa1 khu2 lah4	4000
+ツツジ	chhu1 chhu2 jih4	5000
+chhu-chhú-jih	chhu1 chhu2 jih4	4000
+バラ	ba2 lah4	5000
+bá-lah	ba2 lah4	4000
+玫瑰	mui5 kui1	5000
+mûi-kui	mui5 kui1	4000
+チューリップ	chiu9 lip4 puh4	5000
+chiŭ-lip-puh	chiu9 lip4 puh4	4000
+檜	hi1 noo2 khih4	5000
+hi-nó͘-khih	hi1 noo2 khih4	4000
+紅檜	be1 ni2 hih4	5000
+be-ní-hih	be1 ni2 hih4	4000
+ベニヒ	be1 ni2 hih4	5000
+杉	su2 gih4	5000
+sú-gih	su2 gih4	4000
+モミジ	moo1 mi2 jih4	5000
+mo͘-mí-jih	moo1 mi2 jih4	4000
+楓仔葉	png1 a2 hioh8	5000
+png-á-hio̍h	png1 a2 hioh8	4000
+ユリ	iu2 lih4	5000
+iú-lih	iu2 lih4	4000
+コアラ	khoo1 a2 lah4	5000
+kho͘-á-lah	khoo1 a2 lah4	4000
+カンガルー	khang9 ga2 luh4	5000
+khăng-gá-luh	khang9 ga2 luh4	4000
+袋仔鼠	te7 a2 chhu2	5000
+tē-á-chhú	te7 a2 chhu2	4000
+パンダ	phan3 tah4	5000
+phàn-tah	phan3 tah4	4000
+貓熊	niau1 him5	5000
+niau-hîm	niau1 him5	4000
+レグホン	le1 gu2 hong2	5000
+le-gú-hóng	le1 gu2 hong2	4000
+鷗	kha1 moo2 meh4	5000
+kha-mó͘-meh	kha1 moo2 meh4	4000
+桜んぼ	sa1 khu2 lam3 booh4	5000
+sa-khú-làm-bo͘h	sa1 khu2 lam3 booh4	4000
+銀杏	gin9 nang2	5000
+gĭn-náng	gin9 nang2	4000
+林檎	leng3 gooh4	5000
+lèng-go͘h	leng3 gooh4	4000
+蓬果	phong5 ko2	5000
+桃	moo2 mooh4	5000
+mó͘-mo͘h	moo2 mooh4	4000
+桃子	tho5 a2	5000
+檸檬	le1 bong2	5000
+トマト	thoo1 ma2 tooh4	5000
+tho͘-má-to͘h	thoo1 ma2 tooh4	4000
+イチゴ	i1 chi2 gooh4	5000
+i-chí-go͘h	i1 chi2 gooh4	4000
+ピーマン	phi9 mang2	5000
+phĭ-máng	phi9 mang2	4000
+時計草	thoo1 ke3 sooh4	5000
+tho͘-kè-so͘h	thoo1 ke3 sooh4	4000
+キウイ	khiu3 uih4	5000
+khiù-uih	khiu3 uih4	4000
+猴桃仔	kau5 tho5 a2	5000
+バナナ	ba1 na2 nah4	5000
+ba-ná-nah	ba1 na2 nah4	4000
+パパイア	pha1 phai3 iah4	5000
+pha-phài-iah	pha1 phai3 iah4	4000
+オレンジ	oo1 len3 jih4	5000
+o͘-lèn-jih	oo1 len3 jih4	4000
+メロン	me1 long2	5000
+人参	nin9 jin2	5000
+nĭn-jín	nin9 jin2	4000
+椰子	ia2 sih4	5000
+iá-sih	ia2 sih4	4000
+胡瓜	khiu3 lih4	5000
+khiù-lih	khiu3 lih4	4000
+玉葱	tha1 ma2 ne2 kih4	5000
+tha-má-né-kih	tha1 ma2 ne2 kih4	4000
+アスパラ	a1 su2 pha2 lah4	5000
+a-sú-phá-lah	a1 su2 pha2 lah4	4000
+オクラ	oo1 khu2 lah4	5000
+o͘-khú-lah	oo1 khu2 lah4	4000
+のり	noo2 lih4	5000
+nó͘-lih	noo2 lih4	4000
+昆布	khom3 buh4	5000
+khòm-buh	khom3 buh4	4000
+若布	oa1 kha2 meh4	5000
+oa-khá-meh	oa1 kha2 meh4	4000
+ラーメン	la9 men2	5000
+lă-mén	la9 men2	4000
+拉麵	la1 mi7	5000
+la-mī	la1 mi7	4000
+魚介	gioo1 kai2	5000
+gio-kái	gio1 kai2	4000
+寿司	su2 sih4	5000
+sú-sih	su2 sih4	4000
+握り寿司	ni1 gi2 lih4	5000
+ni-gí-lih	ni1 gi2 lih4	4000
+稲荷寿司	i1 na2 lih4	5000
+i-ná-lih	i1 na2 lih4	4000
+ちらし寿司	chhi1 la2 sih4	5000
+chhi-lá-sih	chhi1 la2 sih4	4000
+手巻き	the1 ma2 khih4	5000
+the-má-khih	the1 ma2 khih4	4000
+刺身	sa1 si2 mih4	5000
+海老	e2 bih4	5000
+é-bih	e2 bih4	4000
+蝦仔	he1 a2	5000
+he-á	he1 a2	4000
+茶碗蒸し	chhia1 oam2 mu2 sih4	5000
+chhia-oám-mú-sih	chhia1 oam2 mu2 sih4	4000
+蒲鉾	kha1 ma2 boo2 kooh4	5000
+kha-má-bó͘-ko͘h	kha1 ma2 boo2 kooh4	4000
+トロ	thoo2 looh4	5000
+thó͘-lo͘h	thoo2 looh4	4000
+赤身	a1 kha2 mih4	5000
+a-khá-mih	a1 kha2 mih4	4000
+山葵	oa1 sa2 bih4	5000
+マスタード	ma1 su2 ta3 looh4	5000
+ma-sú-tà-lo͘h	ma1 su2 ta3 looh4	4000
+蕎麦	soo2 bah4	5000
+só͘-bah	soo2 bah4	4000
+蛸	tha2 khooh4	5000
+thá-kho͘h	tha2 khooh4	4000
+海胆	u2 nih4	5000
+ú-nih	u2 nih4	4000
+しゃぶしゃぶ	sia1 bu2 sia2 buh4	5000
+sia-bú-siá-buh	sia1 bu2 sia2 buh4	4000
+鋤焼き	su1 khi2 ia2 khih4	5000
+su-khí-iá-khih	su1 khi2 ia2 khih4	4000
+焼き鳥	ia1 khi2 thoo2 lih4	5000
+ia-khí-thó͘-lih	ia1 khi2 thoo2 lih4	4000
+ロース	loo3 suh4	5000
+lò͘-suh	loo3 suh4	4000
+ヒレ	hi2 leh4	5000
+hí-leh	hi2 leh4	4000
+牛蒡	goo1 boo2	5000
+go͘-bó͘	goo1 boo2	4000
+ケチャップ	ke1 chiap4 puh4	5000
+ke-chiap-puh	ke1 chiap4 puh4	4000
+味醂	mi1 lin2	5000
+mi-lín	mi1 lin2	4000
+鉄板焼	thep8 pang2 ia2 khih4	5000
+the̍p-páng-iá-khih	thep8 pang2 ia2 khih4	4000
+アイスクリーム	ai9 su2 khu2 li3 muh4	5000
+ăi-sú-khú-lì-muh	ai9 su2 khu2 li3 muh4	4000
+霜糕	sng1 ko1	5000
+チョコレート	chhio1 khoo2 le3 tooh4	5000
+chhio-khó͘-lè-to͘h	chhio1 khoo2 le3 tooh4	4000
+カラメル	kha1 la2 me2 luh4	5000
+kha-lá-mé-luh	kha1 la2 me2 luh4	4000
+キャラメル	khia1 la2 me2 luh4	5000
+khia-lá-mé-luh	khia1 la2 me2 luh4	4000
+パンケーキ	phang9 khe3 khih4	5000
+phăng-khè-khih	phang9 khe3 khih4	4000
+ワッフル	oak8 hu2 luh4	5000
+oa̍k-hú-luh	oak8 hu2 luh4	4000
+クレープ	khu1 le3 puh4	5000
+khu-lè-puh	khu1 le3 puh4	4000
+アップルパイ	ap8 phu2 lu2 phai2	5000
+a̍p-phú-lú-phái	ap8 phu2 lu2 phai2	4000
+ストロベリーパイ	su1 too2 loo2 be2 li2 phai2	5000
+su-tó͘-ló͘-bé-lí-phái	su1 too2 loo2 be2 li2 phai2	4000
+カステラ	ka1 su2 te2 lah4	5000
+ka-sú-té-lah	ka1 su2 te2 lah4	4000
+ケーキ	khe3 khih4	5000
+khè-khih	khe3 khih4	4000
+ティラミス	thi1 la2 mi2 suh4	5000
+thi-lá-mí-suh	thi1 la2 mi2 suh4	4000
+ムース	mu3 suh4	5000
+mù-suh	mu3 suh4	4000
+モンブラン	mom1 bu2 lang2	5000
+mom-bú-láng	mom1 bu2 lang2	4000
+プリン	phu1 lin2	5000
+phu-lín	phu1 lin2	4000
+マカロン	ma1 kha2 long2	5000
+ma-khá-lóng	ma1 kha2 long2	4000
+フィンガー	hu1 leng3 gah4	5000
+hu-lèng-gah	hu1 leng3 gah4	4000
+ドーナツ	too9 na2 chuh4	5000
+tŏ͘-ná-chuh	too9 na2 chuh4	4000
+甜摳仔	tinn5 khoo2 a2	5000
+tîⁿ-khó͘-á	tinn5 khoo2 a2	4000
+ココア	khoo1 khoo2 ah4	5000
+サンドイッチ	san9 loo2 it4 chih4	5000
+săn-ló͘-it-chih	san9 loo2 it4 chih4	4000
+バター	ba2 tah4	5000
+マーガリン	ma9 ga2 lin2	5000
+mă-gá-lín	ma9 ga2 lin2	4000
+カスタード	kha1 su2 ta3 looh4	5000
+kha-sú-tà-lo͘h	kha1 su2 ta3 looh4	4000
+クリーム	khu1 li3 muh4	5000
+khu-lì-muh	khu1 li3 muh4	4000
+チュークリーム	chhiu9 khu2 li3 muh4	5000
+chhiŭ-khú-lì-muh	chhiu9 khu2 li3 muh4	4000
+沙琪瑪	sa2 chhi9 ma3	5000
+sá-chhĭ-mà	sa2 chhi9 ma3	4000
+マヨネーズ	ma1 ioo2 ne3 juh4	5000
+ma-ió-nè-juh	ma1 io2 ne3 juh4	4000
+サラダ	sa1 la2 tah4	5000
+sa-lá-tah	sa1 la2 tah4	4000
+蒟蒻	khon9 nia2 khuh4	5000
+khŏn-niá-khuh	khon9 nia2 khuh4	4000
+オリーブ	oo1 li3 buh4	5000
+o͘-lì-buh	oo1 li3 buh4	4000
+ゼリー	je2 lih4	5000
+jé-lih	je2 lih4	4000
+オム	oo2 muh4	5000
+ó͘-muh	oo2 muh4	4000
+チーズ	chhi3 juh4	5000
+chhì-juh	chhi3 juh4	4000
+ハム	ha2 muh4	5000
+há-muh	ha2 muh4	4000
+パン	phang2	5000
+煎餅	sem9 be2	5000
+sĕm-bé	sem9 be2	4000
+おでん	oo1 len2	5000
+o͘-lén	oo1 len2	4000
+豚カツ	tong9 kha2 chuh4	5000
+tŏng-khá-chuh	tong9 kha2 chuh4	4000
+ステーキ	su1 te3 khih4	5000
+su-tè-khih	su1 te3 khih4	4000
+味噌	mi2 sooh4	5000
+mí-so͘h	mi2 sooh4	4000
+餃子	kioo3 jah4	5000
+kiò-jah	kio3 jah4	4000
+餃煎	kiau2 chian1	5000
+kiáu-chian	kiau2 chian1	4000
+丼	tom9 bu2 lih4	5000
+tŏm-bú-lih	tom9 bu2 lih4	4000
+カツ丼	kha1 chhu2 long2	5000
+kha-chhú-lóng	kha1 chhu2 long2	4000
+親子丼	oo1 ia2 koo2 long2	5000
+o͘-iá-kó͘-lóng	oo1 ia2 koo2 long2	4000
+牛丼	giu9 tong2	5000
+giŭ-tóng	giu9 tong2	4000
+オムライス	oo1 mu2 lai3 suh4	5000
+o͘-mú-lài-suh	oo1 mu2 lai3 suh4	4000
+天ぷら	them9 pu2 lah4	5000
+thĕm-pú-lah	them9 pu2 lah4	4000
+沢庵	tha1 khu2 ang2	5000
+tha-khú-áng	tha1 khu2 ang2	4000
+黃菜頭	ng5 chhai3 thau5	5000
+n̂g-chhài-thâu	ng5 chhai3 thau5	4000
+お握り	oo1 ni2 gi2 lih4	5000
+o͘-ní-gí-lih	oo1 ni2 gi2 lih4	4000
+三角飯丸	sann1 kak4 png7 oan5	5000
+saⁿ-kak-pn̄g-oân	sann1 kak4 png7 oan5	4000
+定食	the9 sioo2 khuh4	5000
+thĕ-sió-khuh	the9 sio2 khuh4	4000
+クロケット	khu1 loo2 khet4 tooh4	5000
+khu-ló͘-khet-to͘h	khu1 loo2 khet4 tooh4	4000
+秋刀魚	sam3 bah4	5000
+sàm-bah	sam3 bah4	4000
+シシャモ	si1 sia2 mooh4	5000
+si-siá-mo͘h	si1 sia2 mooh4	4000
+鰻	u1 na2 gih4	5000
+u-ná-gih	u1 na2 gih4	4000
+羊羹	ioo9 kang2	5000
+iŏ-káng	io9 kang2	4000
+ソース	soo3 suh4	5000
+sò͘-suh	soo3 suh4	4000
+ウドン	u1 long2	5000
+u-lóng	u1 long2	4000
+ジュース	jiu3 suh4	5000
+jiù-suh	jiu3 suh4	4000
+抹茶	mat4 chiah4	5000
+mat-chiah	mat4 chiah4	4000
+末茶	boah8 te5	5000
+boa̍h-tê	boah8 te5	4000
+太鼓饅頭	thai9 koo2 man2 jiu2	5000
+thăi-kó͘-mán-jiú	thai9 koo2 man2 jiu2	4000
+ジャム	jia2 muh4	5000
+jiá-muh	jia2 muh4	4000
+果子醬	ke2 chi2 chiunn3	5000
+ké-chí-chiùⁿ	ke2 chi2 chiunn3	4000
+latte	lat8 the2	5000
+la̍t-thé	lat8 the2	4000
+Cappuccino	kap8 put4 chi2 nooh4	5000
+ka̍p-put-chí-no͘h	kap8 put4 chi2 nooh4	4000
+マキアート	ma1 khia3 tooh4	5000
+ma-khià-to͘h	ma1 khia3 tooh4	4000
+コーラ	khoo3 lah4	5000
+khò͘-lah	khoo3 lah4	4000
+スプライト	su1 phu2 lai3 tooh4	5000
+su-phú-lài-to͘h	su1 phu2 lai3 tooh4	4000
+アップル水	ap8 phu2 luh4 chui2	5000
+a̍p-phú-luh-chúi	ap8 phu2 luh4 chui2	4000
+sài-lah	sai3 lah4	4000
+ソーダ	soo3 lah4	5000
+sò͘-lah	soo3 lah4	4000
+ソーダ水	soo3 lah4 chui2	5000
+sò͘-lah-chúi	soo3 lah4 chui2	4000
+sà-suh	sa3 suh4	4000
+ラムネ	la1 mu2 neh4	5000
+la-mú-neh	la1 mu2 neh4	4000
+揚げ	a2 geh4	5000
+á-geh	a2 geh4	4000
+焼肉	ia1 khi2 ni2 khuh4	5000
+ia-khí-ní-khuh	ia1 khi2 ni2 khuh4	4000
+玉子焼き	tha1 ma2 khoo2 ia2 khih4	5000
+tha-má-khó͘-iá-khih	tha1 ma2 khoo2 ia2 khih4	4000
+ハンバーガー	ham9 ba3 gah4	5000
+hăm-bà-gah	ham9 ba3 gah4	4000
+米國割包	bi2 kok4 koah4 pau1	5000
+pizza	phi2 jah4	5000
+phí-jah	phi2 jah4	4000
+和菓子	oa1 ga2 sih4	5000
+oa-gá-sih	oa1 ga2 sih4	4000
+団子	tang3 gooh4	5000
+tàng-go͘h	tang3 gooh4	4000
+ビール	bi3 luh4	5000
+酒	sa2 kheh4	5000
+sá-kheh	sa2 kheh4	4000
+日本酒	jit8 pun2 chiu2	5000
+ji̍t-pún-chiú	jit8 pun2 chiu2	4000
+brandy	bu1 lan3 tih4	5000
+bu-làn-tih	bu1 lan3 tih4	4000
+勿蘭池	but8 lan5 ti5	5000
+whisky	ui2 su7 kih4	5000
+úi-sū-kih	ui2 su7 kih4	4000
+vodka	bak4 kah4	5000
+bak-kah	bak4 kah4	4000
+tequila	the1 ki2 lah4	5000
+the-kí-lah	the1 ki2 lah4	4000
+饅頭	ban2 thoo5	5000
+bán-thô͘	ban2 thoo5	4000
+饅頭	mang9 jiu2	5000
+măng-jiú	mang9 jiu2	4000
+蛋餅	tan3 peng3	5000
+tàn-pèng	tan3 peng3	4000
+小籠包	siau7 long9 pau1	5000
+siāu-lŏng-pau	siau7 long9 pau1	4000
+籠床包	lang5 sng5 pau1	5000
+lâng-sn̂g-pau	lang5 sng5 pau1	4000
+セーキ	se3 khih4	5000
+sè-khih	se3 khih4	4000
+マシュマロ	ma1 siu2 ma2 looh4	5000
+ma-siú-má-lo͘h	ma1 siu2 ma2 looh4	4000
+応接間	oo9 se2 chhu2 mah4	5000
+ŏ͘-sé-chhú-mah	oo9 se2 chhu2 mah4	4000
+接待室	chiap4 thai7 sek4	5000
+chiap-thāi-sek	chiap4 thai7 sek4	4000
+ホテル	hoo1 the2 luh4	5000
+ho͘-thé-luh	hoo1 the2 luh4	4000
+モーテル	moo9 the2 luh4	5000
+mŏ͘-thé-luh	moo9 the2 luh4	4000
+アパート	a1 pha3 tooh4	5000
+a-phà-to͘h	a1 pha3 tooh4	4000
+マンション	mang9 siong2	5000
+măng-sióng	mang9 siong2	4000
+デパート	te1 pha3 tooh4	5000
+te-phà-to͘h	te1 pha3 tooh4	4000
+pah-hè-kong-si	pah4 he3 kong1 si1	4000
+風呂場	hu1 loo2 bah4	5000
+hu-ló͘-bah	hu1 loo2 bah4	4000
+風呂間	hu2 looh4 keng1	5000
+hú-lo͘h-keng	hu2 looh4 keng1	4000
+幼稚園	ioo9 chien2	5000
+iŏ-chién	io9 chien2	4000
+ホーム	hoo3 muh4	5000
+hò͘-muh	hoo3 muh4	4000
+終点	siu9 ten2	5000
+siŭ-tén	siu9 ten2	4000
+居酒屋	i1 ja2 ka2 iah4	5000
+i-já-ká-iah	i1 ja2 ka2 iah4	4000
+ピン	phin2	5000
+玩具	oo1 moo2 chiah4	5000
+o͘-mó͘-chiah	oo1 moo2 chiah4	4000
+得桃物仔	chhit4 thoo5 mngh8 a2	5000
+chhit-thô͘-mn̍gh-á	chhit4 thoo5 mngh8 a2	4000
+看板	kham9 pang2	5000
+khăm-páng	kham9 pang2	4000
+ライダー	lai3 tah4	5000
+灰皿	hai9 ja2 lah4	5000
+hăi-já-lah	hai9 ja2 lah4	4000
+薰殼仔	hun1 khok4 a2	5000
+スポンジ	su1 phon3 jih4	5000
+su-phòn-jih	su1 phon3 jih4	4000
+ベット	bet4 tooh4	5000
+bet-to͘h	bet4 tooh4	4000
+ゴム	goo2 muh4	5000
+gó͘-muh	goo2 muh4	4000
+像奶	chhiu7 leng1	5000
+キャリケース	khia1 li2 ke3 suh4	5000
+khia-lí-kè-suh	khia1 li2 ke3 suh4	4000
+トランク	thoo1 lang3 khuh4	5000
+tho͘-làng-khuh	thoo1 lang3 khuh4	4000
+テント	then3 tooh4	5000
+thèn-to͘h	then3 tooh4	4000
+布蓬	poo3 phang5	5000
+ハンカチ	hang9 ka2 chih4	5000
+hăng-ká-chih	hang9 ka2 chih4	4000
+お絞り	oo1 si2 boo2 lih4	5000
+o͘-sí-bó͘-lih	oo1 si2 boo2 lih4	4000
+カメラ	kha1 me2 lah4	5000
+kha-mé-lah	kha1 me2 lah4	4000
+翕像機	hip4 siong7 ki1	5000
+フラッシュ	hu1 lak4 sih4	5000
+hu-lak-sih	hu1 lak4 sih4	4000
+フィルム	hui9 lu2 muh4	5000
+hŭi-lú-muh	hui9 lu2 muh4	4000
+チョッキ	chiok4 kih4	5000
+chiok-kih	chiok4 kih4	4000
+絞刀	ka1 to1	5000
+プレート	phu1 le3 tooh4	5000
+phu-lè-to͘h	phu1 le3 tooh4	4000
+口紅	khu1 chi2 be2 nih4	5000
+khu-chí-bé-nih	khu1 chi2 be2 nih4	4000
+ラジオ	la1 jioo2	5000
+la-jió	la1 jio2	4000
+電蓄	len9 chi2 kuh4	5000
+lĕn-chí-kuh	len9 chi2 kuh4	4000
+マイク	mai3 khuh4	5000
+mài-khuh	mai3 khuh4	4000
+コップ	khop4 puh4	5000
+khop-puh	khop4 puh4	4000
+カップ	khap4 puh4	5000
+khap-puh	khap4 puh4	4000
+咖啡杯仔	ka1 pi1 poe1 a2	5000
+ka-pi-poe-á	ka1 pi1 poe1 a2	4000
+明信片	beng5 sin3 phinn3	5000
+切手	khit4 teh4	5000
+khit-teh	khit4 teh4	4000
+飯盒	hang9 goo2	5000
+hăng-gó͘	hang9 goo2	4000
+水筒	sui9 too2	5000
+sŭi-tó͘	sui9 too2	4000
+ラケット	la1 ket4 tooh4	5000
+la-ket-to͘h	la1 ket4 tooh4	4000
+バット	bat4 tooh4	5000
+bat-to͘h	bat4 tooh4	4000
+ボール	boo3 luh4	5000
+bò͘-luh	boo3 luh4	4000
+グラブ	gu1 la2 buh4	5000
+gu-lá-buh	gu1 la2 buh4	4000
+レコード	le1 koo3 tooh4	5000
+le-kò͘-to͘h	le1 koo3 tooh4	4000
+煙草	tha1 ba2 kooh4	5000
+tha-bá-ko͘h	tha1 ba2 kooh4	4000
+鞄	kha1 bang2	5000
+巾着	khin9 chhia2 khuh4	5000
+khĭn-chhiá-khuh	khin9 chhia2 khuh4	4000
+サック	sak4 kuh4	5000
+sak-kuh	sak4 kuh4	4000
+アンプ	am3 puh4	5000
+àm-puh	am3 puh4	4000
+スピーカー	su1 pi3 kah4	5000
+su-pì-kah	su1 pi3 kah4	4000
+シャンプー	siam3 puh4	5000
+siàm-puh	siam3 puh4	4000
+落下傘	lak8 kha2 sang2	5000
+la̍k-khá-sáng	lak8 kha2 sang2	4000
+ジョロ	jio2 looh4	5000
+jió-lo͘h	jio2 looh4	4000
+葉巻き	ha1 ma2 khih4	5000
+ha-má-khih	ha1 ma2 khih4	4000
+パスポート	pha1 su2 phoo3 tooh4	5000
+pha-sú-phò͘-to͘h	pha1 su2 phoo3 tooh4	4000
+遙控器	iau9 khong3 chhi2	5000
+iău-khòng-chhí	iau9 khong3 chhi2	4000
+磁石	ji1 sia2 khuh4	5000
+ji-siá-khuh	ji1 sia2 khuh4	4000
+吸石仔	khip4 chioh8 a2	5000
+khip-chio̍h-á	khip4 chioh8 a2	4000
+ネオン燈	ne2 ong2 teng1	5000
+né-óng-teng	ne2 ong2 teng1	4000
+サイフォン	sai9 hong2	5000
+săi-hóng	sai9 hong2	4000
+バリカン	ba1 li2 kang2	5000
+ba-lí-káng	ba1 li2 kang2	4000
+Barbie	ba2 pih4	5000
+bá-pih	ba2 pih4	4000
+漫画	bang3 gah4	5000
+bàng-gah	bang3 gah4	4000
+お人形	oo1 jeng2 gioo2	5000
+o͘-jéng-gió	oo1 jeng2 gio2	4000
+積み木	chhu1 mi2 khih4	5000
+chhu-mí-khih	chhu1 mi2 khih4	4000
+柴疊仔	chha5 thiap8 a2	5000
+chhâ-thia̍p-á	chha5 thiap8 a2	4000
+lego	le2 gooh4	5000
+lé-go͘h	le2 gooh4	4000
+yoyo	ioo2 iooh4	5000
+ió-ioh	io2 ioh4	4000
+けん玉	khen9 la2 mah4	5000
+khĕn-lá-mah	khen9 la2 mah4	4000
+達磨	ta1 lu2 mah4	5000
+ta-lú-mah	ta1 lu2 mah4	4000
+掲示板	khe1 chi2 pang2	5000
+khe-chí-páng	khe1 chi2 pang2	4000
+タロット	tha1 lot4 tooh4	5000
+tha-lot-to͘h	tha1 lot4 tooh4	4000
+寄金	kia3 kim1	5000
+送金	sang3 kim1	5000
+sàng-kim	sang3 kim1	4000
+匯錢	hoe7 chi5	5000
+hōe-chî	hoe7 chi5	4000
+浴衣	iu1 kha2 tah4	5000
+iu-khá-tah	iu1 kha2 tah4	4000
+浴袍	ek8 phau5	5000
+e̍k-phâu	ek8 phau5	4000
+着物	khi1 moo2 nooh4	5000
+khi-mó͘-no͘h	khi1 moo2 nooh4	4000
+日本杉	jit8 pun2 sann1	5000
+ji̍t-pún-saⁿ	jit8 pun2 sann1	4000
+オーバー	oo3 bah4	5000
+ò͘-bah	oo3 bah4	4000
+コート	khoo3 tooh4	5000
+khò͘-to͘h	khoo3 tooh4	4000
+ジャンパー	jiam3 pah4	5000
+jiàm-pah	jiam3 pah4	4000
+シャツ	sia2 chuh4	5000
+siá-chuh	sia2 chuh4	4000
+ワイシャツ	oai9 sia2 chuh4	5000
+oăi-siá-chuh	oai9 sia2 chuh4	4000
+サンダル	san9 la2 luh4	5000
+săn-lá-luh	san9 la2 luh4	4000
+スリッパ	su1 lip4 pah4	5000
+su-lip-pah	su1 lip4 pah4	4000
+スパイク	su1 pai3 kuh4	5000
+su-pài-kuh	su1 pai3 kuh4	4000
+ハイヒール	hai9 hi3 luh4	5000
+hăi-hì-luh	hai9 hi3 luh4	4000
+草履	joo2 lih4	5000
+jó͘-lih	joo2 lih4	4000
+草履仔	joo2 lih4 a2	5000
+jó͘-lih-á	joo2 lih4 a2	4000
+ブラジャー	bu1 la2 jiah4	5000
+bu-lá-jiah	bu1 la2 jiah4	4000
+スーツ	su3 chuh4	5000
+sù-chuh	su3 chuh4	4000
+背広	se1 bi2 looh4	5000
+se-bí-lo͘h	se1 bi2 looh4	4000
+ズポン	ju1 pong2	5000
+ju-póng	ju1 pong2	4000
+シミーズ	si1 mi3 juh4	5000
+si-mì-juh	si1 mi3 juh4	4000
+バンド	ban3 looh4	5000
+bàn-lo͘h	ban3 looh4	4000
+エプロン	e1 pu2 long2	5000
+e-pú-lóng	e1 pu2 long2	4000
+パジャマ	pha1 jia2 mah4	5000
+pha-jiá-mah	pha1 jia2 mah4	4000
+ネクタイ	ne1 khu2 tai2	5000
+ne-khú-tái	ne1 khu2 tai2	4000
+マフラー	ma1 hu2 lah4	5000
+ma-hú-lah	ma1 hu2 lah4	4000
+ブローチ	bu1 loo3 chih4	5000
+bu-lò͘-chih	bu1 loo3 chih4	4000
+胸針	heng1 chiam1	5000
+heng-chiam	heng1 chiam1	4000
+チャック	chiak4 kuh4	5000
+chiak-kuh	chiak4 kuh4	4000
+ビキニ	bi1 ki2 nih4	5000
+bi-kí-nih	bi1 ki2 nih4	4000
+ランニング	lan9 neng3 guh4	5000
+lăn-nèng-guh	lan9 neng3 guh4	4000
+包帯	hoo9 tai2	5000
+hŏ͘-tái	hoo9 tai2	4000
+繃帶	peng1 toa3	5000
+peng-tòa	peng1 toa3	4000
+絆創膏	bang9 soo2 koo2	5000
+băng-só͘-kó͘	bang9 soo2 koo2	4000
+担架	thang3 kah4	5000
+thàng-kah	thang3 kah4	4000
+擔架	tann1 ke3	5000
+taⁿ-kè	tann1 ke3	4000
+ガーゼ	ga3 jeh4	5000
+gà-jeh	ga3 jeh4	4000
+マラリア	ma1 la2 lia2	5000
+ma-lá-liá	ma1 la2 lia2	4000
+コレラ	khoo1 le2 lah4	5000
+kho͘-lé-lah	khoo1 le2 lah4	4000
+澇吐痧	lau3 thoo3 soa1	5000
+ジフテリア	ji1 hu2 the2 lia2	5000
+ji-hú-thé-liá	ji1 hu2 the2 lia2	4000
+チフス	chhi1 hu2 suh4	5000
+chhi-hú-suh	chhi1 hu2 suh4	4000
+トラコーマ	thoo1 la2 khoo3 mah4	5000
+tho͘-lá-khò͘-mah	thoo1 la2 khoo3 mah4	4000
+水虫	mi1 ju2 mu2 sih4	5000
+mi-jú-mú-sih	mi1 ju2 mu2 sih4	4000
+リウマチ	liu9 ma2 chih4	5000
+liŭ-má-chih	liu9 ma2 chih4	4000
+アレルギ	a1 le2 lu2 gih4	5000
+a-lé-lú-gih	a1 le2 lu2 gih4	4000
+脳震盪	noo9 sin3 tooh4	5000
+nŏ͘-sìn-to͘h	noo9 sin3 tooh4	4000
+カルテ	ka1 lu2 teh4	5000
+ka-lú-teh	ka1 lu2 teh4	4000
+病例卡	pinn7 le7 khah4	5000
+pīⁿ-lē-khah	pinn7 le7 khah4	4000
+レントゲン	len9 loo2 gen2	5000
+lĕn-ló͘-gén	len9 loo2 gen2	4000
+黴菌	bai9 khin2	5000
+băi-khín	bai9 khin2	4000
+細菌	se3 kun2	5000
+sè-kún	se3 kun2	4000
+ホルモン	hoo1 lu2 mong2	5000
+ho͘-lú-móng	hoo1 lu2 mong2	4000
+ニコチン	ni1 khoo2 chin2	5000
+ni-khó͘-chín	ni1 khoo2 chin2	4000
+カフェイン	kha1 hoe2 in2	5000
+kha-hóe-ín	kha1 hoe2 in2	4000
+湿布	sip4 puh4	5000
+sip-puh	sip4 puh4	4000
+カプセル	kha1 pu2 se2 luh4	5000
+kha-pú-sé-luh	kha1 pu2 se2 luh4	4000
+ピンセット	phin9 set4 tooh4	5000
+phĭn-set-to͘h	phin9 set4 tooh4	4000
+マスク	ma1 su2 kuh4	5000
+ma-sú-kuh	ma1 su2 kuh4	4000
+喙庵	chhui3 am1	5000
+口罩	khoo7 chau2	5000
+khō͘-cháu	khoo7 chau2	4000
+目薬	me1 gu2 su2 lih4	5000
+me-gú-sú-lih	me1 gu2 su2 lih4	4000
+サッカリン	sak8 kha2 lin2	5000
+sa̍k-khá-lín	sak8 kha2 lin2	4000
+メンソレータム	me9 su2 le2 ta2 muh4	5000
+mĕ-sú-lé-tá-muh	me9 su2 le2 ta2 muh4	4000
+ヴァセリン	ba1 se2 lin2	5000
+ba-sé-lín	ba1 se2 lin2	4000
+ビタミン	bi1 ta2 bin2	5000
+bi-tá-bín	bi1 ta2 bin2	4000
+ペニシリン	pe1 ni2 si2 lin2	5000
+pe-ní-sí-lín	pe1 ni2 si2 lin2	4000
+アスピリン	a1 su2 pi2 lin2	5000
+a-sú-pí-lín	a1 su2 pi2 lin2	4000
+サロンパス	sa1 lom2 pa2 suh4	5000
+sa-lóm-pá-suh	sa1 lom2 pa2 suh4	4000
+アリナミン	a1 li2 na2 bin2	5000
+a-lí-ná-bín	a1 li2 na2 bin2	4000
+ワカモト	oa1 kha2 moo2 tooh4	5000
+oa-khá-mó͘-to͘h	oa1 kha2 moo2 tooh4	4000
+キニーネ	khi1 ni3 neh4	5000
+khi-nì-neh	khi1 ni3 neh4	4000
+グルコース	ku1 lu2 khoo3 suh4	5000
+ku-lú-khò͘-suh	ku1 lu2 khoo3 suh4	4000
+アミノ酸	a1 mi2 noo2 sang2	5000
+a-mí-nó͘-sáng	a1 mi2 noo2 sang2	4000
+ルテイン	lu1 te2 in2	5000
+lu-té-ín	lu1 te2 in2	4000
+ホルモン	hoo1 lu2 bong2	5000
+チンキ	chheng3 kih4	5000
+chhèng-kih	chheng3 kih4	4000
+ヨードチンキ	ioo9 loo2 chheng3 kih4	5000
+iŏ-ló͘-chhèng-kih	io9 loo2 chheng3 kih4	4000
+ピアノ	phia9 nooh4	5000
+phiă-no͘h	phia9 nooh4	4000
+バイオリン	bai9 oo2 lin2	5000
+băi-ó͘-lín	bai9 oo2 lin2	4000
+ビオラ	bioo9 lah4	5000
+biŏ-lah	bio9 lah4	4000
+チェロ	chhe2 looh4	5000
+chhé-lo͘h	chhe2 looh4	4000
+オーボー	oo3 booh4	5000
+ò͘-bo͘h	oo3 booh4	4000
+フルート	hu1 lu3 tooh4	5000
+hu-lù-to͘h	hu1 lu3 tooh4	4000
+ハーモニカ	ha1 moo2 ni2 kah4	5000
+ha-mó͘-ní-kah	ha1 moo2 ni2 kah4	4000
+ギター	gi2 tah4	5000
+gí-tah	gi2 tah4	4000
+ラッパ	lap4 pah4	5000
+lap-pah	lap4 pah4	4000
+ソプラノ	soo1 pu2 la2 nooh4	5000
+so͘-pú-lá-no͘h	soo1 pu2 la2 nooh4	4000
+アルト	a1 lu2 tooh4	5000
+a-lú-to͘h	a1 lu2 tooh4	4000
+テナー	te2 nah4	5000
+té-nah	te2 nah4	4000
+bass	be2 suh4	5000
+bé-suh	be2 suh4	4000
+流し	na1 ga2 sih4	5000
+na-gá-sih	na1 ga2 sih4	4000
+ジャズ	jia2 juh4	5000
+jiá-juh	jia2 juh4	4000
+ブルース	bu1 lu3 suh4	5000
+bu-lù-suh	bu1 lu3 suh4	4000
+ワルツ	oa1 lu2 juh4	5000
+oa-lú-juh	oa1 lu2 juh4	4000
+タンゴ	thang3 gooh4	5000
+thàng-go͘h	thang3 gooh4	4000
+オートバイ	oo9 too2 bai2	5000
+ŏ͘-tó͘-bái	oo9 too2 bai2	4000
+スクーター	su1 ku3 tah4	5000
+su-kù-tah	su1 ku3 tah4	4000
+自転車	ji1 len3 siah4	5000
+ji-lèn-siah	ji1 len3 siah4	4000
+孔明車	khong1 beng5 chhia1	5000
+khong-bêng-chhia	khong1 beng5 chhia1	4000
+バス	ba2 suh4	5000
+bá-suh	ba2 suh4	4000
+タクシー	tha1 khu2 sih4	5000
+tha-khú-sih	tha1 khu2 sih4	4000
+トラック	thoo1 lak4 khuh4	5000
+tho͘-lak-khuh	thoo1 lak4 khuh4	4000
+リヤカー	lia9 khah4	5000
+liă-khah	lia9 khah4	4000
+自動車	ji1 loo3 siah4	5000
+ji-lò͘-siah	ji1 loo3 siah4	4000
+ハイヤー	hai3 iah4	5000
+hài-iah	hai3 iah4	4000
+貨物	kha1 moo2 chuh4	5000
+kha-mó͘-chuh	kha1 moo2 chuh4	4000
+タンカー	thang3 kah4	5000
+ボート	boo3 tooh4	5000
+bò͘-to͘h	boo3 tooh4	4000
+先輩	sem9 pai2	5000
+sĕm-pái	sem9 pai2	4000
+伯母さん	oo1 ba2 sang2	5000
+伯父さん	oo1 ji2 sang2	5000
+お祖父さん	oo1 ji2 sang2	5000
+o͘-jí--sáng	oo1 ji2 sang2	4000
+お祖母さん	oo1 ba2 sang2	5000
+o͘-bá--sáng	oo1 ba2 sang2	4000
+お父さん	oo1 too2 sang2	5000
+o͘-tó͘--sáng	oo1 too2 sang2	4000
+お母さん	oo1 kha2 sang2	5000
+o͘-khá--sáng	oo1 kha2 sang2	4000
+ママさん	ma1 mah4 sang2	5000
+ma-mah--sáng	ma1 mah4 sang2	4000
+ママ	ma2 mah4	5000
+パパ	pa2 pah4	5000
+pá-pah	pa2 pah4	4000
+兄さん	ni2 sang2	5000
+ní--sáng	ni2 sang2	4000
+哥哥	ko2 koh4	5000
+kó-koh	ko2 koh4	4000
+姉さん	ne2 sang2	5000
+né--sáng	ne2 sang2	4000
+姉ちゃん	ne2 chiang2	5000
+né--chiáng	ne2 chiang2	4000
+兄貴	a1 ni2 kih4	5000
+a-ní-kih	a1 ni2 kih4	4000
+ママさん	ma2 mah4 sang2	5000
+má-mah--sáng	ma2 mah4 sang2	4000
+あなた	a1 na2 tah4	5000
+a-ná-tah	a1 na2 tah4	4000
+御宅	oo1 tha2 khuh4	5000
+o͘-thá-khuh	oo1 tha2 khuh4	4000
+さん	sang2	5000
+--sáng	sang2	4000
+ちゃん	chiang2	5000
+--chiáng	chiang2	4000
+君	khun2	5000
+--khún	khun2	4000
+彼	kha2 leh4	5000
+khá-leh	kha2 leh4	4000
+彼女	kha1 noo2 jioh4	5000
+kha-nó͘-jioh	kha1 noo2 jioh4	4000
+ガイド	gai3 tooh4	5000
+gài-to͘h	gai3 tooh4	4000
+スパイ	su1 pai2	5000
+su-pái	su1 pai2	4000
+掏摸	su2 lih4	5000
+sú-lih	su2 lih4	4000
+ブローカー	bu1 loo3 kah4	5000
+bu-lò͘-kah	bu1 loo3 kah4	4000
+經紀人	keng1 ki2 jin5	5000
+keng-kí-jîn	keng1 ki2 jin5	4000
+運ちゃん	un2 chiang2	5000
+ún--chiáng	un2 chiang2	4000
+先生	sen9 se2	5000
+sĕn-sé	sen9 se2	4000
+外勞	oai3 lau5	5000
+oài-lâu	oai3 lau5	4000
+操車	soo3 siah4	5000
+sò͘-siah	soo3 siah4	4000
+model	ma2 tooh4	5000
+má-to͘h	ma2 tooh4	4000
+斫り	ha1 chhu2 lih4	5000
+ha-chhú-lih	ha1 chhu2 lih4	4000
+忍者	nin3 jiah4	5000
+nìn-jiah	nin3 jiah4	4000
+侍	sa1 mu2 lai2	5000
+sa-mú-lái	sa1 mu2 lai2	4000
+ボーイさん	boi2 sang2	5000
+boí--sáng	boi2 sang2	4000
+歌舞伎	kha1 bu2 kih4	5000
+kha-bú-kih	kha1 bu2 kih4	4000
+女優	jioo1 iu2	5000
+jio-iú	jio1 iu2	4000
+查某演員	cha1 boo2 ian2 oan5	5000
+cha-bó͘-ián-oân	cha1 boo2 ian2 oan5	4000
+俳優	hai9 iu2	5000
+hăi-iú	hai9 iu2	4000
+查埔演員	cha1 poo1 ian2 oan5	5000
+cha-po͘-ián-oân	cha1 poo1 ian2 oan5	4000
+声優	se9 iu2	5000
+sĕ-iú	se9 iu2	4000
+配音員	phe3 im1 oan5	5000
+phè-im-oân	phe3 im1 oan5	4000
+男	oo1 too2 khooh4	5000
+o͘-tó͘-kho͘h	oo1 too2 khooh4	4000
+お歳暮	oo1 se1	5000
+サービス	sa9 bi2 suh4	5000
+să-bí-suh	sa9 bi2 suh4	4000
+応援	oo9 en2	5000
+ŏ͘-én	oo9 en2	4000
+救援	khiu9 en2	5000
+khiŭ-én	khiu9 en2	4000
+反抗	hang9 khoo2	5000
+hăng-khó͘	hang9 khoo2	4000
+仕上げ	sia9 geh4	5000
+siă-geh	sia9 geh4	4000
+不渡	put4 too7	5000
+乾杯	kham9 pai2	5000
+khăm-pái	kham9 pai2	4000
+案內	an9 nai2	5000
+ăn-nái	an9 nai2	4000
+じゃん拳	jiang9 khen2	5000
+jiăng-khén	jiang9 khen2	4000
+セット	set4 tooh4	5000
+set-to͘h	set4 tooh4	4000
+パーマ	pha3 mah4	5000
+phà-mah	pha3 mah4	4000
+call	khoo1	5000
+敲電話	khah4 tian7 oe7	5000
+khah-tiān-ōe	khah4 tian7 oe7	4000
+バック	bak4 kuh4	5000
+bak-kuh	bak4 kuh4	4000
+ホール	hoo3 luh4	5000
+hò͘-luh	hoo3 luh4	4000
+切らない	khi1 la2 nai2	5000
+khi-lá-nái	khi1 la2 nai2	4000
+入れ替え	i1 le2 kai2	5000
+i-lé-kái	i1 le2 kai2	4000
+節制	set8 se2	5000
+se̍t-sé	set8 se2	4000
+合図	ai3 juh4	5000
+ài-juh	ai3 juh4	4000
+飛ぶ	thoo2 buh4	5000
+thó͘-buh	thoo2 buh4	4000
+休憩	khiu9 khe2	5000
+khiŭ-khé	khiu9 khe2	4000
+壁トン	kha1 be2 tong2	5000
+kha-bé-tóng	kha1 be2 tong2	4000
+キス	khi2 suh4	5000
+khí-suh	khi2 suh4	4000
+コンプレイン	khom9 pu2 len2	5000
+khŏm-pú-lén	khom9 pu2 len2	4000
+あっさり	ak8 sa2 lih4	5000
+a̍k-sá-lih	ak8 sa2 lih4	4000
+ロマンティック	loo1 man2 tek4 khuh4	5000
+lo͘-mán-tek-khuh	loo1 man2 tek4 khuh4	4000
+気持ち	khi1 moo2 chih4	5000
+khi-mó͘-chih	khi1 moo2 chih4	4000
+スマート	su1 ma3 tooh4	5000
+su-mà-to͘h	su1 ma3 tooh4	4000
+漂撇	phiau1 phiat4	5000
+プロ	phu2 looh4	5000
+phú-lo͘h	phu2 looh4	4000
+脳震盪	noo9 sin2	5000
+nŏ͘-sín	noo9 sin2	4000
+白癡	peh8 chhi1	5000
+頭コンクリート	a1 ta2 ma2 khong1 ku1 li2	5000
+a-tá-má-khong-ku-lí	a1 ta2 ma2 khong1 ku1 li2	4000
+変態	hen9 thai2	5000
+hĕn-thái	hen9 thai2	4000
+牛逼	nio9 pi1	5000
+niŏ-pi	nio9 pi1	4000
+敖	gau5	5000
+スタイル	su1 tai3 luh4	5000
+su-tài-luh	su1 tai3 luh4	4000
+面白い	oo1 moo2 si2 loi2	5000
+o͘-mó͘-sí-loí	oo1 moo2 si2 loi2	4000
+好犀利	hoo9 sai2 le5	5000
+hŏ͘-sái-lê	hoo9 sai2 le5	4000
+スポーツ	su1 phoo3 juh4	5000
+su-phò͘-juh	su1 phoo3 juh4	4000
+ゴルフ	goo1 lu2 huh4	5000
+go͘-lú-huh	goo1 lu2 huh4	4000
+テニス	the1 ni2 suh4	5000
+the-ní-suh	the1 ni2 suh4	4000
+バドミントン	ba1 loo2 bin2 tong2	5000
+ba-ló͘-bín-tóng	ba1 loo2 bin2 tong2	4000
+ラグビー	la1 gu2 bih4	5000
+la-gú-bih	la1 gu2 bih4	4000
+ボウリング	boo9 leng3 guh4	5000
+bŏ͘-lèng-guh	boo9 leng3 guh4	4000
+マラソン	ma1 la2 song2	5000
+ボクシング	bok8 seng3 guh4	5000
+bo̍k-sèng-guh	bok8 seng3 guh4	4000
+ピンポン	phim9 phong2	5000
+phĭm-phóng	phim9 phong2	4000
+相撲	su1 moo2	5000
+su-mó͘	su1 moo2	4000
+柔道	jiu3 tooh4	5000
+jiù-to͘h	jiu3 tooh4	4000
+空手	kha1 la2 teh4	5000
+kha-lá-teh	kha1 la2 teh4	4000
+ダンス	lang3 suh4	5000
+làng-suh	lang3 suh4	4000
+スキー	su1 ki2	5000
+su-kí	su1 ki2	4000
+スノーボード	su1 noo2 boo3 tooh4	5000
+su-nó͘-bò͘-to͘h	su1 noo2 boo3 tooh4	4000
+カーリング	kha9 leng3 guh4	5000
+khă-lèng-guh	kha9 leng3 guh4	4000
+風呂	hu2 looh4	5000
+hú-lo͘h	hu2 looh4	4000
+温泉	ong9 sen2	5000
+ŏng-sén	ong9 sen2	4000
+サウナ	sau9 nah4	5000
+său-nah	sau9 nah4	4000
+映画	e3 gah4	5000
+è-gah	e3 gah4	4000
+パチンコ	pha1 chheng3 kooh4	5000
+pha-chhèng-ko͘h	pha1 chheng3 kooh4	4000
+滑り台	su1 be2 li2 lai2	5000
+su-bé-lí-lái	su1 be2 li2 lai2	4000
+趨流籠	chhu1 liu5 long5	5000
+chhu-liû-lông	chhu1 liu5 long5	4000
+マッサージ	mak8 sa3 jih4	5000
+ma̍k-sà-jih	mak8 sa3 jih4	4000
+カラオケ	kha1 lau2 kheh4	5000
+kha-láu-kheh	kha1 lau2 kheh4	4000
+ストリップ	su1 too2 lip4 puh4	5000
+su-tó͘-lip-puh	su1 too2 lip4 puh4	4000
+party	pha2 thih4	5000
+phá-thih	pha2 thih4	4000
+チャンバラ	chhiam9 ba2 lah4	5000
+chhiăm-bá-lah	chhiam9 ba2 lah4	4000
+ミュージック	miu9 jek4 khuh4	5000
+miŭ-jek-khuh	miu9 jek4 khuh4	4000
+ゲーム	ge3 muh4	5000
+gè-muh	ge3 muh4	4000
+video	bi2 ti7 iooh4	5000
+bí-tī-ioh	bi2 ti7 ioh4	4000
+ヨーガ	ioo3 gah4	5000
+iò-gah	io3 gah4	4000
+刮刮樂	koa2 koa2 ler2	5000
+kóa-kóa-lér	koa2 koa2 ler2	4000
+オフロード	oo1 hu2 loo3 tooh4	5000
+o͘-hú-lò͘-to͘h	oo1 hu2 loo3 tooh4	4000
+ショート	sioo3 tooh4	5000
+siò-to͘h	sio3 tooh4	4000
+カット	khat4 tooh4	5000
+khat-to͘h	khat4 tooh4	4000
+ループ	lu3 phuh4	5000
+lù-phuh	lu3 phuh4	4000
+デュース	tiu3 suh4	5000
+tiù-suh	tiu3 suh4	4000
+レット	let4 tooh4	5000
+let-to͘h	let4 tooh4	4000
+キーパー	khi3 pah4	5000
+khì-pah	khi3 pah4	4000
+コーナー	khoo3 nah4	5000
+khò͘-nah	khoo3 nah4	4000
+オフサイド	oo1 hu2 sai3 tooh4	5000
+o͘-hú-sài-to͘h	oo1 hu2 sai3 tooh4	4000
+ヒット	hit4 tooh4	5000
+hit-to͘h	hit4 tooh4	4000
+アンパイア	am9 phai3 ah4	5000
+ăm-phài-ah	am9 phai3 ah4	4000
+ピッチャー	phit4 chiah4	5000
+phit-chiah	phit4 chiah4	4000
+キャッチャー	khiak4 chiah4	5000
+khiak-chiah	khiak4 chiah4	4000
+ファースト	hoo9 su2 tooh4	5000
+hŏ͘-sú-to͘h	hoo9 su2 tooh4	4000
+セカンド	se1 kan3 tooh4	5000
+se-kàn-to͘h	se1 kan3 tooh4	4000
+サード	sa3 tooh4	5000
+sà-to͘h	sa3 tooh4	4000
+レフト	le1 hu2 tooh4	5000
+le-hú-to͘h	le1 hu2 tooh4	4000
+ライト	lai3 tooh4	5000
+lài-to͘h	lai3 tooh4	4000
+センタ	sen3 tah4	5000
+sèn-tah	sen3 tah4	4000
+バッター	bat4 tah4	5000
+bat-tah	bat4 tah4	4000
+アウト	au3 tooh4	5000
+àu-to͘h	au3 tooh4	4000
+三振	sang9 sin2	5000
+săng-sín	sang9 sin2	4000
+エラー	e2 lah4	5000
+é-lah	e2 lah4	4000
+バンド	ban3 tooh4	5000
+bàn-to͘h	ban3 tooh4	4000
+ホームラン	hom9 bu2 lang2	5000
+hŏm-bú-láng	hom9 bu2 lang2	4000
+セーフ	se3 huh4	5000
+sè-huh	se3 huh4	4000
+マッセ	mak4 seh4	5000
+mak-seh	mak4 seh4	4000
+名刺	me3 sih4	5000
+mè-sih	me3 sih4	4000
+アルバイト	a1 lu2 bai3 tooh4	5000
+a-lú-bài-to͘h	a1 lu2 bai3 tooh4	4000
+fire	hoai3 erh4	5000
+hoài-erh	hoai3 erh4	4000
+チップ	chhip4 puh4	5000
+chhip-puh	chhip4 puh4	4000
+割引	koah4 in2	5000
+送料	sang3 liau7	5000
+sàng-liāu	sang3 liau7	4000
+勘定	khan9 jioo2	5000
+khăn-jió	khan9 jio2	4000
+註文	chu3 bun5	5000
+カタログ	kha1 tha2 loo2 guh4	5000
+kha-thá-ló͘-guh	kha1 tha2 loo2 guh4	4000
+メニュー	me2 niuh4	5000
+mé-niuh	me2 niuh4	4000
+money	ma2 nih4	5000
+má-nih	ma2 nih4	4000
+放題	hoo9 lai2	5000
+hŏ͘-lái	hoo9 lai2	4000
+食迥海	chiah8 thang3 hai2	5000
+chia̍h-thàng-hái	chiah8 thang3 hai2	4000
+無料	bo5 liau7	5000
+定番	teng7 hoan1	5000
+tēng-hoan	teng7 hoan1	4000
+パーセント	pha9 sen3 tooh4	5000
+phă-sèn-to͘h	pha9 sen3 tooh4	4000
+インチ	in3 chih4	5000
+ìn-chih	in3 chih4	4000
+キロ	khi2 looh4	5000
+khí-lo͘h	khi2 looh4	4000
+センチ	sen3 chih4	5000
+sèn-chih	sen3 chih4	4000
+ミリ	mi2 lih4	5000
+mí-lih	mi2 lih4	4000
+ミュー	miu1	5000
+miu	miu1	4000
+トン	tong2	5000
+平米	he9 be2	5000
+hĕ-bé	he9 be2	4000
+アンベア	am9 ba2 ah4	5000
+ăm-bá-ah	am9 ba2 ah4	4000
+ボルト	boo1 lu2 tooh4	5000
+bo͘-lú-to͘h	boo1 lu2 tooh4	4000
+ワット	oat4 tooh4	5000
+oat-to͘h	oat4 tooh4	4000
+クーロン	khu9 long2	5000
+khŭ-lóng	khu9 long2	4000
+テスラ	the1 su2 lah4	5000
+the-sú-lah	the1 su2 lah4	4000
+ガウス	gau3 suh4	5000
+gàu-suh	gau3 suh4	4000
+ジュール	jiu3 luh4	5000
+jiù-luh	jiu3 luh4	4000
+遊び	a1 soo2 bih4	5000
+a-só͘-bih	a1 soo2 bih4	4000
+回転	khai9 len2	5000
+khăi-lén	khai9 len2	4000
+勾配	khoo9 bai2	5000
+khŏ͘-bái	khoo9 bai2	4000
+勾配	kio1 phoe3	5000
+kio-phòe	kio1 phoe3	4000
+サイズ	sai3 suh4	5000
+sài-suh	sai3 suh4	4000
+寸尺	chhun3 chioh4	5000
+chhùn-chioh	chhun3 chioh4	4000
+カロリー	kha1 loo2 lih4	5000
+kha-ló͘-lih	kha1 loo2 lih4	4000
+プラス	phu1 la2 suh4	5000
+phu-lá-suh	phu1 la2 suh4	4000
+マイナス	mai9 na2 suh4	5000
+măi-ná-suh	mai9 na2 suh4	4000
+イコール	i1 koo3 luh4	5000
+i-kò͘-luh	i1 koo3 luh4	4000
+ナノ	na2 nooh4	5000
+ná-no͘h	na2 nooh4	4000
+マイクロ	mai9 khu2 looh4	5000
+măi-khú-lo͘h	mai9 khu2 looh4	4000
+デシ	le2 sih4	5000
+lé-sih	le2 sih4	4000
+デカ	le2 kah4	5000
+lé-kah	le2 kah4	4000
+ヘクト	he1 khu2 tooh4	5000
+he-khú-to͘h	he1 khu2 tooh4	4000
+メガ	me2 gah4	5000
+mé-gah	me2 gah4	4000
+ギガ	gi2 gah4	5000
+gí-gah	gi2 gah4	4000
+テラ	the2 lah4	5000
+thé-lah	the2 lah4	4000
+畳	tha1 tha2 mih4	5000
+tha-thá-mih	tha1 tha2 mih4	4000
+天井	then9 jioo2	5000
+thĕn-jió	then9 jio2	4000
+天蓬	tian1 pong5	5000
+tian-pông	tian1 pong5	4000
+庇	hi1 sa2 sih4	5000
+hi-sá-sih	hi1 sa2 sih4	4000
+ベランダ	be1 lan3 lah4	5000
+be-làn-lah	be1 lan3 lah4	4000
+磚坪仔	chng1 pinn5 a2	5000
+chng-pîⁿ-á	chng1 pinn5 a2	4000
+幅木	ha1 ba2 khih4	5000
+ha-bá-khih	ha1 ba2 khih4	4000
+カーテン	kha9 ten2	5000
+khă-tén	kha9 ten2	4000
+梁	ha2 lih4	5000
+há-lih	ha2 lih4	4000
+パラペット	pha1 la2 pet4 tooh4	5000
+pha-lá-pet-to͘h	pha1 la2 pet4 tooh4	4000
+アンテナ	an9 te2 nah4	5000
+ăn-té-nah	an9 te2 nah4	4000
+天線	thinn1 soann3	5000
+thiⁿ-sòaⁿ	thinn1 soann3	4000
+箪笥	thang3 suh4	5000
+thàng-suh	thang3 suh4	4000
+ミシン	mi1 sin2	5000
+mi-sín	mi1 sin2	4000
+ベッド	bet4 tooh4	5000
+エレベーター	e1 le2 be3 tah4	5000
+e-lé-bè-tah	e1 le2 be3 tah4	4000
+昇降機	seng1 kang3 ki1	5000
+エスカレーター	e1 su2 ka2 le3 tah4	5000
+e-sú-ká-lè-tah	e1 su2 ka2 le3 tah4	4000
+スラブ	su1 la2 buh4	5000
+su-lá-buh	su1 la2 buh4	4000
+廊下	loo3 kah4	5000
+lò͘-kah	loo3 kah4	4000
+ガス	ga2 suh4	5000
+ガソリン	ga1 soo2 lin2	5000
+ga-só͘-lín	ga1 soo2 lin2	4000
+がら	ga2 lah4	5000
+gá-lah	ga2 lah4	4000
+練碳	len9 thang2	5000
+lĕn-tháng	len9 thang2	4000
+コンクリート	khong9 ku2 li3 tooh4	5000
+khŏng-kú-lì-to͘h	khong9 ku2 li3 tooh4	4000
+生コン	na1 ma2 khong2	5000
+na-má-khóng	na1 ma2 khong2	4000
+アクリル	a1 khu2 lih4	5000
+a-khú-lih	a1 khu2 lih4	4000
+ナイロン	nai9 long2	5000
+năi-lóng	nai9 long2	4000
+タイル	thai3 luh4	5000
+thài-luh	thai3 luh4	4000
+ベニア	be1 nia2	5000
+be-niá	be1 nia2	4000
+ステンレス	su1 ten2 le2 suh4	5000
+su-tén-lé-suh	su1 ten2 le2 suh4	4000
+ハイス	hai3 suh4	5000
+hài-suh	hai3 suh4	4000
+タンガロイ	thang9 ga2 loi2	5000
+thăng-gá-loí	thang9 ga2 loi2	4000
+ブリキ	bu1 li2 khih4	5000
+bu-lí-khih	bu1 li2 khih4	4000
+アルミ	a1 lu2 mih4	5000
+a-lú-mih	a1 lu2 mih4	4000
+マグネ	ma2 gu2 neh4	5000
+má-gú-neh	ma2 gu2 neh4	4000
+火燒仔	he2 sio1 a2	5000
+hé-sio-á	he2 sio1 a2	4000
+苦土	khoo2 thoo2	5000
+khó͘-thó͘	khoo2 thoo2	4000
+カルシウム	kha1 lu2 siu3 muh4	5000
+kha-lú-siù-muh	kha1 lu2 siu3 muh4	4000
+ナトリウム	na1 too2 liu3 muh4	5000
+na-tó͘-liù-muh	na1 too2 liu3 muh4	4000
+カリウム	kha1 liu3 muh4	5000
+kha-liù-muh	kha1 liu3 muh4	4000
+ネオン	ne1 ong2	5000
+セレン	se1 len2	5000
+se-lén	se1 len2	4000
+ライン	lai9 in2	5000
+lăi-ín	lai9 in2	4000
+コバルト	khoo1 ba2 lu2 tooh4	5000
+kho͘-bá-lú-to͘h	khoo1 ba2 lu2 tooh4	4000
+パラジウム	pha1 la2 jiu3 muh4	5000
+pha-lá-jiù-muh	pha1 la2 jiu3 muh4	4000
+ニッケル	lek8 ke2 luh4	5000
+le̍k-ké-luh	lek8 ke2 luh4	4000
+マンガン青銅	mang9 gang2 se2 loo2	5000
+măng-gáng-sé-ló͘	mang9 gang2 se2 loo2	4000
+アルミ青銅	a1 lu2 mi2 se2 loo2	5000
+a-lú-mí-sé-ló͘	a1 lu2 mi2 se2 loo2	4000
+カーボン	kha9 bong2	5000
+khă-bóng	kha9 bong2	4000
+臭素	chhau3 soo3	5000
+chhàu-sò͘	chhau3 soo3	4000
+鹽素	iam5 soo3	5000
+iâm-sò͘	iam5 soo3	4000
+弗素	hut4 soo3	5000
+hut-sò͘	hut4 soo3	4000
+沃素	ak4 soo3	5000
+ak-sò͘	ak4 soo3	4000
+石素	chioh8 soo3	5000
+chio̍h-sò͘	chioh8 soo3	4000
+灰素	hu1 soo3	5000
+hu-sò͘	hu1 soo3	4000
+甜素	tinn1 soo3	5000
+tiⁿ-sò͘	tinn1 soo3	4000
+婿素	sui2 soo3	5000
+súi-sò͘	sui2 soo3	4000
+假鉛	ke2 ian1	5000
+ké-ian	ke2 ian1	4000
+重石	tang7 chioh8	5000
+tāng-chio̍h	tang7 chioh8	4000
+工素	kang1 soo3	5000
+kang-sò͘	kang1 soo3	4000
+露素	loo7 soo3	5000
+lō͘-sò͘	loo7 soo3	4000
+薰素	hun1 soo3	5000
+薔素	sit8 soo3	5000
+si̍t-sò͘	sit8 soo3	4000
+虹素	kheng7 soo3	5000
+khēng-sò͘	kheng7 soo3	4000
+結素	kat4 soo3	5000
+kat-sò͘	kat4 soo3	4000
+硼素	pheng5 soo3	5000
+phêng-sò͘	pheng5 soo3	4000
+雞素	koe1 soo3	5000
+koe-sò͘	koe1 soo3	4000
+靛素	tian7 soo3	5000
+tiān-sò͘	tian7 soo3	4000
+碳素	thoann3 soo3	5000
+珪素	ke1 soo3	5000
+ke-sò͘	ke1 soo3	4000
+獨素	tok8 soo3	5000
+砒素	phi1 soo3	5000
+phi-sò͘	phi1 soo3	4000
+地素	toe7 soo3	5000
+tōe-sò͘	toe7 soo3	4000
+日素	jit8 soo3	5000
+アンモニア	a1 moo2 nia2	5000
+a-mó͘-niá	a1 moo2 nia2	4000
+サリン	sa1 lin2	5000
+sa-lín	sa1 lin2	4000
+ズック	juk4 khuh4	5000
+juk-khuh	juk4 khuh4	4000
+クッション	khut8 siong2	5000
+khu̍t-sióng	khut8 siong2	4000
+エンジン	en9 jin2	5000
+ĕn-jín	en9 jin2	4000
+ヘッド	het4 tooh4	5000
+het-to͘h	het4 tooh4	4000
+バッテリー	bat8 te2 lih4	5000
+ba̍t-té-lih	bat8 te2 lih4	4000
+プラグ	phu1 la2 guh4	5000
+phu-lá-guh	phu1 la2 guh4	4000
+シリンダ	si1 lin3 tah4	5000
+si-lìn-tah	si1 lin3 tah4	4000
+クランク	khu1 lang3 kuh4	5000
+khu-làng-kuh	khu1 lang3 kuh4	4000
+ピストン	pi1 su2 tong2	5000
+pi-sú-tóng	pi1 su2 tong2	4000
+バルブ	ba1 lu2 buh4	5000
+ba-lú-buh	ba1 lu2 buh4	4000
+ベアリング	be1 a2 leng3 guh4	5000
+be-á-lèng-guh	be1 a2 leng3 guh4	4000
+モーター	moo3 tah4	5000
+mò͘-tah	moo3 tah4	4000
+ポンプ	phom3 puh4	5000
+phòm-puh	phom3 puh4	4000
+スプリング	su1 pu2 leng3 guh4	5000
+su-pú-lèng-guh	su1 pu2 leng3 guh4	4000
+ワッシャ	oak4 siah4	5000
+oak-siah	oak4 siah4	4000
+ブッシュ	but4 siuh4	5000
+but-siuh	but4 siuh4	4000
+タイヤ	thai3 iah4	5000
+輪皮	lian2 phe5	5000
+lián-phê	lian2 phe5	4000
+メータ	me3 tah4	5000
+mè-tah	me3 tah4	4000
+レバー	le2 bah4	5000
+lé-bah	le2 bah4	4000
+ハンドル	han9 loo2 luh4	5000
+hăn-ló͘-luh	han9 loo2 luh4	4000
+クラッチ	khu1 lat4 chih4	5000
+khu-lat-chih	khu1 lat4 chih4	4000
+バンパー	bam3 pah4	5000
+bàm-pah	bam3 pah4	4000
+ペダル	pe1 la2 luh4	5000
+pe-lá-luh	pe1 la2 luh4	4000
+ブレーキ	bu1 le3 kih4	5000
+bu-lè-kih	bu1 le3 kih4	4000
+擋仔	tong2 a2	5000
+tóng-á	tong2 a2	4000
+バックミラー	bak8 khu2 mi2 lah4	5000
+ba̍k-khú-mí-lah	bak8 khu2 mi2 lah4	4000
+ケース	khe3 suh4	5000
+khè-suh	khe3 suh4	4000
+プロペラ	phu1 loo2 phe2 lah4	5000
+phu-ló͘-phé-lah	phu1 loo2 phe2 lah4	4000
+コンベア	khom9 be2 ah4	5000
+khŏm-bé-ah	khom9 be2 ah4	4000
+カプラー	kha1 pu2 lah4	5000
+kha-pú-lah	kha1 pu2 lah4	4000
+プレス	pu1 le2 suh4	5000
+pu-lé-suh	pu1 le2 suh4	4000
+中ぐり	na1 ka2 gu2 lih4	5000
+na-ká-gú-lih	na1 ka2 gu2 lih4	4000
+マシンセンター	ma1 sin2 sen3 tah4	5000
+ma-sín-sèn-tah	ma1 sin2 sen3 tah4	4000
+ミーリング	mi9 lin3 guh4	5000
+mĭ-lìn-guh	mi9 lin3 guh4	4000
+スピンドル	su1 pin2 too2 luh4	5000
+su-pín-tó͘-luh	su1 pin2 too2 luh4	4000
+エンドミール	en9 loo2 mi3 luh4	5000
+ĕn-ló͘-mì-luh	en9 loo2 mi3 luh4	4000
+カッター	khat4 tah4	5000
+khat-tah	khat4 tah4	4000
+サイドカッター	sai9 loo2 khat4 tah4	5000
+săi-ló͘-khat-tah	sai9 loo2 khat4 tah4	4000
+リーマ	li3 mah4	5000
+lì-mah	li3 mah4	4000
+ハイトゲージ	hai9 too2 ge3 jih4	5000
+hăi-tó͘-gè-jih	hai9 too2 ge3 jih4	4000
+ポンチ	phong3 chih4	5000
+phòng-chih	phong3 chih4	4000
+タップ	thap4 puh4	5000
+thap-puh	thap4 puh4	4000
+調整リーマ	chhioo9 se2 li3 mah4	5000
+chhiŏ-sé-lì-mah	chhio9 se2 li3 mah4	4000
+フランジ	hu1 lan3 jih4	5000
+hu-làn-jih	hu1 lan3 jih4	4000
+ポイント	phoo1 in3 tooh4	5000
+pho͘-ìn-to͘h	phoo1 in3 tooh4	4000
+レール	le3 luh4	5000
+lè-luh	le3 luh4	4000
+コック	khok4 khuh4	5000
+khok-khuh	khok4 khuh4	4000
+テーブル	the9 bu2 luh4	5000
+thĕ-bú-luh	the9 bu2 luh4	4000
+歯止め	ha1 loo2 meh4	5000
+ha-ló͘-meh	ha1 loo2 meh4	4000
+ボギー	boo2 kih4	5000
+bó͘-kih	boo2 kih4	4000
+かわる	kha1 oa2 luh4	5000
+kha-óa-luh	kha1 oa2 luh4	4000
+ボタン	boo1 tang2	5000
+bo͘-táng	boo1 tang2	4000
+カラン	kha1 lang2	5000
+kha-láng	kha1 lang2	4000
+ブレーカー	bu1 le3 kah4	5000
+bu-lè-kah	bu1 le3 kah4	4000
+リレー	li2 leh4	5000
+lí-leh	li2 leh4	4000
+プライヤ	phu1 lai3 iah4	5000
+phu-lài-iah	phu1 lai3 iah4	4000
+ペンチ	phen3 chih4	5000
+phèn-chih	phen3 chih4	4000
+バイス	bai3 suh4	5000
+bài-suh	bai3 suh4	4000
+ハンマー	ham3 mah4	5000
+hàm-mah	ham3 mah4	4000
+ドライバー	loo1 lai3 bah4	5000
+lo͘-lài-bah	loo1 lai3 bah4	4000
+バール	ba3 luh4	5000
+bà-luh	ba3 luh4	4000
+クリッパー	khu1 lip4 pah4	5000
+khu-lip-pah	khu1 lip4 pah4	4000
+ヤスリ	ia1 su2 lih4	5000
+ia-sú-lih	ia1 su2 lih4	4000
+エア	e2 ah4	5000
+é-ah	e2 ah4	4000
+スパナ	sip8 pan2 na2	5000
+si̍p-pán-ná	sip8 pan2 na2	4000
+グラインダー	ku1 len3 tah4	5000
+ku-lèn-tah	ku1 len3 tah4	4000
+アルゴン	a1 lu2 gong2	5000
+a-lú-góng	a1 lu2 gong2	4000
+スポット	su1 phot4 tooh4	5000
+su-phot-to͘h	su1 phot4 tooh4	4000
+酸素アセチレン	sang3 sooh4	5000
+sàng-so͘h	sang3 sooh4	4000
+コンプレッサー	khom9 pu2 let4 sah4	5000
+khŏm-pú-let-sah	khom9 pu2 let4 sah4	4000
+エアー	e2 ah4	5000
+皿空	sa1 lah4 khang1	5000
+sa-lah-khang	sa1 lah4 khang1	4000
+スコップ	su1 khop4 puh4	5000
+su-khop-puh	su1 khop4 puh4	4000
+クラクション	khu1 lak4 siong2	5000
+khu-lak-sióng	khu1 lak4 siong2	4000
+サイド	sai3 tooh4	5000
+sài-to͘h	sai3 tooh4	4000
+ホース	hoo3 suh4	5000
+hò͘-suh	hoo3 suh4	4000
+テープ	the3 puh4	5000
+thè-puh	the3 puh4	4000
+テープシール	the9 pu2 si3 luh4	5000
+thĕ-pú-sì-luh	the9 pu2 si3 luh4	4000
+ノギス	noo1 gi2 suh4	5000
+no͘-gí-suh	noo1 gi2 suh4	4000
+マイクロ	mai9 ku2 looh4	5000
+măi-kú-lo͘h	mai9 ku2 looh4	4000
+シリコン	si1 li2 khong2	5000
+si-lí-khóng	si1 li2 khong2	4000
+挨拶	ai9 sa2 chhuh4	5000
+ăi-sá-chhuh	ai9 sa2 chhuh4	4000
+大丈夫	tai9 jioo3 buh4	5000
+tăi-jiò-buh	tai9 jio3 buh4	4000
+care	khe3 erh4	5000
+khè-erh	khe3 erh4	4000
+美味しい	ooi9 si2	5000
+o͘ĭ-sí	ooi9 si2	4000
+可愛い	kha1 oa2 ih4	5000
+kha-óa-ih	kha1 oa2 ih4	4000
+滿員	moa2 oan5	5000
+móa-oân	moa2 oan5	4000
+爆擊	pok8 kek4	5000
+po̍k-kek	pok8 kek4	4000
+カラー	kha2 lah4	5000
+khá-lah	kha2 lah4	4000
+チャンス	chhiang3 suh4	5000
+chhiàng-suh	chhiang3 suh4	4000
+ポース	phoo3 suh4	5000
+phò͘-suh	phoo3 suh4	4000
+爆弾	ba1 khu2 lang2	5000
+ba-khú-láng	ba1 khu2 lang2	4000
+炸彈	cha3 toann1	5000
+chà-toaⁿ	cha3 toann1	4000
+お土産	oo1 mia2 geh4	5000
+o͘-miá-geh	oo1 mia2 geh4	4000
+伴手	phoann7 chiu2	5000
+phōaⁿ-chiú	phoann7 chiu2	4000
+ニュース	niu3 suh4	5000
+niù-suh	niu3 suh4	4000
+コミッション	khoo1 mit4 siong2	5000
+kho͘-mit-sióng	khoo1 mit4 siong2	4000
+クォータ	khoo3 tah4	5000
+khò͘-tah	khoo3 tah4	4000
+宿題	siok8 te5	5000
+sio̍k-tê	siok8 te5	4000
+上等	jioo9 too2	5000
+jiŏ-tó͘	jio9 too2	4000
+優等	iu9 too2	5000
+iŭ-tó͘	iu9 too2	4000
+一等	it8 too2	5000
+i̍t-tó͘	it8 too2	4000
+top	tha3 pherh4	5000
+thà-pherh	tha3 pherh4	4000
+low	loo1	5000
+慫	song5	5000
+プレイ	phu1 le2	5000
+phu-lé	phu1 le2	4000
+一杯	ip8 pai2	5000
+i̍p-pái	ip8 pai2	4000
+皆	bi2 nah4	5000
+bí-nah	bi2 nah4	4000
+サンプル	sam9 phu2 luh4	5000
+săm-phú-luh	sam9 phu2 luh4	4000
+闇	ia2 mih4	5000
+iá-mih	ia2 mih4	4000
+メンス	men3 suh4	5000
+mèn-suh	men3 suh4	4000
+予備	ioo2 bih4	5000
+ió-bih	io2 bih4	4000
+ロジック	loo1 jek4 khuh4	5000
+lo͘-jek-khuh	loo1 jek4 khuh4	4000
+一番	i1 chi2 bang2	5000
+i-chí-báng	i1 chi2 bang2	4000
+パンク	phang3 khuh4	5000
+phàng-khuh	phang3 khuh4	4000
+謝謝	se3 seh4	5000
+sè-seh	se3 seh4	4000
+滝	tha2 khih4	5000
+thá-khih	tha2 khih4	4000
+ペット	phet4 tooh4	5000
+phet-to͘h	phet4 tooh4	4000
+オーライ	oo9 lai2	5000
+ŏ͘-lái	oo9 lai2	4000
+制動	se9 too2	5000
+sĕ-tó͘	se9 too2	4000
+緩解	khang9 kai2	5000
+khăng-kái	khang9 kai2	4000
+終了	siu9 lio2	5000
+siŭ-lió	siu9 lio2	4000
+空転	khu9 ten2	5000
+khŭ-tén	khu9 ten2	4000
+slow	su1 loo2	5000
+su-ló͘	su1 loo2	4000
+合の子	ai9 noo2 khooh4	5000
+ăi-nó͘-kho͘h	ai9 noo2 khooh4	4000
+盛り場	sa1 kha2 li2 bah4	5000
+sa-khá-lí-bah	sa1 kha2 li2 bah4	4000
+兵隊	he9 thai2	5000
+hĕ-thái	he9 thai2	4000
+APP	e2 phi2 phi1	5000
+é-phí-phi	e2 phi2 phi1	4000
+level	le2 booh4	5000
+lé-bo͘h	le2 booh4	4000
+カリカリ	kha1 li2 kha2 lih4	5000
+kha-lí-khá-lih	kha1 li2 kha2 lih4	4000
+オリンピック	oo1 lim2 phek4 khuh4	5000
+o͘-lím-phek-khuh	oo1 lim2 phek4 khuh4	4000
+download	tang2 loo2	5000
+táng-ló͘	tang2 loo2	4000
+pass	pha3 suh4	5000
+phà-suh	pha3 suh4	4000
+津波	chhu1 na2 mih4	5000
+chhu-ná-mih	chhu1 na2 mih4	4000
+滾絞龍	kun2 kau1 leng5	5000
+馬賽克	ma7 sai3 kher2	5000
+mā-sài-khér	ma7 sai3 kher2	4000
+QRcode	khiu2 a9 khoo2	5000
+khiú-ă-khó͘	khiu2 a9 khoo2	4000
+当たり	a1 ta2 lih4	5000
+a-tá-lih	a1 ta2 lih4	4000
+マッチ	mak4 chih4	5000
+mak-chih	mak4 chih4	4000
+delay	ti7 le2	5000
+tī-lé	ti7 le2	4000
+マーク	ma3 khuh4	5000
+mà-khuh	ma3 khuh4	4000
+濃厚	noo9 khoo2	5000
+nŏ͘-khó͘	noo9 khoo2	4000
+バランス	ba1 lang3 suh4	5000
+ba-làng-suh	ba1 lang3 suh4	4000
+完了	khang9 lioo2	5000
+khăng-lió	khang9 lio2	4000
+空き瓶	a1 khi2 bin2	5000
+a-khí-bín	a1 khi2 bin2	4000
+研磨	khem3 bah4	5000
+khèm-bah	khem3 bah4	4000
+癖	khu2 seh4	5000
+khú-seh	khu2 seh4	4000
+ハイカラ	hai9 ka2 lah4	5000
+hăi-ká-lah	hai9 ka2 lah4	4000
+オールバック	oo9 lu2 bak4 kuh4	5000
+ŏ͘-lú-bak-kuh	oo9 lu2 bak4 kuh4	4000
+チャージ	chhia3 jih4	5000
+chhià-jih	chhia3 jih4	4000
+乾燥	khang9 soo2	5000
+khăng-só͘	khang9 soo2	4000
+バリ	ba2 lih4	5000
+bá-lih	ba2 lih4	4000
+タッチ	that4 chih4	5000
+that-chih	that4 chih4	4000
+嘘	u2 sooh4	5000
+ú-so͘h	u2 sooh4	4000
+コース	khoo3 suh4	5000
+khò͘-suh	khoo3 suh4	4000
+赤ちゃん	a2 khah4 chiang2	5000
+á-khah--chiáng	a2 khah4 chiang2	4000
+レース	le3 suh4	5000
+lè-suh	le3 suh4	4000

@@ -1,0 +1,8 @@
+# 用這份取代原本的 default.custom.yaml：
+#   - 記住「漢字／POJ 輸出」開關（重開機、重新部署後維持你上次的選擇）
+patch:
+  schema_list:
+    - schema: taigi_poj
+    - schema: iridium_bpmf
+  "switcher/save_options/+":
+    - hanji_output
