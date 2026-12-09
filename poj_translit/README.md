@@ -1,245 +1,261 @@
-# 英文、日文 → 白話字（POJ）音譯規則 v4
+# 國際詞彙白話字（POJ）轉譯規範 v4
 
-## 目的與宗旨
+English version: [README.en.md](README.en.md)
 
-這套規則用來把外來語標準化，有兩個用途：
+本規範以**國際音標（IPA）**為發音基準、**外國母語者聽得懂**為對外檢核、**白話字（POJ）**為書寫介面，讓英文、日文的新詞與專業術語可以直接、一致地寫成 POJ。規則全部寫在三個 JSON 裡，由 `poj_translit.py` 執行，同一個詞不論誰來轉，結果都一樣。
 
-1. 讓台灣人可以用 POJ 和外國人溝通。
-2. 新詞、專業詞彙出現時，馬上就有寫法。
+---
 
-所以它和傳統「照台灣既有唸法」的外來語不同，也刻意避開日式唸法，例如英語重音消失、每個子音都補一個母音。
+## 一、願景與核心目標
 
-**宗旨：只要唸得出來，就盡量符合原文發音。** POJ 的字母照原本的音值使用；傳統 POJ 沒有、但唸得出來的組合（ep、en、ot、ain…）照寫，不因為台語以前沒有就改掉（2026-12-09 起）。 同一個字母會因為重音、在詞頭、詞中或詞尾而唸法不同，所以不是字母一對一的轉寫。
+### 1. 繞過華語，直接從原文轉
+現在台語面對新詞，常走「外語 → 華語音譯／意譯 → 漢字台語讀音」的二次轉譯，語音失真，也切斷了和原文的連結。本規範直接從源語言的發音轉寫，用途有兩個：
 
-英日文轉台語目前沒有共識，所以這套規則**不模仿任何既有寫法**。教育部外來語表和專案的外來語詞典只拿來對照，不當成答案。每一條規則都是從國際音標（IPA）推出來的。
+- 讓台灣人用 POJ 唸出來，外國人聽得懂。
+- 新詞、專業詞一出現，馬上就有寫法。
 
+漢字不標聲調、不分音節，容易讓人誤以為「大家都唸一樣」。POJ 寫得出聲調和音節，而且每次轉寫都對照標準 IPA，發音就不會隨習慣慢慢走樣。
+
+### 2. 不模仿既有寫法，面向未來
+台語既有的外來語橫跨不同時代，來源和規則都不一樣，本來就不是單一系統。英日文轉台語也還沒有共識。所以本規範**不模仿既有寫法**，教育部外來語表只拿來對照，不當成答案。每一條規則都從 IPA 推出來。
+
+### 3. 宗旨：唸得出來，就盡量貼近原文
+- **符合原文發音，不是照字母轉寫**：同一個字母會因為重音、在詞頭、詞中或詞尾而唸法不同。
+- **避免日式唸法**：不讓英語重音消失，也不在每個子音後面補母音。
+- **唸得出來就照寫**：傳統 POJ 沒有、但照 POJ 字母唸就對的組合（ep、en、ot、ain…）直接用，不因為台語以前沒有就禁止。
+- **一個寫法只有一種唸法**：例如 th 永遠是送氣的 t，不會同時代表英文的 θ。
+
+### 4. 雙軌造詞
+- **音譯軌**：專有名詞、化學／藥名、單位、新科技名稱，用本規範音譯。
+- **本土構詞軌**：抽象概念、很長的複合詞（音譯超過 6 個音節），建議用台語造詞，或用縮寫的字母名（MCP → em-si-phí）。
+
+### 5. 非強制，由時間驗證
+本規範是建議標準，不強制。既有的台語外來語照舊用，使用者也可以自己變化。每一個規則都有開關，不同意某一點的人，只要改那一點的設定就好，不用看完整個討論歷程。最後哪個寫法留下來，交給實際使用決定。
+
+---
+
+## 二、整體架構（IPA → 台灣口腔濾網 → POJ）
+
+```text
+[ 英文原詞 ]──CMU 發音辭典──┐        [ 假名 ]──Wikipedia 日語 IPA 表──┐
+                            ▼                                         ▼
+               1. 定錨 IPA：音素、重音（英）／音高重音（日）
+                            │
+                            ▼
+               2. 語音濾網：送氣與清濁、弱讀、滑音、音節切分
+                            │
+                            ▼
+               3. POJ 正字：韻母（可唸原則）、純子音音節、變調逆推定調
+                            │
+                            ▼
+               [ POJ 拼寫 ＋ Rime 數字碼 ]
 ```
-英文字 ──CMU 發音辭典──▶ 英語 IPA ─┐
-                                  ├─▶ 共用 IPA→POJ 規則 ─▶ POJ ＋ Rime 數字碼
-假名 ──Wikipedia 日語 IPA 表──▶ 日語 IPA ─┘
-```
-
-下面的規則依主題分節。不同意某一點的人，只要改那一節提到的 JSON 設定就好，不用看完整個討論歷程。
-
-## 檔案與用法
 
 | 檔案 | 內容 |
 |---|---|
-| `ipa_to_poj_core_v4.json` | 英日共用：每個 IPA 音對應的 POJ 字母、合法韻母清單、不合法韻母的修法。 |
-| `eng_to_poj_deterministic_v4.json` | 英文：ARPAbet→IPA、送氣、音節切分、重音→聲調、各種開關、測試例。 |
+| `ipa_to_poj_core_v4.json` | 英日共用：IPA → POJ 字母、韻母（傳統＋可唸新韻）、修補表、純子音音節。 |
+| `eng_to_poj_deterministic_v4.json` | 英文：ARPAbet→IPA、送氣、音節切分、重音→聲調、開關、測試例。 |
 | `kana_to_poj_standard_v4.json` | 日文：假名→IPA、ん／っ／長音、音高重音→聲調、測試例。 |
-| `poj_translit.py` | 轉換程式。規則都從上面三個 JSON 讀，改 JSON 就會改變行為。 |
-| `verify.py`、`對照資料/` | 和教育部表、專案外來語詞典的逐條對照。 |
-| `工具/` | 產生 JSON 和測試例的程式。**不要重跑 `build_json.py`**，會把後來的修改蓋掉。 |
+| `poj_translit.py` | 執行程式，規則都從三個 JSON 讀。 |
 
 ```
 python3 poj_translit.py en acid "Lewis' acid"   ← 英文（需要 pip install cmudict）
 python3 poj_translit.py en --ipa "/ˈæs.ɪd/"     ← 辭典查不到的詞，直接給 IPA
 python3 poj_translit.py ja カメラ "す'し"        ← 日文；' 標在重音假名後
-python3 poj_translit.py ja --ipa "kaꜜmeɾa"      ← 直接給日語 IPA
 ```
 
-每行輸出：原詞、IPA、POJ、Rime 碼（格式和 taigi_poj 字典相同，o͘→oo、ⁿ→nn、數字是聲調）。
+每行輸出：原詞、IPA、POJ、Rime 碼（o͘→oo、ⁿ→nn、數字是聲調；純子音音節不帶數字）。
 
 ---
 
-## 一、子音
+## 三、核心轉換標準與音韻規則
 
-**送氣看實際發音。** 送氣的 [pʰ tʰ kʰ] 寫 ph th kh；不送氣或清化的 [p t k b̥ d̥ ɡ̊] 寫 p t k；真正的濁音 [b ɡ] 寫 b g；台語沒有 [d]，寫 l。
+### 1. 子音
 
-- 英文的 b/d/g 其實是清化的，所以寫 p/t/k；日文的 ば／が 是真濁音，所以寫 b/g。
-- 英文：[p t k tʃ] 只在詞首或重讀音節開頭送氣（party → phá-tì）。不重讀音節裡只有 t、ch 不送氣，p、k 照樣送氣（cookie → khú-khì）。要一律送氣：`options.aspiration` 改成 `always`。
-- 日文：詞首的清音送氣（カメラ → khá-mē-là），詞中不送氣。開關：`options.aspirate_initial`。
+**送氣與清濁照實際發音。**
 
-**緊連子音。** kl、phl、thl、tl、pl，以及 fl/fr → fl、θr → thl、ʃr／sl → sl，照原文緊連寫（through → thlú、flow → fló͘、free → flí、protein → phló͘-thin）。這些不是傳統 POJ 聲母，但比補母音更接近原音。要拆成合法 POJ：`options.cluster_mode` 改成 `epenthesis`。
-
-**去鼻化。** m/n/ng 開頭、又以鼻音收尾的音節，聲母改成 b/l/g。台語本來就沒有 mian，只有 bian，寫 mian 容易唸錯。例：man → bén、dementia → tī-bén-sià、ビタミン → bī-tá-bèng。開關：核心 `denasalize_on`。
-
-**f、v 當聲母（2026-12-09 起）。** 現代台灣人大多會發 f、v，所以照寫：physics → fí-jek-s、virus → vái-lì-s、vaccine → vak-sín、coffee → khá-fì。z 不加，因為 POJ 的 j 本來就唸 [dz～z]，多一個 z 只會讓同一個音有兩種寫法。設定：`options.modern_onsets`（清單裡有 f、v 才會用；清空回到 f→h、v→b）。
-
-**θ（英文 th）：一個寫法只有一種唸法。** POJ 的 th 只代表送氣的 t，所以：
-- 詞頭和詞中，θ 近似成送氣 t，寫 th：think → théng、therapy → thé-lī-phì、method → mé-thek。
-- 詞尾（和音節尾）寫成純子音 s：month → bán-s、health → hé-ò-s、path → phé-s、Bluetooth → plú-thu-s、athlete → é-s-li-t。ð 也一樣：with → úi-s。
-
-## 二、母音（英文）
-
-| IPA | 例 | POJ |
+| 源語言的音 | POJ | 例 |
 |---|---|---|
-| æ | acid、gas | e（只有接 k/ng 時退回 a，因為 ek/eng 會讀成 [ɪk ɪŋ]：bank → páng、black → pla̍k；其他照寫 e：man → bén、happy → hep-phì） |
-| ɪ（短） | sick、ship | 收尾時用 ek／eng（POJ 這兩個韻本來就唸 [ɪk ɪŋ]）：sick → se̍k |
-| i（長） | seek | i（接塞音見第四節：sī-k） |
-| ʊ（短 u） | book | u，接受 uk：book → pu̍k |
-| ɑ ʌ ə | politics、public、about | a（照美式發音） |
-| ɚ ɝ（r 色母音） | doctor、nurse | o͘：tak-tó͘、nō͘-s、misinformation → mi-s-ēng-fō͘-mé-siùⁿ |
-| ɔ oʊ | law、home | o͘ |
-| eɪ | late | e；接鼻音鼻化：rain → léⁿ（ran → lén） |
+| 送氣 [pʰ tʰ kʰ]（英文詞首、重讀音節開頭；日文詞首） | ph th kh | party → phá-tì、カメラ → khá-mē-là |
+| 不送氣或清化 [p t k b̥ d̥ ɡ̊]（英文的 b d g 其實是清化的） | p t k | book → pu̍k |
+| 真濁音 [b ɡ]（日文濁音） | b g | バッテリー → bat-té-lì |
+| [d]（台語沒有） | l | ドーパミン → lo͘-pá-bèng |
 
-**弱讀。**
+- 英文不重讀音節裡，只有 t、ch 不送氣（party → phá-tì），p、k 照樣送氣。設定：`options.aspiration`。
+- **f、v 照寫**：現代台灣人大多會發。physics → fí-jek-s、coffee → khá-fì。不加 z，因為 POJ 的 j 本來就唸 [dz～z]，多一個 z 只會讓同一個音有兩種寫法。設定：`options.modern_onsets`。
+- **θ（英文 th）**：POJ 的 th 只代表送氣 t。所以 θ 在詞頭、詞中近似成送氣 t，寫 th（think → théng、method → mé-thek）；在詞尾寫成純子音 s（month → bán-s、health → hé-ò-s）。ð 在詞尾也一樣（with → úi-s）。
+- **緊連子音**：kl、phl、thl、tl、pl、fl、sl 照原文緊連（protein → phló͘-thin、free → flí），比補母音更接近原音。設定：`options.cluster_mode`。
+- **去鼻化**：m/n/ng 開頭、又以鼻音收尾的音節，聲母改成 b/l/g。台語沒有 mian，只有 bian，寫 mian 容易唸錯。例：man → bén、dementia → tī-bén-sià。設定：核心 `denasalize_on`。
 
-- 不重讀的 ə 在阻塞音前唸 [ɪ]：acid → é-sek、method → mé-thek。
-- 不重讀的 ə 在 r 後面也唸 [ɪ]：polarization → pho͘-lā-lī-jé-siùⁿ。
-- 在 l、m、n 前和詞尾仍然寫 a。
+### 2. 母音（英文）
 
-**詞尾不重讀的 -in／-ən 唸成成音節鼻音 ng。** 例：melatonin → me-lā-thó͘-nǹg、insulin → éng-sā-lǹg。前面直接接母音時也一樣：ruin → lú-ǹg。
+| IPA | POJ | 例 |
+|---|---|---|
+| æ | e（接 k/ng 時退回 a） | acid → é-sek、happy → hep-phì、bank → páng |
+| ɪ（短） | 收尾時 ek／eng（POJ 這兩個韻本來就唸 [ɪk ɪŋ]） | sick → se̍k |
+| i（長） | i | sheep → sí-p |
+| ʊ | u（接受 uk） | book → pu̍k |
+| ɑ ʌ ə | a（照美式發音） | politics、public、about |
+| ɚ ɝ（r 色母音） | o͘ | doctor → tak-tò͘、misinformation → mi-s-ēng-fō͘-mé-siùⁿ |
+| ɔ oʊ | o͘ | home → hó͘--m̄ |
+| eɪ | e；接鼻音時鼻化 eⁿ | rain → léⁿ |
 
-**-tion、-sion 這類顎化音後面改寫 iuⁿ。** [ʃ ʒ tʃ dʒ] 是顎化音，POJ 的 si、ji、chi 本來就唸成顎化的 [ɕi]，所以要帶 i 才對；但 i 後面不能接成音節的 ng，最接近 [ən̩] 的合法寫法是鼻化的 iuⁿ。例：nation → né-siùⁿ、vision → ví-jiùⁿ、question → khóe-s-chiùⁿ、mission → mí-siùⁿ。設定：`syllabic_nasal.after_palatal`，改成 `null` 回到 sńg。
+**弱讀與成音節鼻音：**
+- 不重讀的 ə 在阻塞音前和 r 後面唸 [ɪ]：acid → é-sek、polarization → pho͘-lā-lī-jé-siùⁿ。
+- 不重讀的 i + ə 併成一個音節：dementia → tī-bén-sià。
+- 詞尾不重讀的 -ən／-ɪn 是成音節鼻音 ng：melatonin → me-lā-thó͘-nǹg、ruin → lú-ǹg。
+- **-tion、-sion** 這類顎化音後面寫 iuⁿ。POJ 的 si 本來就唸 [ɕi]，i 後面不能接成音節 ng，最接近的寫法是鼻化 iuⁿ：nation → né-siùⁿ、vision → ví-jiùⁿ。
 
-**不重讀的 i + ə 併成一個音節。** 例：dementia → tī-bén-sià、pneumonia → nū-mó͘-nià。
+**滑音：**
+- u／ʊ 後面接母音，寫出 w 滑音：Lewis → lú-ùi-s、situation → si-chū-óe-siùⁿ。
+- o͘、au 後面接母音是斷開的，不寫：retroactively → le-tlō͘-ak-tī-v-lì（retro-actively）。
+- j 滑音和前面的 i 重複，所以不寫：geopolitics → chi-ō͘-phá-lā-tek-s。
+- w 遇到重讀的 o͘ 時，自己成一個 u 音節：world → ū-ó͘-t。
 
-**母音相連時的滑音。** 英語在兩個母音之間會帶出滑音。
+### 3. 韻母：可唸原則
 
-- w 滑音只在 u／ʊ 後面寫出來：Lewis → lú-ùi-s、situation → si-chū-óe-siùⁿ、fluid → flú-ùi-t。拿掉的話音節雖然少，但聲音不對。o͘（oʊ）和 au（aʊ）後面接母音是斷開的，不寫滑音：retroactively → le-tlō͘-ak-tī-v-lì（retro-actively）、cooperation → khō͘-a-phā-lé-siùⁿ。寫成 oak 會被讀成 POJ 的 [uak]。
-- j 滑音不寫，因為和前面的 i 重複：geopolitics → chi-ō͘-phá-lā-tek-s、science → sái-àn-s。
-- 設定：`hiatus_glides.written`。改成 `[]` 是都不寫，`["w","j"]` 是都寫。
+字母一律照 POJ 原本的音值：e 是 [e～ɛ]，o 在韻尾前是 [ɔ]。唸得出來就照寫：
 
-**w 遇到重讀的 o͘，自己成一個 u 音節。** 例：water → ū-ó͘-tò͘、world → ū-ó͘-t。
+| 韻 | 例 |
+|---|---|
+| en、et、em、ep | pen → phén、let → le̍t、step → s-te̍p |
+| on、ot | own → ón、thought → tho̍t |
+| ain、aim、aun | find → fáin、time → tháim、down → táun |
+| um、uin、oen、ie… | room → lúm、win → úin、when → oén |
+| 日文 en | センター → sén-tà |
 
-## 三、音節切分（英文）
+只有兩種情況要改寫：
+1. **會被讀錯的**：ɛ/æ 接 k、ng 不能寫成 ek/eng（bank → páng）。
+2. **POJ 慣例**：o͘ 接韻尾寫成 o，因為兩者同音。o͘ + m 拆成輕聲 m（home → hó͘--m̄，只用在英文）。
 
-**子音歸哪個音節，照這個順序決定：**
+設定：核心 `rime_policy.mode`。改成 `legal_poj` 就只用傳統 POJ 韻。
 
-1. **母音前面的子音當下一音節的聲母**，能緊連就緊連（R1，取最長的合法英語聲母）：replace → li-phlé-s、spring → s-pléng。
-2. **例外：詞中不重讀音節開頭的 s + l/m/n/w 拆開**，s 歸前一個音節。英語詞中的 sl、sm、sn 幾乎都跨詞素界線（-ous-ly、-less-ly），所以 rigorously → lek-kā-lī-s-lì、carelessly → khé-lā-s-lì。s + 塞音（mistake）和重讀音節（asleep → ā-slí-p）不拆。
-3. **母音後面的子音**：是 POJ 韻尾（p t k m n ng）就當韻尾；不是的話，獨立成純子音音節（第四節）。所以不會出現 phlés 這種寫法，因為 POJ 音節不能以 s 結尾。
-4. **重讀短母音（ɪ ɛ æ ʌ）後面的單一塞音兼當前一音節的韻尾**，條件是母音和子音都不會因此走樣：happy → hep-phì、epigenetic → ep-phā-…、ticket → thek-khek。會走樣的就不兼：city 的 ɪ+t 會變成 ek，所以寫 sí-tì。開關：`options.ambisyllabic_stops`。
+### 4. 音節結構：純子音音節
 
-其他：
-- 入聲韻尾後面接母音時，補一個同部位的聲母（R6）。
-- r 後面接母音時，r 移到下一個音節開頭：corona → khā-ló͘-nà。
-- **字首和字根中間斷開。** 只用在子音結尾的字首（mis、dis、un、non、over、inter、post、super），而且整個字的 CMU 發音開頭要真的是這個字首。字首的子音不往後連：misinformation → mi-s-ēng-…、unusual → ān-iú-jiu-ò͘。disaster、unanimous 這類假字首不會被拆開。字首清單在 `boundary_prefixes`。
-
-## 四、POJ 寫不出來的韻尾：純子音音節
-
-POJ 的韻尾只有 p t k h m n ng。如果硬寫其他韻尾，會變成不合法的 POJ；如果每個子音都補一個母音，又會變成日式唸法（gasu）。
-
-**規則：多出來的子音用連字號獨立出來，不加母音、不標調**，表示這是很輕的氣音或附著音，不是完整的音節。
+POJ 的韻尾只有 p t k h m n ng。其他子音如果硬塞進韻尾，就不是 POJ；如果補一個母音，又變成日式唸法（gasu）。所以**多出來的子音用連字號獨立出來，不加母音、不標調**，表示這是很輕的附著音。
 
 | 情況 | 例 |
 |---|---|
-| s、ch、h 等擦音韻尾 | gas → ké-s、bus → pá-s、match → mé-ch、nurse → nó͘-s |
-| 一串韻尾子音（最多留兩個） | texts → the̍k-s、glimpsed → kléng-st、strengths → s-tléng-s |
+| 擦音韻尾 | gas → ké-s、match → mé-ch、love → lá-v |
+| 一串韻尾子音（最多留兩個） | texts → the̍k-s、glimpsed → kléng-st |
 | 字頭的 s 子音群 | spring → s-pléng、smartphone → s-mat-fon |
-| **長母音接塞音**（i、eɪ、oʊ、u） | sheep → sí-p、seek → sí-k、late → lé-t、code → khó͘-t、cute → khiú-t |
-| 雙母音接塞音 | like → lái-k、about → ā-páu-t |
-| 暗 l 後面接不上的子音 | world → ū-ó͘-t、bold → pó͘-t |
+| 長母音、雙母音接塞音（保留長音感） | sheep → sí-p、like → lái-k、code → khó͘-t |
+| 暗 l 後面接不上的子音 | world → ū-ó͘-t |
 
-- 長母音那一節維持第 7 調的長音，尾音也保留。短母音照樣是入聲：sick → se̍k、let → le̍t、book → pu̍k。
-- 字尾的 z、ʒ 照英語的實際發音清化成 s：cookies → khú-khì-s。
-- 純子音音節是單純標音，所以 f、v 保留原字母：love → lá-v、laugh → lé-f（當聲母也寫 f、v，見第一節）。對照表在核心 `epenthesis.bare_letters`。
-- 韻尾後面只剩不除阻的塞音時就省略：bank → páng、act → a̍k。
-- Rime 碼裡純子音音節不帶數字：gas → `ke2 s`。
-- 開關：`options.bare_consonants` 改成 `false`，會回到補母音的寫法（kē-su、sih）。
+- 短母音照樣是入聲：sick → se̍k、let → le̍t。
+- 字尾的 z 清化成 s：cookies → khú-khì-s。
+- 韻尾後面只剩不除阻的塞音時就省略：bank → páng。
+- 設定：`options.bare_consonants`。
 
-## 五、暗 l（音節尾的 l）
+**暗 l**（音節尾的 [ɫ]）音色接近 o：在後母音後面併進 o͘（Google → kú-kò͘）；在前母音後面自己成一個音節，接得上子音就寫 o（film → fí-òm、help → hé-op），否則寫 o͘（health → hé-ò-s）。
 
-音節尾的 l 是 [ɫ]，音色接近 o，所以當成母音處理：
+### 5. 音節切分與連字號
 
-- 在後母音或 r 色母音後面，併進 o͘：Google → kú-kò͘、world → ū-ó͘-t。
-- 在前母音後面，自己成一個音節。後面的子音能接上就寫 o（film → fí-òm、help → hé-op、milk → mí-ok），接不上或單獨出現就寫 o͘（health → hé-ò-s、selfie → sé-ō͘-fi）。
+- 詞內音節用 `-` 連接，詞與詞之間用空白。
+- **子音歸屬**：
+  1. 母音前的子音當下一音節的聲母，能緊連就緊連：replace → li-phlé-s。
+  2. 母音後的子音，是 POJ 韻尾就收進前一音節，不是就獨立成純子音音節。
+  3. 詞中不重讀音節開頭的 s + l/m/n 要拆開（多半跨詞素）：rigorously → lek-kā-lī-s-lì。
+  4. 重讀短母音後的單一塞音兼當前一音節的韻尾，但母音、子音都不能因此走樣：happy → hep-phì；city 會走樣，所以寫 sí-tì。
+- **字首界線**：mis-、dis-、un- 等子音結尾的字首，子音不往後連：misinformation → mi-s-ēng-…。
+- **縮寫**：全大寫 2～6 個字母的縮寫唸字母名，重音在最後一個：MCP → em-si-phí、DNA → ti-en-é。
 
-對照表在核心 `coda_vocalize`。
+### 6. 變調逆推（寫本調、讀變調）
 
-## 六、韻母：可唸原則
+台語多音節詞除了最後一個音節都會變調。所以照**變調後**的音高選寫法，讓照字面唸的人，音高剛好落在原文的重音上。
 
-**唸得出來就照寫。** 字母一律照 POJ 原本的音值：e 是 [e～ɛ]，o 在韻尾前是 [ɔ]。所以傳統 POJ 沒有的韻，只要照字母唸就對，就直接用：
-
-| 韻 | 例 | 以前的改寫 |
-|---|---|---|
-| en、et、em、ep | pen → phén、let → le̍t、them → lém、step → s-te̍p | phián、lia̍t、liám、s-tia̍p |
-| on、ot | own → ón、thought → tho̍t | óng、tho̍k |
-| ain、aim、aun | find → fáin、time → tháim、down → táun | 鼻化 háiⁿ、tháiⁿ、táuⁿ |
-| um、uin、oen、ie… | room → lúm、win → úin、when → oén、yet → ie̍t | lún、úiⁿ、oán、ia̍t |
-| 日文 en | センター → sén-tà、テント → thén-tò͘ | sián-tà |
-
-**還是要改寫的情況：**
-- 會被讀錯的：ɛ + k/ng 不能寫 ek/eng，因為 POJ 的 ek、eng 唸 [ɪk ɪŋ]。o͘ 接韻尾寫成 o（op、ok、ong、on、ot），因為兩者同音。
-- 長母音、雙母音接塞音，照第四節寫成長音加純子音：right → lái-t、seek → sí-k。
-- o͘ + m 拆成 o͘ 加一個輕聲 m：home → hó͘--m̄、genome → chí-no͘--m̄。這條只用在英文；日文 コン 照實寫 kom。
-- m/n/ng 開頭、鼻音收尾的音節仍然去鼻化（第一節）：man → bén。
-
-設定：核心 `rime_policy.mode`。改成 `legal_poj` 會回到只用傳統 POJ 韻、照 `rime_repair` 改寫的方式。新增的韻列在 `rime_policy.extra_finals`。
-
-修法表在核心 `rime_repair`，合法韻母清單在 `legal_finals`。
-
-## 七、聲調
-
-**預設是變調逆推（`sandhi`，2026-12-09 採用）**，見下方說明。原本的 sebastian 方案（`options.tone_scheme` 改成 `sebastian`）：
-
-| 音節 | 聲調 |
-|---|---|
-| 重讀 | 7 |
-| 不重讀 | 2 |
-| 重讀入聲 | 4 |
-| 不重讀入聲 | 8 |
-| 母音相連補出的 u／o 音節 | 1 |
-| 純子音音節 | 不標調 |
-
-- 字尾不加 -h，因為不重讀的第 2 聲本身就短促。
-- 舊的 v3 方案（主重音 2、次重音 7、不重讀 3）還保留，`tone_scheme` 改成 `v3` 就能用。
-
-**變調逆推方案（`sandhi`，預設）。** 台語多音節詞除了最後一個音節都會變調，所以「寫的調」和「唸出來的音高」不同。這個方案照**變調後**的音高選寫法，讓照字面唸的人，音高剛好落在英語的重音上：
-
-| 音節 | 非詞尾（會變調） | 詞尾（不變調） |
+| 英文音節 | 非詞尾（會變調） | 詞尾（不變調） |
 |---|---|---|
 | 主重音 | 2（變調後高平 44） | 2（高降） |
 | 次重音 | 1（變調後中平 33） | 1 |
 | 不重讀 | 7（變調後低降 21） | 3（低） |
 | 入聲重讀 | 4（變調後高促） | 8 |
 | 入聲不重讀 | 8（變調後低促） | 4 |
+| 純子音音節 | 不標調 | 不標調 |
 
-例：acid → é-sek、banana → pā-né-nà、melatonin → me-lā-thó͘-nǹg。日文也預設用 `sandhi`（`kana` 的 `options.tone_scheme`；改成 `citation` 回到下面的原始音高對應）。
+| 日文音節（東京音高重音） | 非詞尾 | 詞尾 |
+|---|---|---|
+| 重音核、高 | 2 | 重音核 2、高 1 |
+| 低 | 7 | 3 |
+| 第一音節低升的長音節 | 1 | 2 |
+| 入聲高／低 | 4／8 | 8／4 |
 
-**日文**來自東京話的音高重音：
+- 例：acid → é-sek（高－低，重音在前），banana → pā-né-nà。
+- 片假名詞沒標重音時，重音放在倒數第 3 拍；平假名、漢字詞預設平板。要準確就標 ' 或給 IPA。
+- 設定：英文 `options.tone_scheme`（`sandhi`／`sebastian`／`v3`），日文 `options.tone_scheme`（`sandhi`／`citation`）。
 
-| 音節 | 聲調 |
-|---|---|
-| 重音所在的音節 | 2 |
-| 其他高音節 | 1 |
-| 低音節 | 3 |
-| 第一音節「低→高」的長音節 | 9 |
-| 入聲（高） | 8 |
-| 入聲（低） | 4 |
-
-- 片假名詞沒有標重音時，用外來語的通則，也就是重音在倒數第 3 拍；平假名和漢字詞預設平板。要準確就標 ' 或直接給 IPA。
-
-## 八、日文
+### 7. 日文
 
 假名轉 IPA 照 Wikipedia Help:IPA/Japanese：し ɕi、ち tɕi、つ tsɯ、ふ ɸɯ、ひ çi、に ɲi、ら行 ɾ。
 
-- **ん** 照實際讀法：p/b/m 前讀 [m] → m；t/d/n/r 前讀 [n] → n；k/g 前、詞尾、母音和擦音前 → ng。
-- **っ** 是真的疊子音：k 前 → -k、p 前 → -p、t/ts/ch/s 前 → -t；只有在母音前或詞尾才寫 -h。
-- **えい、おう** 照東京話讀成長音 [eː] [oː]：せい → se，不會出現 POJ 沒有的 ei。
-- 例：ワクチン → ōa-kú-chèng、ドーパミン → lo͘-pá-bèng、バッテリー → bat-té-lì、コンピューター → khom-piú-tà。
-
-## 九、查不到的詞
-
-- CMU 辭典沒有的英文字，會先試「已知字＋字尾」（influencer = influence + -er），再試「字首＋已知字」，最後試拆成兩個已知字（cryptocurrency = crypto + currency）。
-- 完全新造的字（emoji、Ozempic）要用 `--ipa` 給音標。
-- 全大寫的縮寫（2～6 個字母）唸字母名，重音在最後一個字母：MCP → em-si-phí、DNA → ti-en-é。開關：`options.spell_acronyms`。
-- 漢字要先換成假名。裝了 `pykakasi` 會自動換，但讀音可能錯。
+- **ん** 照實際讀法：p/b/m 前寫 m，t/d/n/r 前寫 n，其他寫 ng。
+- **っ** 是真的疊子音：照下一個子音寫 -k/-p/-t，只有在母音前或詞尾才寫 -h。
+- **えい、おう** 照東京話讀成長音：せい → se。
 
 ---
 
-## 使用原則（不是程式規則）
+## 四、轉寫實戰範例
 
-- 這是建議標準，不強制。既有的台語外來語照舊用，最後哪個寫法留下來，交給使用來決定。
-- 一個詞一種標準寫法；有人用別的寫法時，可以註明它和 IPA 基準差在哪裡。
-- **雙軌**：專有名詞、化學／藥名、單位、新科技名稱走音譯；抽象概念和很長的複合詞（音譯超過 6 個音節）建議用台語造詞，或用縮寫的字母名。
+以下全部是程式實際輸出（聲調為變調逆推）。
 
-## 檢查結果
+### A. 日文
 
-- **可唸性**：CMU 全辭典 117,493 個英文詞全部轉過。除了 8 個沒有母音的感嘆詞（hmm、shh…），每個帶母音的音節不是傳統 POJ 韻，就是第六節列出的可唸新韻。另外刻意保留的有：緊連子音（含 fl）、f/v 聲母、uk，以及第四節的純子音音節。
-- **撞碼**：常用 2 萬詞裡仍有同碼。大多是 POJ 本身分不出來的（l/r、f/h、英文幾個 a 類母音），而且集中在短的基礎單字。基礎單字本來就有台語說法，不需要音譯。
-- **和教育部外來語表對照**（169 條，只當參考）：不計聲調完全相同 27.8%。差異幾乎都是刻意的：教育部照台語習慣在詞尾加 -h、詞中寫送氣，這些在日語 IPA 裡沒有根據；聲調也是台語化的，不是日語音高。逐條結果在 `對照資料/`（○ 完全相同、△ 只差聲調、× 拼音不同）。
+| 原詞 | IPA | POJ | 說明 |
+|---|---|---|---|
+| カメラ | kʰaꜜ.me.ɾa | khá-mē-là | 詞首 k 送氣；重音核在第一拍，寫 2，後面低 |
+| アニメ | aꜜ.ɲi.me | á-nī-mè | 日語 IPA 沒有喉塞，詞尾不加 -h |
+| ワクチン | wa.kɯꜜ.tɕiɴ | ōa-kú-chèng | 詞尾的 ん [ɴ] 寫 ng |
+| バッテリー | bat.teꜜ.ɾiː | bat-té-lì | っ 是疊音 t，寫 -t；ば 是真濁音 b |
+| センター | seꜜn.taː | sén-tà | t 前的 ん 是 [n]，照可唸原則寫 en |
 
-## 和使用者 v3 的差別
+### B. 科技與商業
 
-| 位置 | v3 | v4 |
-|---|---|---|
-| 日文 つ | chhu（把臺羅 tsu 當成送氣） | chu（詞首 chhu） |
-| 日文 せい、ろん | sei、lon（不合法） | se、long |
-| 日文 っ | 一律 -h | 照下一個子音寫 -k/-p/-t |
-| 英文 of | àb（POJ 沒有 -b 韻尾） | ā-v（純子音音節） |
-| 英文 ER | al（POJ 沒有 -l 韻尾） | o͘ |
-| 英文 R2 | thíà（一個音節兩個調號） | 分成兩個音節 |
-| ARPAbet 表和 IPA 表 | 兩份互相不一致 | 合併到共用核心，只有一份 |
+| 原詞 | IPA（美式） | POJ | 說明 |
+|---|---|---|---|
+| podcast | ˈpʰɔd.ˌkʰæst | phot-khe-st | 詞尾 -st 獨立成純子音，不補 -suh |
+| blockchain | ˈblɑk.ˈtʃeɪn | plak-chhéⁿ | eɪ 接鼻音鼻化 |
+| smartphone | ˈsmɑɹt.ˌfoʊn | s-mat-fon | 字頭 s 獨立；f 照寫 |
+| omnichannel | ˈɑm.ni.ˌtʃæ.nəl | ám-nī-chhe-nò͘ | 暗 l 併進 o͘ |
+| transaction | tʰɹæn.ˈzæk.ʃən | thlēn-jak-siùⁿ | æn 照寫 en；æk 退回 ak；-tion 寫 siuⁿ |
+| algorithm | ˈæl.ɡə.ˌɹɪ.ðəm | é-ō͘-kā-li-làm | 前母音後的暗 l 自成音節 |
+| MCP | ɛm+si+ˈpʰi | em-si-phí | 縮寫唸字母名，重音在最後 |
+
+### C. 醫學
+
+| 原詞 | IPA（美式） | POJ | 說明 |
+|---|---|---|---|
+| melatonin | ˌmɛ.lə.ˈtʰoʊ.nɪn | me-lā-thó͘-nǹg | 詞尾不重讀 -ɪn 是成音節 ng |
+| dementia | dɪ.ˈmɛn.ʃə | tī-bén-sià | 去鼻化 m→b；i+ə 併音節 |
+| placebo | pʰlə.ˈsi.boʊ | phlā-sí-pò͘ | 保留緊連 phl，不刪 l |
+| semaglutide | ˈsi.mə.ˌɡlut.ˌtaɪd | sí-mā-klat-thai-t | 雙母音接塞音：長音加純子音 -t |
+| immunotherapy | ˌɪ.mju.noʊ.ˈθɛ.ɹɪ.pi | i-miū-nō͘-thé-lī-phì | θ 在詞中寫 th（送氣 t） |
+| pandemic | pʰæn.ˈdɛ.mɪk | phēn-té-mek | ɪk 寫 ek |
+| genomics | ˌdʒi.ˈnoʊ.mɪks | chi-nó͘-mek-s | 詞尾 s 獨立 |
+| microbiome | ˈmaɪ.ˌkɹoʊ.ˌbaɪ.ˌoʊm | mái-khlo͘-pai-o͘--m̄ | o͘ + m 拆成輕聲 m |
+
+### D. 邊界測試
+
+| 現象 | 原詞 | POJ | 說明 |
+|---|---|---|---|
+| 重音位移 | photograph／photography | fó͘-tā-kle-f／fā-thá-klī-fì | 衍生詞重音不同，每次都重新查 IPA |
+| 弱讀 ə | banana | pā-né-nà | 重讀音節唸高，弱讀唸低 |
+| 長短母音 | sheep／ship | sí-p／sek | 長音保留 7 調長音感，短音入聲 |
+| 詞素界線 | retroactively | le-tlō͘-ak-tī-v-lì | retro-actively 斷開，不寫 w 滑音 |
+| 詞尾 θ | month／health | bán-s／hé-ò-s | th 只代表送氣 t，詞尾 θ 寫 s |
+
+---
+
+## 五、檢查結果
+
+- **可唸性**：CMU 全辭典 117,493 個英文詞全部轉過。除了 8 個沒有母音的感嘆詞（hmm、shh…），每個帶母音的音節不是傳統 POJ 韻，就是第三節列出的可唸新韻。
+- **撞碼**：常用 2 萬詞裡仍有同碼，大多是 POJ 本身分不出來的（l/r、幾個 a 類母音），而且集中在短的基礎單字。基礎單字本來就有台語說法，不需要音譯。
+- **和教育部外來語表對照**（日文 169 條，只當參考）：不計聲調完全相同 26%。差異幾乎都是刻意的：教育部在詞尾加 -h、詞中寫送氣，這些在日語 IPA 裡沒有根據；聲調也是台語化的，不是日語音高。
+
+## 六、延伸討論
+
+- **變調的實證**：不同年齡層、不同腔調的人看到陌生的外來語 POJ，會不會真的照連讀變調來唸？需要實際測試來校準變調逆推。
+- **顎化**：POJ 的 si、chi 會自動顎化。英文不顎化的 /si/（seek）目前接受顎化讀法；要不要另外標示？
+- **音節上限**：超過 6～7 個音節時口語會吃力。全音譯和本土構詞的切換點要怎麼定？
+- **多語源**：同一個概念在英、德、日文唸法不同時，要以哪一個為準？
+- **其他語言**：核心是 IPA，德、法、西班牙、瑞典語可以用 `--ipa` 輸入；之後可以再加一個「通用 IPA」模式，處理這些語言不送氣的 p/t/k。
+- **輸入法**：本規範已經做成 Rime 的英文→POJ 反查（常用 3 萬字），打 ` 加英文字就會出現 POJ。
