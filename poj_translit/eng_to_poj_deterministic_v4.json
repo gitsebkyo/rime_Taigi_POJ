@@ -1,0 +1,505 @@
+{
+ "meta": {
+  "name": "Deterministic English to POJ via IPA",
+  "version": "4.0.0",
+  "description": "English word -> broad IPA (CMU Pronouncing Dictionary via ARPAbet, or IPA typed in) -> narrow IPA -> syllables (R1-R6) -> POJ through ipa_to_poj_core_v4.json. Stress -> tone.",
+  "core": "ipa_to_poj_core_v4.json"
+ },
+ "changes_from_v3": [
+  "The phone tables (consonants, vowels) moved to the shared core file, so English and Japanese can no longer drift apart. v3 had two copies (ARPAbet and IPA) that already disagreed: the syllabic 'AH0 L -> ò͘' rule existed only for ARPAbet.",
+  "Your axioms are kept and now explained by narrow IPA: English /p t k/ are aspirated [pʰ tʰ kʰ] -> ph th kh; English /b d ɡ/ are devoiced [b̥ d̥ ɡ̊] -> p t k. (Japanese /b ɡ/ are fully voiced, which is why they stay b g there.)",
+  "ER -> a (v3 'al' ended in l, which POJ cannot write). Post-vocalic r is dropped (car -> khá).",
+  "Final fricatives get an epenthetic syllable (bus -> pá-sù, of -> à-bù). v3's 'àb' ended in b, which POJ cannot write.",
+  "Dark coda l is vocalized: ə+l -> o͘ (Google kú-kò͘, as v3), i+l -> iu, a+l -> au.",
+  "R2 vowel hiatus: v3 'thíà' put two tone marks on one syllable. Now a falling sequence merges only if POJ has that final; otherwise the vowels stay separate syllables: theory -> thí-à-lì.",
+  "R3 checked syllables can only carry tone 4 or 8 in POJ. v3 'á-sìt', 'kláp', 'thōp' put tones 3/2/7 on checked syllables. Now stressed checked -> 8, unstressed -> 4: acid á-sit, globulin kla̍p.",
+  "Eigenvalue: v3 expected 'liū' (tone 7) although /juː/ is unstressed; the stress rule gives liù.",
+  "R4 tight clusters (kl, phl, thl…) are kept as your design, but they are not legal POJ initials. options.cluster_mode = 'epenthesis' gives legal POJ instead (khu-lá…)."
+ ],
+ "principles": [
+  "E1 Pronunciation source: CMU Pronouncing Dictionary (American, ARPAbet with stress 0/1/2), converted by arpabet_to_ipa. Or type IPA directly with ˈ ˌ and syllable dots.",
+  "E2 Narrow IPA: /p t k tʃ/ are aspirated at the start of a word or of a stressed syllable, never after s; elsewhere unaspirated. /b d ɡ dʒ/ -> devoiced. Coda /l/ -> dark [ɫ].",
+  "E3 Syllables: R1 a single consonant between vowels is the next onset; longer clusters give the next syllable the longest legal English onset. Dictionary syllable dots are ignored (R1 decides), stress marks are kept. R1b: after a stressed lax vowel a single stop is ambisyllabic (coda and onset).",
+  "E4 Stress -> tone: options.tone_scheme picks a table in tone_schemes ('sebastian' = stressed 7 / unstressed 2 / unstressed checked 8 / inserted syllable 1; 'v3' = the old 2/7/3).",
+  "E5 Epenthetic syllables (from clusters or final fricatives) are unstressed."
+ ],
+ "options": {
+  "cluster_mode": "tight",
+  "aspiration": "phonetic",
+  "ambisyllabic_stops": true,
+  "tone_scheme": "sandhi",
+  "bare_consonants": true,
+  "spell_acronyms": true,
+  "modern_onsets": [
+   "f",
+   "v"
+  ]
+ },
+ "options_note": "aspiration: phonetic = /p t k tʃ/ aspirated only word-initially or before a stressed vowel (standard English allophony; party -> phá-tì) / always = v3 axiom (phá-thì). ambisyllabic_stops: a stressed lax vowel (ɪ ɛ æ ʌ ʊ) cannot end a stressed English syllable, so a single following stop also closes it (globulin -> kla̍p-pià-lìn, happy -> ha̍p-pì).",
+ "cj_before": [
+  "u",
+  "ʊ",
+  "uː",
+  "ə"
+ ],
+ "cj_note": "Consonant + j is one onset before u/ʊ (cute, value -> liù) and before unstressed ə (pneumonia -> -niá, dementia -> -sia).",
+ "lax_vowels": [
+  "ɪ",
+  "ɛ",
+  "æ",
+  "ʌ"
+ ],
+ "arpabet_to_ipa": {
+  "AA": "ɑ",
+  "AE": "æ",
+  "AH": "ʌ",
+  "AH0": "ə",
+  "AO": "ɔ",
+  "AW": "aʊ",
+  "AY": "aɪ",
+  "EH": "ɛ",
+  "ER": "ɝ",
+  "ER0": "ɚ",
+  "EY": "eɪ",
+  "IH": "ɪ",
+  "IY": "i",
+  "OW": "oʊ",
+  "OY": "ɔɪ",
+  "UH": "ʊ",
+  "UW": "u",
+  "B": "b",
+  "CH": "tʃ",
+  "D": "d",
+  "DH": "ð",
+  "F": "f",
+  "G": "ɡ",
+  "HH": "h",
+  "JH": "dʒ",
+  "K": "k",
+  "L": "l",
+  "M": "m",
+  "N": "n",
+  "NG": "ŋ",
+  "P": "p",
+  "R": "ɹ",
+  "S": "s",
+  "SH": "ʃ",
+  "T": "t",
+  "TH": "θ",
+  "V": "v",
+  "W": "w",
+  "Y": "j",
+  "Z": "z",
+  "ZH": "ʒ"
+ },
+ "english_diphthongs": [
+  "aɪ",
+  "aʊ",
+  "eɪ",
+  "oʊ",
+  "ɔɪ"
+ ],
+ "aspirate": {
+  "p": "pʰ",
+  "t": "tʰ",
+  "k": "kʰ",
+  "tʃ": "tʃʰ",
+  "ts": "tsʰ"
+ },
+ "devoice": {
+  "b": "b̥",
+  "d": "d̥",
+  "ɡ": "ɡ̊",
+  "dʒ": "d̥ʒ̊"
+ },
+ "legal_onsets": [
+  "b l",
+  "b ɹ",
+  "d w",
+  "d ɹ",
+  "f l",
+  "f ɹ",
+  "k l",
+  "k w",
+  "k ɹ",
+  "p l",
+  "p ɹ",
+  "s k",
+  "s k w",
+  "s k ɹ",
+  "s l",
+  "s m",
+  "s n",
+  "s p",
+  "s p l",
+  "s p ɹ",
+  "s t",
+  "s t ɹ",
+  "s w",
+  "t w",
+  "t ɹ",
+  "ɡ l",
+  "ɡ w",
+  "ɡ ɹ",
+  "ʃ ɹ",
+  "θ ɹ"
+ ],
+ "tight_clusters": {
+  "pʰl": "phl",
+  "pʰɹ": "phl",
+  "b̥l": "pl",
+  "b̥ɹ": "pl",
+  "kʰl": "khl",
+  "kʰɹ": "khl",
+  "ɡ̊l": "kl",
+  "ɡ̊ɹ": "kl",
+  "tʰɹ": "thl",
+  "d̥ɹ": "tl",
+  "pl": "pl",
+  "pɹ": "pl",
+  "kl": "kl",
+  "kɹ": "kl",
+  "tɹ": "tl",
+  "fl": "hl",
+  "fɹ": "hl",
+  "θɹ": "thl",
+  "ʃɹ": "sl",
+  "sl": "sl"
+ },
+ "linking_and_compression_rules": [
+  {
+   "id": "R1_coda_to_onset_linking",
+   "rule": "A single consonant between two vowels is the onset of the next syllable (dictionary dots are ignored).",
+   "example": "ˈæs.ɪd -> á-sit"
+  },
+  {
+   "id": "R1b_ambisyllabic_stop",
+   "rule": "Stressed lax vowel (ɪ ɛ æ ʌ ʊ) + single stop + vowel: the stop is also the coda of the stressed syllable.",
+   "example": "ˈɡlɑb.jə -> kla̍p-pià (with R6); ˈhæpi -> ha̍p-pì"
+  },
+  {
+   "id": "R2_vowel_hiatus",
+   "rule": "English diphthongs (aɪ aʊ eɪ oʊ ɔɪ) are one vowel already. Two separate dictionary vowels always stay two syllables (one tone each), so the syllable count and stresses match the dictionary.",
+   "example": "ˈθiː.ə.ri -> thí-à-lì"
+  },
+  {
+   "id": "R3_final_stop_checked_tone",
+   "rule": "Coda stops are checked codas -p/-t/-k without an extra vowel; their tone is 8 (stressed) or 4 (unstressed).",
+   "example": "ˈæs.ɪd -> á-sit"
+  },
+  {
+   "id": "R4_tight_liquid_clusters",
+   "rule": "options.cluster_mode = tight: stop + l/r onsets fuse (phl, pl, khl, kl, thl, tl). = epenthesis: the first consonant gets its own syllable with u.",
+   "example": "ɡlɑb -> kla̍p (tight) / ku-la̍p (epenthesis)"
+  },
+  {
+   "id": "R5_lateral_palatal_fusion",
+   "rule": "/l j/ across syllables: j makes the next syllable li-.",
+   "example": "ˈaɪ.ɡənˌvæl.juː -> ái-kàn-bā-liù"
+  },
+  {
+   "id": "R6_checked_coda_onset_gemination",
+   "rule": "Core C7: checked coda + vowel-initial syllable -> copy the plain stop.",
+   "example": "kla̍p-ià -> kla̍p-pià"
+  }
+ ],
+ "verification_cases": [
+  {
+   "word": "Lewis' acid",
+   "input": "Lewis acid",
+   "ipa": "ˈlu.wɪs ˈæ.sɪd̥",
+   "poj": "lú-ùi-s é-sek",
+   "code": "lu2 ui3 s e2 sek4",
+   "v3_expected": "lū-úi-su ē-se̍k (user's own spelling)",
+   "note": "Glide w inserted between u and ɪ; unstressed ə before d is [ɪ] -> ek; æ -> e; tone_scheme 'sebastian'."
+  },
+  {
+   "word": "Google",
+   "input": "/ˈɡuː.ɡəl/",
+   "ipa": "ˈɡ̊u.ɡ̊əɫ",
+   "poj": "kú-kò͘",
+   "code": "ku2 koo3",
+   "v3_expected": "kú-kò͘",
+   "note": "Dark l after ə -> o͘."
+  },
+  {
+   "word": "Eigenvalue",
+   "input": "/ˈaɪ.ɡənˌvæl.juː/",
+   "ipa": "ˈaɪ.ɡ̊ən.ˌvæ.lju",
+   "poj": "ái-kān-ve-liù",
+   "code": "ai2 kan7 ve1 liu3",
+   "v3_expected": "ái-kàn-bā-liū",
+   "note": "R5: l + j -> li-."
+  },
+  {
+   "word": "Immunoglobulin",
+   "input": "/ˌɪm.jə.noʊˈɡlɑːb.jə.lɪn/",
+   "ipa": "ˌɪ.mjə.noʊ.ˈɡ̊lɑ.b̥jə.lɪn",
+   "poj": "i-miā-nō͘-klá-piā-lǹg",
+   "code": "i1 mia7 noo7 kla2 pia7 lng3",
+   "v3_expected": "īm-ià-nò͘-kláp-pià-lìn",
+   "note": "ɪ + nasal -> eng; checked syllables only take tone 4/8."
+  },
+  {
+   "word": "Theory of relativity",
+   "input": "/ˈθiː.ə.ri əv ˌrɛl.əˈtɪv.ə.ti/",
+   "ipa": "ˈθi.ə.ɹi ɪv ˌɹɛ.lə.ˈtʰɪ.və.ti",
+   "poj": "thí-ā-lì ì-v le-lā-thí-vā-tì",
+   "code": "thi2 a7 li3 i3 v le1 la7 thi2 va7 ti3",
+   "v3_expected": "thíà-lì àb lē-là-thí-bà-thì",
+   "note": "v3 thíà had two tones on one syllable; àb ended in b."
+  },
+  {
+   "word": "strengths",
+   "input": "strengths",
+   "ipa": "ˈstɹɛŋkθs",
+   "poj": "s-tléng-s",
+   "code": "s tleng2 s",
+   "note": "A: a coda cluster adds at most one syllable."
+  },
+  {
+   "word": "glimpsed",
+   "input": "glimpsed",
+   "ipa": "ˈɡ̊lɪmpst",
+   "poj": "kléng-st",
+   "code": "kleng2 st",
+   "note": "A: s onset, final t kept as coda."
+  },
+  {
+   "word": "dementia",
+   "input": "dementia",
+   "ipa": "d̥ɪ.ˈmɛn.ʃjə",
+   "poj": "tī-bén-sià",
+   "code": "ti7 ben2 sia3",
+   "v3_expected": "tí-miān-sía (user)",
+   "note": "Unstressed i + ə merge into one syllable."
+  },
+  {
+   "word": "melatonin",
+   "input": "melatonin",
+   "ipa": "ˌmɛ.lə.ˈtʰoʊ.nɪn",
+   "poj": "me-lā-thó͘-nǹg",
+   "code": "me1 la7 thoo2 nng3",
+   "v3_expected": "mē-lá-thō͘-nńg (user)",
+   "note": "Word-final unstressed ɪn/ən -> syllabic ng."
+  },
+  {
+   "word": "world",
+   "input": "world",
+   "ipa": "ˈwɝɫd̥",
+   "poj": "ū-ó͘-t",
+   "code": "u7 oo2 t",
+   "v3_expected": "u-ó͘-tò (user)",
+   "note": "Dark l merges into o͘ after a rhotic vowel; w before o͘ is its own u; leftover d -> to."
+  },
+  {
+   "word": "film",
+   "input": "film",
+   "ipa": "ˈfɪɫm",
+   "poj": "fí-òm",
+   "code": "fi2 om3",
+   "v3_expected": "hi-om (user)",
+   "note": "Dark l after a front vowel is its own o syllable and takes m as coda."
+  },
+  {
+   "word": "through",
+   "input": "through",
+   "ipa": "ˈθɹu",
+   "poj": "thlú",
+   "code": "thlu2",
+   "note": "C: θr is a tight cluster like tr."
+  },
+  {
+   "word": "ship / sheep",
+   "input": "ship sheep",
+   "ipa": "ˈʃɪp ˈʃip",
+   "poj": "se̍k sí-p",
+   "code": "sek8 si2 p",
+   "note": "Lax ɪ -> ek, tense i -> ip: the pair stays distinct."
+  }
+ ],
+ "hiatus_glides": {
+  "w": [
+   "u",
+   "ʊ"
+  ],
+  "j": [
+   "i",
+   "ɪ",
+   "eɪ",
+   "aɪ",
+   "ɔɪ"
+  ],
+  "note": "Between vowels English has a glide. \"written\" lists inserted glides shown in POJ: default [\"w\"] (Lewis lū-úi-su, situation sī-chú-ōe-sńg); j is only used internally to merge unstressed i + ə (dementia -siá) and is not written (geopolitics chī-ó͘). User 2026-12-05: dropping w shortens words but sounds wrong. Word-final unstressed ən after a vowel becomes syllabic ng (ruin lū-ńg). 2026-12-09: only u/ʊ get a w glide; oʊ/aʊ + vowel is a syllable break, not a glide (retroactively retro-actively, cooperation co-op), and writing w there gives oa/oe, which POJ reads [ua]/[ue].",
+  "written": [
+   "w"
+  ]
+ },
+ "tone_schemes": {
+  "sebastian": {
+   "note": "From the user's own spelling 'Lewis' acid -> lū-úi-su ē-se̍k' (2026-12-04): stressed -> 7, unstressed -> 2, unstressed checked -> 8, inserted syllable -> 1.",
+   "open": {
+    "1": 7,
+    "2": 7,
+    "0": 2,
+    "ep": 1
+   },
+   "checked": {
+    "1": 4,
+    "2": 4,
+    "0": 8,
+    "ep": 4
+   },
+   "neutral": 7
+  },
+  "v3": {
+   "note": "v3: primary 2, secondary 7, unstressed 3; checked stressed 8, unstressed 4.",
+   "open": {
+    "1": 2,
+    "2": 7,
+    "0": 3,
+    "ep": 3
+   },
+   "checked": {
+    "1": 8,
+    "2": 8,
+    "0": 4,
+    "ep": 4
+   },
+   "neutral": 7
+  },
+  "sandhi": {
+   "note": "變調逆推（2026-12-09 使用者採用為預設）：寫本調、讀變調。非詞尾的字台語會變調，所以照「變調後」的音高選本調：重讀要唸高（44）→ 寫 2；次重音中平（33）→ 寫 1；不重讀低（21）→ 寫 7。入聲非詞尾：重讀寫 4（變成高促）、不重讀寫 8（變成低促）。詞尾不變調：重讀 2（高降，英語單字念法的句末降調）、次重音 1、不重讀 3（低）；入聲重讀 8、不重讀 4。",
+   "nonfinal": {
+    "open": {
+     "1": 2,
+     "2": 1,
+     "0": 7,
+     "ep": 7
+    },
+    "checked": {
+     "1": 4,
+     "2": 4,
+     "0": 8,
+     "ep": 8
+    }
+   },
+   "final": {
+    "open": {
+     "1": 2,
+     "2": 1,
+     "0": 3,
+     "ep": 3
+    },
+    "checked": {
+     "1": 8,
+     "2": 8,
+     "0": 4,
+     "ep": 4
+    }
+   },
+   "neutral": 7
+  }
+ },
+ "reduced_vowel": {
+  "vowels": [
+   "ə"
+  ],
+  "before": [
+   "t",
+   "d",
+   "k",
+   "ɡ",
+   "s",
+   "z",
+   "ʃ",
+   "ʒ",
+   "tʃ",
+   "dʒ",
+   "θ",
+   "ð",
+   "f",
+   "v",
+   "p",
+   "b"
+  ],
+  "becomes": "ɪ",
+  "note": "Position + stress, not letter mapping: an unstressed schwa in a syllable closed by an obstruent is pronounced [ɪ] (acid [ˈæsɪd] -> ē-se̍k, basket, method, Lewis's). Before l, r, m, n and at word end it stays [ə] -> a / o͘ (pizza, lemon, Google)."
+ },
+ "suffixes": {
+  "er": "ER0",
+  "ers": "ER0 Z",
+  "s": "Z",
+  "ing": "IH0 NG",
+  "ed": "D",
+  "ism": "IH0 Z AH0 M",
+  "ist": "IH0 S T",
+  "ize": "AY2 Z",
+  "ology": "AA1 L AH0 JH IY0",
+  "cracy": "K R AH0 S IY0",
+  "crat": "K R AE2 T",
+  "genic": "JH EH1 N IH0 K",
+  "omics": "OW1 M IH0 K S",
+  "itis": "AY1 T AH0 S"
+ },
+ "compound_note": "Words missing from the CMU dictionary are split into two known words (the second loses its primary stress) or a known word + suffix. Truly new coinages (ozempic, emoji) need IPA input.",
+ "syllabic_nasal": {
+  "vowels": [
+   "ə",
+   "ɪ"
+  ],
+  "note": "Word-final unstressed /ən ɪn/ is a syllabic [n̩] -> POJ syllabic ng: melatonin -> mē-lá-thō͘-nńg, insulin -> -lńg (user's spelling 2026-12-04). After a palatal (ʃ ʒ tʃ dʒ) the ending is iuⁿ instead: -tion [ʃən] -> siúⁿ, vision -> jiúⁿ, question -> chiúⁿ (POJ si is [ɕi], so the palatal needs the i; i + syllabic ng is impossible, and nasal iuⁿ is the closest legal rime to [ən̩]). Set after_palatal to null for sńg.",
+  "after_palatal": "iuⁿ",
+  "palatals": [
+   "ʃ",
+   "ʒ",
+   "tʃ",
+   "dʒ"
+  ]
+ },
+ "hiatus_merge_note": "Unstressed i + unstressed ə merge into one syllable: dementia -> tí-miān-sía (user's spelling).",
+ "weak_unaspirated": [
+  "t",
+  "tʃ"
+ ],
+ "weak_unaspirated_note": "Only /t/ (and /tʃ/) lose aspiration in an unstressed, non-initial syllable (American t-flapping: party phá-tì). /p k/ stay aspirated (cookie khu-khí).",
+ "prefixes": {
+  "co": "K OW2",
+  "pre": "P R IY2",
+  "re": "R IY2",
+  "un": "AH2 N",
+  "non": "N AA2 N",
+  "post": "P OW2 S T",
+  "anti": "AE2 N T IY0",
+  "de": "D IY2",
+  "dis": "D IH2 S",
+  "over": "OW2 V ER0",
+  "inter": "IH2 N T ER0"
+ },
+ "boundary_prefixes": {
+  "mis": "M IH2 S",
+  "dis": "D IH2 S",
+  "un": "AH2 N",
+  "non": "N AA2 N",
+  "over": "OW2 V ER0",
+  "inter": "IH2 N T ER0",
+  "post": "P OW2 S T",
+  "super": "S UW2 P ER0"
+ },
+ "boundary_note": "A prefix + a word starting with a vowel keeps a morpheme boundary: the prefix's last consonant does not move to the next syllable (misinformation -> mī-su-eng-…, user's spelling).",
+ "r_reduced_note": "Unstressed ə after r is [ɪ] (authoritarian, polarization -> lí).",
+ "modern_onsets": {
+  "note": "現代擴充聲母（試驗中）。options.modern_onsets 列出要開的音，例如 [\"f\",\"v\",\"z\"]；沒列的照傳統 POJ（f→h、v→b、z→j）。θ 選 \"s\" 會寫成 s（不和 POJ 的送氣 th 撞）。 2026-12-09 使用者採用 f、v；z 不開（POJ j 已唸 [dz~z]）；θ 詞頭仍寫 th（th 只有送氣 t 一種唸法，θ 近似成它），詞尾寫 s。",
+  "letters": {
+   "f": "f",
+   "v": "v",
+   "z": "z",
+   "θ": "s"
+  },
+  "tight": {
+   "fl": "fl",
+   "fɹ": "fl",
+   "θɹ": "sl"
+  }
+ }
+}
