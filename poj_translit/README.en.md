@@ -204,7 +204,7 @@ In Taiwanese, every syllable of a multi-syllable word except the last changes to
 
 Kana → IPA follows Wikipedia's Help:IPA/Japanese: し ɕi, ち tɕi, つ tsɯ, ふ ɸɯ, ひ çi, に ɲi, the ら row ɾ.
 
-- **ん** follows its actual sound: m before p/b/m, n before t/d/n/r, ng elsewhere.
+- **ん** follows its actual sound: m before p/b/m, n before t/d/n/r and before じ/ず (after ん these are the affricates [dʑ dz]: オレンジ ō͘-lén-jì), ng elsewhere.
 - **っ** is a real geminate: written -k/-p/-t according to the next consonant, and -h only before a vowel or at the end of a word.
 - **えい, おう** are long vowels as in Tokyo speech: せい → se.
 

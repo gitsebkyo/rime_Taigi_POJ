@@ -12,7 +12,8 @@
   "っ: v3 always gave '-h'. IPA gemination [kk tt pp ss] gives a checked coda (k / t / p, and t before s ɕ ts tɕ); only before a vowel or word end it is [ʔ] -> h.",
   "えい / おう are [eː] / [oː] in standard Tokyo speech, so せい -> se (not 'sei', which is not POJ), and 同位体 [doːitai] -> lo͘-i-tai, matching v3's own test case that v3's K2 rule broke.",
   "Long vowels [ː] are kept in the IPA and used by the pitch accent; POJ does not write length.",
-  "Tones added: pitch accent (ꜜ) -> tone, the same idea as English stress -> tone."
+  "Tones added: pitch accent (ꜜ) -> tone, the same idea as English stress -> tone.",
+  "2026-12-09: ん/っ + じ・ず -> affricate [dʑ dz] (ん then [ɲ]/[n] -> n). Added kana クィ クェ グィ グェ グォ ヴュ so every kana in the 1991 外来語の表記 tables 1 and 2 is covered."
  ],
  "principles": [
   "J1 Kana -> IPA with the Wikipedia key: し ɕi, ち tɕi, つ tsɯ, ふ ɸɯ, ひ çi, に ɲi, じ/ぢ ʑi, ず/づ zɯ, ら行 ɾ, う ɯ, わ wa.",
@@ -177,7 +178,13 @@
   "ッ": "Q",
   "ー": "ː",
   "ヽ": "",
-  "ヾ": ""
+  "ヾ": "",
+  "クィ": "kwi",
+  "クェ": "kwe",
+  "グィ": "ɡwi",
+  "グェ": "ɡwe",
+  "グォ": "ɡwo",
+  "ヴュ": "bjɯ"
  },
  "long_vowel_spellings": {
   "ei": "eː",
@@ -325,10 +332,10 @@
   {
    "word": "エンジン",
    "input": "エンジン",
-   "ipa": "eꜜɰ̃.ʑiɴ",
-   "poj": "éng-jèng",
-   "code": "eng2 jeng3",
-   "note": "Before ʑ the moraic nasal is nasalized [ɰ̃] -> ng."
+   "ipa": "eꜜɲ.dʑiɴ",
+   "poj": "én-jèng",
+   "code": "en2 jeng3",
+   "note": "じ after ん is the affricate [dʑ], so ん is [ɲ] -> n (changed 2026-12-09; was ng). Final ん [ɴ] -> ng, and POJ spells [iŋ] as eng."
   },
   {
    "word": "さくら (heiban)",
@@ -369,5 +376,10 @@
     "checked_low": 4
    }
   }
- }
+ },
+ "affricate_after_nasal_or_geminate": {
+  "ʑ": "dʑ",
+  "z": "dz"
+ },
+ "affricate_note": "ず/じ(づ/ぢ) after ん or っ is an affricate [dz dʑ] (Japanese phonology: about 60% after ん, 74% after っ; Epitran jpn-Kana does the same). So ん before じ is [ɲ] -> n: オレンジ [oɾeɲdʑi] o-len-ji. Changed 2026-12-09 after the Epitran comparison; before, ん+じ gave ng."
 }
