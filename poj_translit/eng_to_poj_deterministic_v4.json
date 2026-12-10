@@ -548,5 +548,93 @@
    ]
   ],
   "note": "espeak-ng is a standard rule-based G2P (also the engine behind many IPA tools). Its American flap [ɾ] is written t; length marks are dropped like in the CMU path."
+ },
+ "wiktionary_fallback": {
+  "rule": "Word not in CMU and not two whole CMU words: look up the English IPA on Wiktionary (CC BY-SA, hand-edited, with stress). Prefer the GA/US transcription. If Wiktionary has none (or there is no network), espeak-ng is used. Results are cached in wiktionary_cache.json.",
+  "api": "https://en.wiktionary.org/w/api.php",
+  "prefer_accents": [
+   "GA",
+   "US",
+   "GenAm",
+   "American"
+  ],
+  "normalize": [
+   [
+    "‍",
+    ""
+   ],
+   [
+    "‿",
+    ""
+   ],
+   [
+    "͡",
+    ""
+   ],
+   [
+    "(ɹ)",
+    "ɹ"
+   ],
+   [
+    "(r)",
+    "ɹ"
+   ],
+   [
+    "r",
+    "ɹ"
+   ],
+   [
+    "ɜːɹ",
+    "ɝ"
+   ],
+   [
+    "ɜɹ",
+    "ɝ"
+   ],
+   [
+    "ɜː",
+    "ɝ"
+   ],
+   [
+    "əʊ",
+    "oʊ"
+   ],
+   [
+    "ɒ",
+    "ɑ"
+   ],
+   [
+    "ɐ",
+    "ə"
+   ],
+   [
+    "ᵻ",
+    "ɪ"
+   ],
+   [
+    "ɾ",
+    "t"
+   ],
+   [
+    "ɫ",
+    "l"
+   ],
+   [
+    "n̩",
+    "ən"
+   ],
+   [
+    "l̩",
+    "əl"
+   ],
+   [
+    "ʔ",
+    "t"
+   ],
+   [
+    "ː",
+    ""
+   ]
+  ]
  }
 }

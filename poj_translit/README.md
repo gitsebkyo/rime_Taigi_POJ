@@ -66,7 +66,7 @@ python3 poj_translit.py ja カメラ "す'し"        ← 日文；' 標在重�
 
 每行輸出：原詞、IPA、POJ、Rime 碼（o͘→oo、ⁿ→nn、數字是聲調；純子音音節不帶數字）。
 
-CMU 查不到的英文字：如果是完整單字加字尾（influence+r）或兩個完整單字（deep+fake），就照拆；其他（藥名、新造字）交給標準發音工具 espeak-ng（`apt install espeak-ng`），不自己猜拆法。例：semaglutide → sé-mā-klu-tài-t。沒有安裝 espeak-ng 時才退回舊的拆字猜測。
+CMU 查不到的英文字：如果是完整單字加字尾（influence+r）或兩個完整單字（deep+fake），就照拆；其他（藥名、新造字）先查維基詞典的 IPA（人工編寫、有重音，優先取美式；查過的存在 `wiktionary_cache.json`），查不到再交給標準發音工具 espeak-ng（`apt install espeak-ng`），不自己猜拆法。例：semaglutide → se-mā-klú-tài-t（維基詞典 /ˌsɛməˈɡlutaɪd/）。兩者都沒有時才退回舊的拆字猜測。
 
 ---
 
@@ -229,7 +229,7 @@ POJ 的韻尾只有 p t k h m n ng。其他子音如果硬塞進韻尾，就不�
 | melatonin | ˌmɛ.lə.ˈtʰoʊ.nɪn | me-lā-thó͘-nǹg | 詞尾不重讀 -ɪn 是成音節 ng |
 | dementia | dɪ.ˈmɛn.ʃə | tī-bén-sià | 去鼻化 m→b；i+ə 併音節 |
 | placebo | pʰlə.ˈsi.boʊ | phlā-sí-pò͘ | 保留緊連 phl，不刪 l |
-| semaglutide | ˈsɛ.mə.ˌɡlu.taɪd | sé-mā-klu-tài-t | CMU 沒收，發音取自 espeak-ng；雙母音接塞音：長音加純子音 -t |
+| semaglutide | ˌsɛ.mə.ˈɡlu.taɪd | se-mā-klú-tài-t | CMU 沒收，發音取自維基詞典；雙母音接塞音：長音加純子音 -t |
 | immunotherapy | ˌɪ.mju.noʊ.ˈθɛ.ɹɪ.pi | i-miū-nō͘-thé-lī-phì | θ 在詞中寫 th（送氣 t） |
 | pandemic | pʰæn.ˈdɛ.mɪk | phēn-té-mek | ɪk 寫 ek |
 | genomics | ˌdʒi.ˈnoʊ.mɪks | chi-nó͘-mek-s | 詞尾 s 獨立 |

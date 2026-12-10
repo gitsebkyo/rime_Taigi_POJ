@@ -72,7 +72,7 @@ python3 poj_translit.py ja カメラ "す'し"        ← Japanese; ' after the 
 
 Each output line shows the word, IPA, POJ and the Rime code (o͘→oo, ⁿ→nn, digit = tone; bare-consonant syllables have no digit).
 
-English words not in CMU: a whole word plus a suffix (influence+r) or two whole words (deep+fake) are split; anything else (drug names, coinages) goes to the standard pronunciation tool espeak-ng (`apt install espeak-ng`) instead of guessing pieces. Example: semaglutide → sé-mā-klu-tài-t. Without espeak-ng the old piece-guessing is used.
+English words not in CMU: a whole word plus a suffix (influence+r) or two whole words (deep+fake) are split; anything else (drug names, coinages) is looked up on Wiktionary first (hand-edited IPA with stress, US preferred, cached in `wiktionary_cache.json`), then on the standard pronunciation tool espeak-ng (`apt install espeak-ng`), instead of guessing pieces. Example: semaglutide → se-mā-klú-tài-t (Wiktionary /ˌsɛməˈɡlutaɪd/). Only when neither is available is the old piece-guessing used.
 
 ---
 
@@ -245,7 +245,7 @@ All outputs below come from the converter (sandhi-reversed tones).
 | melatonin | ˌmɛ.lə.ˈtʰoʊ.nɪn | me-lā-thó͘-nǹg | Final unstressed -ɪn → syllabic ng |
 | dementia | dɪ.ˈmɛn.ʃə | tī-bén-sià | Denasalization m→b; i+ə merge |
 | placebo | pʰlə.ˈsi.boʊ | phlā-sí-pò͘ | Cluster phl kept; l not dropped |
-| semaglutide | ˈsɛ.mə.ˌɡlu.taɪd | sé-mā-klu-tài-t | Not in CMU, pronunciation from espeak-ng; diphthong + stop: long vowel plus bare -t |
+| semaglutide | ˌsɛ.mə.ˈɡlu.taɪd | se-mā-klú-tài-t | Not in CMU, pronunciation from Wiktionary; diphthong + stop: long vowel plus bare -t |
 | immunotherapy | ˌɪ.mju.noʊ.ˈθɛ.ɹɪ.pi | i-miū-nō͘-thé-lī-phì | θ inside the word → th (aspirated t) |
 | pandemic | pʰæn.ˈdɛ.mɪk | phēn-té-mek | ɪk → ek |
 | genomics | ˌdʒi.ˈnoʊ.mɪks | chi-nó͘-mek-s | Final s split off |
