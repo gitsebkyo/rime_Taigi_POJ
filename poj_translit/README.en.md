@@ -1,136 +1,144 @@
-# International Vocabulary to Pe̍h-ōe-jī (POJ): Transliteration Standard v4
+# Writing English and Japanese Words in POJ — Standard v4
 
-This standard writes new English and Japanese words and technical terms in POJ (Taiwanese Romanization) in a direct and consistent way. Three things anchor it:
+A rule set for spelling new English and Japanese words, especially technical terms, in Pe̍h-ōe-jī (POJ), the romanization of Taiwanese.
 
-- **IPA** is the reference for pronunciation.
-- **Intelligibility to native speakers** of the source language is the outside check.
-- **POJ** is the writing system.
+- **Pronunciation** comes from IPA.
+- **Success** means a native speaker of the source language understands the result.
+- **Spelling** is POJ.
 
-All rules live in three JSON files and are executed by `poj_translit.py`, so the same word always gives the same result, whoever converts it.
+The rules live in three JSON files and are applied by `poj_translit.py`. The same word always gives the same spelling.
 
-Chinese version: [README.md](README.md)
+中文版：[README.md](README.md)
 
 ---
 
-## 1. Vision and goals
+## 1. Goals
 
-### 1.1 Bypass Mandarin and go straight from the source
-Today Taiwanese usually takes in new words through a second translation: foreign word → Mandarin transliteration or translation → Taiwanese reading of the Chinese characters. This distorts the sound and cuts the link to the original word. This standard writes words straight from their source pronunciation, so that:
+### 1.1 Skip the detour through Mandarin
+Taiwanese usually borrows new words the long way round: the foreign word becomes Mandarin first, then the Chinese characters are read in Taiwanese. The sound gets lost, and so does the link to the original. This standard goes straight from the source pronunciation, so that:
 
-- Taiwanese speakers can say them in POJ and be understood by foreigners.
-- New and technical terms get a spelling as soon as they appear.
+- Taiwanese speakers can say the word in POJ and be understood by foreigners.
+- A new or technical term has a spelling the moment it appears.
 
-Chinese characters show neither tone nor syllable boundaries, so it is easy to assume "everyone says it the same way." POJ shows both. Every conversion is also checked against standard IPA, so the pronunciation does not drift with habit.
+Characters hide tone and syllable boundaries, which makes it easy to assume everyone says a word the same way. POJ shows both, and every spelling is checked against IPA, so pronunciation doesn't drift.
 
-### 1.2 Do not imitate existing spellings
-Existing Taiwanese loanwords come from different eras and follow different rules. There is no consensus yet on how English or Japanese words should be written in Taiwanese. This standard therefore **does not copy existing spellings**. The Ministry of Education loanword list is used only for comparison, not as the answer. Every rule is derived from IPA.
+### 1.2 Don't copy existing spellings
+Taiwanese loanwords come from different eras and follow no single system, and there is no agreed way to write English or Japanese words. So this standard **does not copy existing spellings**. The Ministry of Education loanword list is a point of comparison, not an answer key. Every rule comes from IPA.
 
-### 1.3 Principle: if it can be pronounced, stay as close to the original as possible
-- **Follow the sound, not the letters.** The same letter can sound different depending on stress and on whether it is at the start, middle or end of a word.
-- **Avoid Japanese-style rendering.** English stress should not disappear, and no vowel is added after every consonant.
-- **Write it if it can be pronounced.** Combinations that traditional POJ lacks but that read correctly with POJ letter values (ep, en, ot, ain…) are used as they are.
-- **One spelling, one sound.** For example, th always means the aspirated t, never also English θ.
+### 1.3 Stay as close to the source as Taiwanese allows
+- **Sound, not letters.** A letter's sound depends on stress and on where it sits in the word.
+- **No Japanese-style adaptation.** Keep the English stress. Don't add a vowel after every consonant.
+- **If it reads right, write it.** Rimes that traditional POJ lacks but that read correctly with POJ letters (ep, en, ot, ain…) are allowed.
+- **One spelling, one sound.** POJ th is always an aspirated t. It never stands for English θ.
 
 ### 1.4 Two tracks
-- **Transliteration track:** proper nouns, chemical and drug names, units, and new technology names are transliterated with this standard.
-- **Native coinage track:** abstract concepts and long compounds (more than about 6 syllables when transliterated) are better coined in Taiwanese, or written as letter names (MCP → em-si-phí).
+- **Transliterate** proper nouns, chemical and drug names, units and new technology.
+- **Coin a Taiwanese word** for abstract ideas and long compounds (over about 6 syllables), or spell out an acronym (MCP → em-si-phí).
 
-### 1.5 Not mandatory; time decides
-This is a recommended standard, not a mandatory one. Existing Taiwanese loanwords can stay as they are, and users can make their own variations. Every rule has a switch, so anyone who disagrees with one point can change that setting alone without reading the whole history. Which spellings survive is left to actual use.
+### 1.5 A recommendation, not a rule
+Nothing here is mandatory. Existing loanwords stay as they are, and anyone can adapt the spellings. Every rule has a switch: if you disagree with one point, change that setting and leave the rest. Usage will decide which spellings last.
 
 ---
 
-## 2. Architecture (IPA → Taiwanese filter → POJ)
+## 2. How it works
 
 ```text
 [ English word ]──CMU → Wiktionary → espeak──┐   [ Kana ]──Wikipedia Japanese IPA key──┐
                                               ▼                                          ▼
-                   1. Anchor IPA: phonemes, stress (English) / pitch accent (Japanese)
+                   1. IPA: sounds, plus stress (English) or pitch accent (Japanese)
                                               │
                                               ▼
-                   2. Phonetic filter: aspiration and voicing, reduction, glides, syllables
+                   2. Phonetic detail: aspiration, voicing, reduced vowels, glides, syllables
                                               │
                                               ▼
-                   3. POJ spelling: finals (pronounceable rule), bare consonants, sandhi-reversed tones
+                   3. POJ: rimes, bare consonants, tones
                                               │
                                               ▼
-                   [ POJ spelling + Rime numeric code ]
+                   [ POJ spelling + Rime input code ]
 ```
 
-| File | Contents |
+| File | What it holds |
 |---|---|
-| `ipa_to_poj_core_v4.json` | Shared by English and Japanese: IPA → POJ letters, finals (traditional plus new pronounceable ones), repair table, bare-consonant syllables. |
-| `eng_to_poj_deterministic_v4.json` | English: ARPAbet → IPA, aspiration, syllabification, stress → tone, switches, test cases. |
-| `kana_to_poj_standard_v4.json` | Japanese: kana → IPA, ん / っ / long vowels, pitch accent → tone, test cases. |
-| `poj_translit.py` | The converter. It reads every rule from the three JSON files. |
+| `ipa_to_poj_core_v4.json` | Shared by both languages: IPA → POJ letters, rimes, repairs, bare consonants. |
+| `eng_to_poj_deterministic_v4.json` | English: ARPAbet → IPA, aspiration, syllables, stress → tone, settings, test cases. |
+| `kana_to_poj_standard_v4.json` | Japanese: kana → IPA, ん, っ, long vowels, pitch accent → tone, test cases. |
+| `poj_translit.py` | The converter. All rules are read from the JSON files. |
 
 ```
-python3 poj_translit.py en acid "Lewis' acid"   ← English (needs pip install cmudict)
-python3 poj_translit.py en --ipa "/ˈæs.ɪd/"     ← give IPA directly to set the pronunciation yourself
-python3 poj_translit.py ja カメラ "す'し"        ← Japanese; ' after the accented kana marks the accent
+python3 poj_translit.py en acid "Lewis' acid"   ← English (needs: pip install cmudict)
+python3 poj_translit.py en --ipa "/ˈæs.ɪd/"     ← supply your own IPA
+python3 poj_translit.py ja カメラ "す'し"        ← Japanese; put ' after the accented kana
 ```
 
-Each output line shows the word, IPA, POJ and the Rime code (o͘→oo, ⁿ→nn, digit = tone; bare-consonant syllables have no digit).
+Each line of output gives the word, its IPA, the POJ, and the Rime code (o͘ → oo, ⁿ → nn, the digit is the tone; bare consonants have no digit).
 
-English words not in CMU: a whole word plus a suffix (influence+r) or two whole words (deep+fake) are split; anything else (drug names, coinages) is looked up on Wiktionary first (hand-edited IPA with stress, US preferred, cached in `wiktionary_cache.json`), then on the standard pronunciation tool espeak-ng (`apt install espeak-ng`), instead of guessing pieces. Example: semaglutide → se-mā-klú-tài-t (Wiktionary /ˌsɛməˈɡlutaɪd/). Only when neither is available is the old piece-guessing used.
+**Words not in the CMU dictionary** are handled in this order:
+1. Split into whole dictionary words: a word plus a suffix (influence + r) or two words (deep + fake).
+2. Otherwise, look up the IPA on Wiktionary. It is hand-edited and marks stress; the US form is preferred. Results are cached in `wiktionary_cache.json`.
+3. Otherwise, use espeak-ng (`apt install espeak-ng`).
+
+Example: semaglutide → se-mā-klú-tài-t (Wiktionary /ˌsɛməˈɡlutaɪd/). The old method of guessing word pieces is used only if neither source is available.
 
 ---
 
-## 3. Core conversion rules
+## 3. Rules
 
 ### 3.1 Consonants
 
-**Aspiration and voicing follow the actual sound.**
+**Aspiration and voicing follow the real sound.**
 
 | Source sound | POJ | Example |
 |---|---|---|
-| Aspirated [pʰ tʰ kʰ] (English p, k everywhere except after s; t, ch only word-initially or in a stressed syllable; Japanese only word-initially) | ph th kh chh | party → phá-tì, cookie → khú-khì, カメラ → khá-mē-là |
-| Unaspirated or devoiced [p t k b̥ d̥ ɡ̊ d̥ʒ̊] (English b d g j are actually devoiced) | p t k ch | book → pu̍k, genomics → chi-nó͘-mek-s |
-| Truly voiced [b ɡ] (Japanese voiced consonants) | b g | バッテリー → bat-té-lì |
-| [d] (not in Taiwanese) | l | ドーパミン → lo͘-pá-bèng |
+| Aspirated [pʰ tʰ kʰ] | ph th kh chh | party → phá-tì, cookie → khú-khì, カメラ → khá-mē-là |
+| Unaspirated or devoiced [p t k b̥ d̥ ɡ̊ d̥ʒ̊] | p t k ch | book → pu̍k, genomics → chi-nó͘-mek-s |
+| Fully voiced [b ɡ] (Japanese) | b g | バッテリー → bat-té-lì |
+| [d] (Taiwanese has none) | l | ドーパミン → lo͘-pá-bèng |
 
-- **Unaspirated t and ch:** in unstressed English syllables only t and ch are unaspirated (American t-flapping: party → phá-tì); p and k stay aspirated (cookie → khú-khì). Setting: `options.aspiration` (`always` aspirates every p t k).
-- **f and v are written as is**, since most Taiwanese speakers today can say them: physics → fí-jek-s, coffee → khá-fì.
-  - z is not added, because POJ j is already pronounced [dz~z]; a separate z would give one sound two spellings.
+- **When English stops are aspirated:**
+  - p and k: always, except after s.
+  - t and ch: only at the start of a word or in a stressed syllable. Elsewhere they are unaspirated, as in American flapping (party → phá-tì).
+  - Setting: `options.aspiration` (`always` aspirates every p, t and k).
+- **English b, d, g and j** are really devoiced, so they are written p, t, k and ch.
+- **Japanese** stops are aspirated only at the start of a word.
+- **f and v are kept**, since most Taiwanese speakers can say them today: physics → fí-jek-s, coffee → khá-fì.
+  - There is no z: POJ j already covers [dz~z], and a z would give one sound two spellings.
   - Setting: `options.modern_onsets`.
-- **θ (English th):** POJ th means only the aspirated t.
-  - At the start or in the middle of a word, θ is approximated as aspirated t and written th (think → théng, method → mé-thek).
-  - At the end of a word it is written as a bare s (month → bán-s, health → hé-ò-s). Word-final ð is treated the same way (with → úi-s).
-- **Tight clusters:** kl, phl, thl, tl, pl, fl and sl are kept together as in the original (protein → phló͘-thin, free → flí). This is closer to the source than inserting a vowel. Setting: `options.cluster_mode`.
-- **Denasalization:** a syllable that starts with m/n/ng and ends in a nasal gets b/l/g instead. Taiwanese has bian but no mian, and mian is easily misread. Examples: man → bén, dementia → tī-bén-sià. Setting: `denasalize_on` in the core file.
+- **θ (English th):**
+  - At the start or in the middle of a word, θ sounds closest to aspirated t, so it is written th: think → théng, method → mé-thek.
+  - At the end of a word it is a bare s: month → bán-s, health → hé-ò-s. Final ð works the same way: with → úi-s.
+- **Clusters** such as kl, phl, thl, tl, pl, fl and sl stay together, which is closer to the source than adding a vowel: protein → phló͘-thin, free → flí. Setting: `options.cluster_mode`.
+- **Denasalization:** if a syllable starts with m, n or ng and ends in a nasal, the first consonant becomes b, l or g. Taiwanese has *bian* but no *mian*, and readers would stumble over *mian*. Examples: man → bén, dementia → tī-bén-sià. Setting: `denasalize_on` in the core file.
 
-### 3.2 Vowels (English)
+### 3.2 English vowels
 
 | IPA | POJ | Example |
 |---|---|---|
-| æ | e (a before k/ng) | acid → é-sek, happy → hep-phì, bank → páng |
-| ɪ (short) | ek / eng when closed (POJ ek/eng are already [ɪk ɪŋ]) | sick → se̍k |
+| æ | e (a before k or ng) | acid → é-sek, happy → hep-phì, bank → páng |
+| ɪ (short) | ek / eng in a closed syllable (POJ already reads these as [ɪk ɪŋ]) | sick → se̍k |
 | i (long) | i | sheep → sí-p |
-| ʊ | u (uk allowed) | book → pu̍k |
-| ɑ ʌ ə | a (American pronunciation) | politics, public, about |
-| ɚ ɝ (r-colored) | o͘ | doctor → tak-tò͘, misinformation → mi-s-ēng-fō͘-mé-siùⁿ |
+| ʊ | u (uk is allowed) | book → pu̍k |
+| ɑ ʌ ə | a (American) | politics, public, about |
+| ɚ ɝ | o͘ | doctor → tak-tò͘, misinformation → mi-s-ēng-fō͘-mé-siùⁿ |
 | ɔ oʊ | o͘ | home → hó͘--m̄ |
-| eɪ | e; nasalized eⁿ before a nasal | rain → léⁿ |
+| eɪ | e; eⁿ before a nasal | rain → léⁿ |
 
-**Reduction and syllabic nasals:**
-- **Reduced ə as [ɪ]:** unstressed ə before an obstruent or after r is read [ɪ]: acid → é-sek, polarization → pho͘-lā-lī-jé-siùⁿ.
-- **i + ə merge:** unstressed i + ə forms one syllable: dementia → tī-bén-sià.
-- **Syllabic ng:** word-final unstressed -ən / -ɪn becomes a syllabic ng: melatonin → me-lā-thó͘-nǹg, ruin → lú-ǹg.
-- **-tion, -sion:** after a palatal the ending is iuⁿ.
-  - POJ si is already [ɕi], and i cannot be followed by a syllabic ng, so nasal iuⁿ is the closest spelling.
-  - Examples: nation → né-siùⁿ, vision → ví-jiùⁿ.
+**Reduced vowels and syllabic nasals**
+- Unstressed ə sounds like [ɪ] before an obstruent and after r: acid → é-sek, polarization → pho͘-lā-lī-jé-siùⁿ.
+- Unstressed i + ə merge into one syllable: dementia → tī-bén-sià.
+- Unstressed -ən or -ɪn at the end of a word becomes syllabic ng: melatonin → me-lā-thó͘-nǹg, ruin → lú-ǹg.
+- After a palatal (-tion, -sion) the ending is iuⁿ: nation → né-siùⁿ, vision → ví-jiùⁿ. POJ si is already [ɕi], and i can't be followed by syllabic ng, so nasal iuⁿ is the closest fit.
 
-**Glides:**
-- **w after u/ʊ is written:** after u or ʊ before another vowel the w glide is written: Lewis → lú-ùi-s, situation → si-chū-óe-siùⁿ.
-- **Break after o͘ and au:** a vowel after o͘ or au starts a new syllable with no glide: retroactively → le-tlō͘-ak-tī-v-lì (retro-actively).
-- **j is not written:** the j glide repeats the preceding i, so it is left out: geopolitics → chi-ō͘-phá-lā-tek-s.
-- **Separate u before stressed o͘:** w before a stressed o͘ becomes its own u syllable: world → ū-ó͘-t.
+**Glides**
+- A w glide after u or ʊ is written: Lewis → lú-ùi-s, situation → si-chū-óe-siùⁿ.
+- After o͘ or au, a following vowel starts a new syllable with no glide: retroactively → le-tlō͘-ak-tī-v-lì (retro-actively).
+- A j glide is not written, because it only echoes the i before it: geopolitics → chi-ō͘-phá-lā-tek-s.
+- w before a stressed o͘ becomes a syllable of its own: world → ū-ó͘-t.
 
-### 3.3 Finals: the pronounceable rule
+### 3.3 Rimes: if it reads right, write it
 
-Letters always keep their POJ values: e is [e~ɛ], and o before a final consonant is [ɔ]. If a combination reads correctly, it is written as is:
+Letters keep their POJ values: e is [e~ɛ], and o before a final consonant is [ɔ]. Any rime that reads correctly is allowed:
 
-| Final | Example |
+| Rime | Example |
 |---|---|
 | en, et, em, ep | pen → phén, let → le̍t, step → s-te̍p |
 | on, ot | own → ón, thought → tho̍t |
@@ -138,142 +146,140 @@ Letters always keep their POJ values: e is [e~ɛ], and o before a final consonan
 | um, uin, oen, ie… | room → lúm, win → úin, when → oén |
 | Japanese en | センター → sén-tà |
 
-Rewriting happens in only two cases:
-1. **It would be misread.** ɛ/æ before k or ng cannot be written ek/eng (bank → páng).
-2. **POJ convention.**
-   - o͘ before a final consonant is written o, because the two sound the same.
-   - o͘ + m is split into o͘ plus a light syllabic m (home → hó͘--m̄, English only).
+Only two cases are respelled:
+1. **It would be misread.** ɛ or æ before k or ng can't be written ek or eng, because POJ reads those as [ɪk ɪŋ]: bank → páng.
+2. **POJ convention.** o͘ before a final consonant is written o, since they sound the same. o͘ + m becomes o͘ plus a light syllabic m: home → hó͘--m̄ (English only).
 
-Setting: `rime_policy.mode` in the core file. `legal_poj` restricts output to traditional POJ finals.
+Setting: `rime_policy.mode` in the core file. `legal_poj` allows only traditional POJ rimes.
 
-### 3.4 Syllable structure: bare-consonant syllables
+### 3.4 Bare consonants
 
-POJ finals are only p t k h m n ng. Forcing other consonants into the final gives a spelling that is not POJ, and adding a vowel produces Japanese-style speech (gasu). So **extra consonants are split off with a hyphen and written with no vowel and no tone**, marking a light, attached sound.
+A POJ syllable can only end in p, t, k, h, m, n or ng. Any other final consonant would make an invalid spelling, and adding a vowel sounds Japanese (gasu). So **extra consonants go after a hyphen, with no vowel and no tone**. They mark a light sound attached to the syllable before.
 
 | Case | Example |
 |---|---|
-| Fricative endings | gas → ké-s, match → mé-ch, love → lá-v |
-| Final consonant clusters (at most two kept) | texts → the̍k-s, glimpsed → kléng-st |
-| Word-initial s clusters | spring → s-pléng, smartphone → s-mat-fon |
-| Long vowel or diphthong + stop (keeps the long vowel) | sheep → sí-p, like → lái-k, code → khó͘-t |
-| Consonant after a dark l that cannot attach | world → ū-ó͘-t |
+| Final fricatives | gas → ké-s, match → mé-ch, love → lá-v |
+| Final clusters (two consonants at most) | texts → the̍k-s, glimpsed → kléng-st |
+| s at the start of a cluster | spring → s-pléng, smartphone → s-mat-fon |
+| Long vowel or diphthong + stop | sheep → sí-p, like → lái-k, code → khó͘-t |
+| A consonant that can't follow a dark l | world → ū-ó͘-t |
 
-- **Short vowels stay checked:** sick → se̍k, let → le̍t.
-- **Final z is devoiced to s:** cookies → khú-khì-s.
-- **Unreleased stops are dropped:** a stop left after a final consonant is not written: bank → páng.
+- Short vowels + stop stay ordinary checked syllables: sick → se̍k, let → le̍t.
+- Final z is devoiced to s: cookies → khú-khì-s.
+- A stop left unreleased after another final consonant is dropped: bank → páng.
 - Setting: `options.bare_consonants`.
 
-**Dark l** (syllable-final [ɫ]) sounds close to o.
-- After a back vowel it merges into o͘ (Google → kú-kò͘).
-- After a front vowel it forms its own syllable, written o if a following consonant can attach (film → fí-òm, help → hé-op), otherwise o͘ (health → hé-ò-s).
+**Dark l** (the [ɫ] at the end of a syllable) sounds like o.
+- After a back vowel it merges into o͘: Google → kú-kò͘.
+- After a front vowel it forms its own syllable. That syllable is o if the next consonant can close it (film → fí-òm, help → hé-op), and o͘ otherwise (health → hé-ò-s).
 
-### 3.5 Syllabification and hyphens
+### 3.5 Syllables and hyphens
 
-- **Hyphens and spaces:** syllables within a word are joined with `-`; words are separated by spaces.
-- **Which syllable a consonant belongs to:**
-  1. A consonant before a vowel starts the next syllable, joined into a cluster where possible: replace → li-phlé-s.
-  2. A consonant after a vowel closes the syllable if it is a POJ final; otherwise it becomes a bare-consonant syllable.
-  3. Word-internal s + l/m/n at the start of an unstressed syllable is split, since it usually spans a morpheme boundary: rigorously → lek-kā-lī-s-lì.
-  4. A single stop after a stressed short vowel also closes the previous syllable, but only if neither the vowel nor the consonant changes: happy → hep-phì. City would change (ɪ+t → ek), so it stays sí-tì.
-- **Prefix boundaries:** after consonant-final prefixes such as mis-, dis- and un-, the consonant does not move to the next syllable: misinformation → mi-s-ēng-….
-- **Acronyms:** all-caps words of 2 to 6 letters are read as letter names with stress on the last letter: MCP → em-si-phí, DNA → ti-en-é.
+- Syllables in a word are joined with `-`. Words are separated by spaces.
+- **Where a consonant goes:**
+  1. Before a vowel, it starts the next syllable, forming a cluster where it can: replace → li-phlé-s.
+  2. After a vowel, it ends the syllable if POJ allows it there. If not, it becomes a bare consonant.
+  3. Inside a word, s + l, m or n at the start of an unstressed syllable is split, since it usually crosses a morpheme boundary: rigorously → lek-kā-lī-s-lì.
+  4. After a stressed short vowel, a single stop also closes that syllable, as long as neither sound changes: happy → hep-phì. In city it would change the sound (ɪt would become ek), so city stays sí-tì.
+- **Prefixes** ending in a consonant (mis-, dis-, un-) keep that consonant: misinformation → mi-s-ēng-…
+- **Acronyms** in capitals (2 to 6 letters) are read as letter names, stressed on the last one: MCP → em-si-phí, DNA → ti-en-é.
 
-### 3.6 Sandhi-reversed tones (write the citation tone, read the sandhi tone)
+### 3.6 Tones: write for the sandhi
 
-In Taiwanese, every syllable of a multi-syllable word except the last changes tone. The written tone is therefore chosen by the pitch it has **after** sandhi, so that a reader who simply reads the spelling lands the high pitch on the source word's stressed syllable.
+In a Taiwanese word, every syllable except the last changes tone (tone sandhi). So each tone is chosen by how it sounds **after** sandhi. Read as written, the high pitch then falls on the stressed syllable of the source word.
 
-| English syllable | Non-final (undergoes sandhi) | Final (no sandhi) |
+| English syllable | Not final (changes tone) | Final (keeps its tone) |
 |---|---|---|
-| Primary stress | 2 (high level 44 after sandhi) | 2 (high falling) |
-| Secondary stress | 1 (mid level 33 after sandhi) | 1 |
-| Unstressed | 7 (low falling 21 after sandhi) | 3 (low) |
-| Checked, stressed | 4 (high short after sandhi) | 8 |
-| Checked, unstressed | 8 (low short after sandhi) | 4 |
-| Bare consonant | no tone | no tone |
+| Primary stress | 2 (sounds high, 44) | 2 (high falling) |
+| Secondary stress | 1 (sounds mid, 33) | 1 |
+| Unstressed | 7 (sounds low, 21) | 3 (low) |
+| Checked, stressed | 4 (sounds high and short) | 8 |
+| Checked, unstressed | 8 (sounds low and short) | 4 |
+| Bare consonant | none | none |
 
-| Japanese syllable (Tokyo pitch accent) | Non-final | Final |
+| Japanese syllable (Tokyo pitch accent) | Not final | Final |
 |---|---|---|
-| Accent nucleus, high | 2 | nucleus 2, high 1 |
+| Accented or high | 2 | accented 2, high 1 |
 | Low | 7 | 3 |
-| First-syllable low-rising long syllable | 1 | 2 |
-| Checked high / low | 4 / 8 | 8 / 4 |
+| Long first syllable rising from low | 1 | 2 |
+| Checked, high / low | 4 / 8 | 8 / 4 |
 
-- **Examples:** acid → é-sek (high-low, stress first), banana → pā-né-nà.
-- **Default Japanese accent:** katakana words without a marked accent take it on the third mora from the end; hiragana and kanji words default to flat (heiban). Mark the accent with ' or give IPA for accuracy.
-- **Settings:** English `options.tone_scheme` (`sandhi` / `sebastian` / `v3`); Japanese `options.tone_scheme` (`sandhi` / `citation`).
+- Examples: acid → é-sek (stress first: high, then low), banana → pā-né-nà.
+- If no accent is marked, katakana words are accented on the third mora from the end, and hiragana and kanji words are flat (heiban). Mark the accent with ' or give IPA to be exact.
+- Settings: English `options.tone_scheme` (`sandhi`, `sebastian` or `v3`); Japanese `options.tone_scheme` (`sandhi` or `citation`).
 
 ### 3.7 Japanese
 
-Kana → IPA follows Wikipedia's Help:IPA/Japanese: し ɕi, ち tɕi, つ tsɯ, ふ ɸɯ, ひ çi, に ɲi, the ら row ɾ.
+Kana are converted with Wikipedia's Help:IPA/Japanese: し ɕi, ち tɕi, つ tsɯ, ふ ɸɯ, ひ çi, に ɲi, ら-row ɾ.
 
-- **ん** follows its actual sound: m before p/b/m, n before t/d/n/r and before じ/ず (after ん these are the affricates [dʑ dz]: オレンジ ō͘-lén-jì), ng elsewhere.
-- **っ** is a real geminate: written -k/-p/-t according to the next consonant, and -h only before a vowel or at the end of a word.
-- **えい, おう** are long vowels as in Tokyo speech: せい → se.
+- **ん** follows its real sound: m before p, b, m; n before t, d, n, r, and before じ/ず (which become [dʑ dz] after ん: オレンジ → ō͘-lén-jì); ng everywhere else.
+- **っ** doubles the next consonant, so it is written -k, -p or -t to match. It is -h only before a vowel or at the end of a word.
+- **えい and おう** are long vowels, as in Tokyo speech: せい → se.
 
 ---
 
-## 4. Worked examples
+## 4. Examples
 
-All outputs below come from the converter (sandhi-reversed tones).
+Every example is real converter output, with sandhi-based tones.
 
 ### A. Japanese
 
 | Word | IPA | POJ | Notes |
 |---|---|---|---|
-| カメラ | kʰaꜜ.me.ɾa | khá-mē-là | Initial k aspirated; accent on the first mora → 2, then low |
-| アニメ | aꜜ.ɲi.me | á-nī-mè | Japanese IPA has no glottal stop, so no final -h |
+| カメラ | kʰaꜜ.me.ɾa | khá-mē-là | Initial k is aspirated; the accent on the first mora gives 2, then low |
+| アニメ | aꜜ.ɲi.me | á-nī-mè | No glottal stop in Japanese, so no final -h |
 | ワクチン | wa.kɯꜜ.tɕiɴ | ōa-kú-chèng | Final ん [ɴ] → ng |
-| バッテリー | bat.teꜜ.ɾiː | bat-té-lì | っ is a geminate t → -t; ば is voiced b |
-| センター | seꜜn.taː | sén-tà | ん before t is [n]; en per the pronounceable rule |
+| バッテリー | bat.teꜜ.ɾiː | bat-té-lì | っ doubles t → -t; ば is a voiced b |
+| センター | seꜜn.taː | sén-tà | ん before t is [n], and en reads correctly |
 
 ### B. Technology and business
 
-| Word | IPA (American) | POJ | Notes |
+| Word | IPA (US) | POJ | Notes |
 |---|---|---|---|
-| podcast | ˈpʰɔd.ˌkʰæst | phot-khe-st | Final -st as a bare consonant, not -suh |
-| blockchain | ˈblɑk.ˈtʃeɪn | plak-chhéⁿ | eɪ before a nasal is nasalized |
-| smartphone | ˈsmɑɹt.ˌfoʊn | s-mat-fon | Initial s split off; f written as is |
+| podcast | ˈpʰɔd.ˌkʰæst | phot-khe-st | Final -st is a bare consonant, not -suh |
+| blockchain | ˈblɑk.ˈtʃeɪn | plak-chhéⁿ | eɪ before a nasal → eⁿ |
+| smartphone | ˈsmɑɹt.ˌfoʊn | s-mat-fon | Initial s split off; f kept |
 | omnichannel | ˈɑm.ni.ˌtʃæ.nəl | ám-nī-chhe-nò͘ | Dark l merges into o͘ |
 | transaction | tʰɹæn.ˈzæk.ʃən | thlēn-jak-siùⁿ | æn → en; æk → ak; -tion → siuⁿ |
-| algorithm | ˈæl.ɡə.ˌɹɪ.ðəm | é-ō͘-kā-li-làm | Dark l after a front vowel forms its own syllable |
-| MCP | ɛm+si+ˈpʰi | em-si-phí | Acronym read as letter names, stress on the last |
+| algorithm | ˈæl.ɡə.ˌɹɪ.ðəm | é-ō͘-kā-li-làm | Dark l after a front vowel is its own syllable |
+| MCP | ɛm+si+ˈpʰi | em-si-phí | Letter names, stress on the last |
 
 ### C. Medicine
 
-| Word | IPA (American) | POJ | Notes |
+| Word | IPA (US) | POJ | Notes |
 |---|---|---|---|
 | melatonin | ˌmɛ.lə.ˈtʰoʊ.nɪn | me-lā-thó͘-nǹg | Final unstressed -ɪn → syllabic ng |
-| dementia | dɪ.ˈmɛn.ʃə | tī-bén-sià | Denasalization m→b; i+ə merge |
-| placebo | pʰlə.ˈsi.boʊ | phlā-sí-pò͘ | Cluster phl kept; l not dropped |
-| semaglutide | ˌsɛ.mə.ˈɡlu.taɪd | se-mā-klú-tài-t | Not in CMU, pronunciation from Wiktionary; diphthong + stop: long vowel plus bare -t |
-| immunotherapy | ˌɪ.mju.noʊ.ˈθɛ.ɹɪ.pi | i-miū-nō͘-thé-lī-phì | θ inside the word → th (aspirated t) |
+| dementia | dɪ.ˈmɛn.ʃə | tī-bén-sià | m → b (denasalization); i + ə merge |
+| placebo | pʰlə.ˈsi.boʊ | phlā-sí-pò͘ | Cluster phl kept; the l is not dropped |
+| semaglutide | ˌsɛ.mə.ˈɡlu.taɪd | se-mā-klú-tài-t | IPA from Wiktionary (not in CMU); diphthong + stop → bare -t |
+| immunotherapy | ˌɪ.mju.noʊ.ˈθɛ.ɹɪ.pi | i-miū-nō͘-thé-lī-phì | θ inside a word → th |
 | pandemic | pʰæn.ˈdɛ.mɪk | phēn-té-mek | ɪk → ek |
-| genomics | ˌdʒi.ˈnoʊ.mɪks | chi-nó͘-mek-s | Final s split off |
-| microbiome | ˈmaɪ.ˌkɹoʊ.ˌbaɪ.ˌoʊm | mái-khlo͘-pai-o͘--m̄ | o͘ + m split into a light m |
+| genomics | ˌdʒi.ˈnoʊ.mɪks | chi-nó͘-mek-s | Final s is a bare consonant |
+| microbiome | ˈmaɪ.ˌkɹoʊ.ˌbaɪ.ˌoʊm | mái-khlo͘-pai-o͘--m̄ | o͘ + m → o͘ plus a light m |
 
-### D. Edge cases
+### D. Hard cases
 
-| Phenomenon | Word | POJ | Notes |
+| Case | Word | POJ | Notes |
 |---|---|---|---|
-| Stress shift | photograph / photography | fó͘-tā-kle-f / fā-thá-klī-fì | Derived words shift stress; look up IPA each time |
-| Reduced ə | banana | pā-né-nà | Stressed syllable high, reduced syllables low |
-| Long vs short vowel | sheep / ship | sí-p / se̍k | Long vowel is written vowel + bare p; short vowel is a checked syllable |
-| Morpheme boundary | retroactively | le-tlō͘-ak-tī-v-lì | retro-actively split; no w glide |
-| Final θ | month / health | bán-s / hé-ò-s | th means only aspirated t, so final θ is written s |
+| Stress shift | photograph / photography | fó͘-tā-kle-f / fā-thá-klī-fì | Related words have different stress, so each is looked up |
+| Reduced ə | banana | pā-né-nà | Stressed syllable high, reduced ones low |
+| Long vs short vowel | sheep / ship | sí-p / se̍k | Long: vowel + bare p. Short: checked syllable |
+| Morpheme boundary | retroactively | le-tlō͘-ak-tī-v-lì | Split as retro-actively, with no w glide |
+| Final θ | month / health | bán-s / hé-ò-s | th is only aspirated t, so final θ is s |
 
 ---
 
-## 5. Checks
+## 5. Test results
 
-- **Pronounceability:** all 117,493 words of the CMU dictionary were converted. Apart from 8 interjections without vowels (hmm, shh…), every syllable with a vowel uses either a traditional POJ final or one of the new pronounceable finals listed in section 3.3.
-- **Collisions:** some codes are still shared among the 20,000 most common words. Most come from distinctions POJ cannot make (l/r, several a-type vowels) and cluster in short basic words, which already have Taiwanese equivalents and need no transliteration.
-- **Comparison with the Ministry of Education loanword list** (169 Japanese entries, reference only): 26% identical ignoring tone. Nearly all differences are deliberate. The ministry adds a final -h and writes medial aspiration, which have no basis in Japanese IPA, and its tones follow Taiwanese habits, not Japanese pitch.
+- **Every word is pronounceable.** All 117,493 words in the CMU dictionary were converted. Apart from 8 interjections with no vowel (hmm, shh…), every syllable uses a traditional POJ rime or one of the new rimes in section 3.3.
+- **Some words share a code.** Among the 20,000 most common words, some still get the same spelling. Most of these come from sounds POJ doesn't distinguish (l and r, several a-like vowels). They are mostly short everyday words, which already have Taiwanese equivalents and don't need transliterating.
+- **Ministry of Education list** (169 Japanese loanwords, for reference only): 26% match if tones are ignored. Almost every difference is deliberate. The ministry adds a final -h and aspirates consonants mid-word, neither of which Japanese IPA supports. Its tones follow Taiwanese habit rather than Japanese pitch.
 
 ## 6. Open questions
 
-- **Testing sandhi in practice:** when speakers of different ages and accents read an unfamiliar POJ loanword, do they actually apply tone sandhi? Real tests are needed to calibrate the sandhi-reversed tones.
-- **Palatalization:** POJ si and chi palatalize automatically. English non-palatal /si/ (seek) currently accepts the palatal reading; should it be marked?
-- **Syllable limit:** speech gets hard beyond 6–7 syllables. Where should the switch from full transliteration to native coinage be?
-- **Multiple source languages:** when English, German and Japanese pronounce a concept differently, which one should be the reference?
-- **Other languages:** the core is IPA, so German, French, Spanish and Swedish can be entered with `--ipa`. A "general IPA" mode for their unaspirated p/t/k could be added later.
-- **Input method:** the standard already powers a Rime English → POJ reverse lookup (30,000 common words): type ` plus an English word to see its POJ.
+- **Do readers really apply sandhi?** We need to test whether speakers of different ages and accents use tone sandhi on unfamiliar loanwords, and tune the tones to match.
+- **Palatalization:** POJ si and chi are always palatalized. For now, English /si/ (seek) is allowed to sound palatal. Should it be marked?
+- **Length:** words past 6 or 7 syllables are hard to say. Where should transliteration give way to a coined word?
+- **Several source languages:** if English, German and Japanese pronounce a term differently, which one wins?
+- **Other languages:** because the core works on IPA, German, French, Spanish or Swedish can be entered with `--ipa`. A general IPA mode for their unaspirated p, t, k could come later.
+- **Typing:** the rules already drive a Rime English → POJ reverse lookup of 30,000 common words. Type ` and an English word to see its POJ.
