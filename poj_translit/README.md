@@ -229,7 +229,7 @@ POJ 的韻尾只有 p t k h m n ng。其他子音如果硬塞進韻尾，就不�
 | melatonin | ˌmɛ.lə.ˈtʰoʊ.nɪn | me-lā-thó͘-nǹg | 詞尾不重讀 -ɪn 是成音節 ng |
 | dementia | dɪ.ˈmɛn.ʃə | tī-bén-sià | 去鼻化 m→b；i+ə 併音節 |
 | placebo | pʰlə.ˈsi.boʊ | phlā-sí-pò͘ | 保留緊連 phl，不刪 l |
-| semaglutide | ˈsi.mə.ˌɡlut.ˌtaɪd | sí-mā-klat-thai-t | 雙母音接塞音：長音加純子音 -t |
+| semaglutide | ˈsɛ.mə.ˌɡlu.taɪd | sé-mā-klu-tài-t | CMU 沒收，發音取自 espeak-ng；雙母音接塞音：長音加純子音 -t |
 | immunotherapy | ˌɪ.mju.noʊ.ˈθɛ.ɹɪ.pi | i-miū-nō͘-thé-lī-phì | θ 在詞中寫 th（送氣 t） |
 | pandemic | pʰæn.ˈdɛ.mɪk | phēn-té-mek | ɪk 寫 ek |
 | genomics | ˌdʒi.ˈnoʊ.mɪks | chi-nó͘-mek-s | 詞尾 s 獨立 |
@@ -241,7 +241,7 @@ POJ 的韻尾只有 p t k h m n ng。其他子音如果硬塞進韻尾，就不�
 |---|---|---|---|
 | 重音位移 | photograph／photography | fó͘-tā-kle-f／fā-thá-klī-fì | 衍生詞重音不同，每次都重新查 IPA |
 | 弱讀 ə | banana | pā-né-nà | 重讀音節唸高，弱讀唸低 |
-| 長短母音 | sheep／ship | sí-p／sek | 長音保留 7 調長音感，短音入聲 |
+| 長短母音 | sheep／ship | sí-p／se̍k | 長母音寫成母音加純子音 p，短母音是入聲 |
 | 詞素界線 | retroactively | le-tlō͘-ak-tī-v-lì | retro-actively 斷開，不寫 w 滑音 |
 | 詞尾 θ | month／health | bán-s／hé-ò-s | th 只代表送氣 t，詞尾 θ 寫 s |
 

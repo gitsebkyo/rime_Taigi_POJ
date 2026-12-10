@@ -245,7 +245,7 @@ All outputs below come from the converter (sandhi-reversed tones).
 | melatonin | ˌmɛ.lə.ˈtʰoʊ.nɪn | me-lā-thó͘-nǹg | Final unstressed -ɪn → syllabic ng |
 | dementia | dɪ.ˈmɛn.ʃə | tī-bén-sià | Denasalization m→b; i+ə merge |
 | placebo | pʰlə.ˈsi.boʊ | phlā-sí-pò͘ | Cluster phl kept; l not dropped |
-| semaglutide | ˈsi.mə.ˌɡlut.ˌtaɪd | sí-mā-klat-thai-t | Diphthong + stop: long vowel plus bare -t |
+| semaglutide | ˈsɛ.mə.ˌɡlu.taɪd | sé-mā-klu-tài-t | Not in CMU, pronunciation from espeak-ng; diphthong + stop: long vowel plus bare -t |
 | immunotherapy | ˌɪ.mju.noʊ.ˈθɛ.ɹɪ.pi | i-miū-nō͘-thé-lī-phì | θ inside the word → th (aspirated t) |
 | pandemic | pʰæn.ˈdɛ.mɪk | phēn-té-mek | ɪk → ek |
 | genomics | ˌdʒi.ˈnoʊ.mɪks | chi-nó͘-mek-s | Final s split off |
@@ -257,7 +257,7 @@ All outputs below come from the converter (sandhi-reversed tones).
 |---|---|---|---|
 | Stress shift | photograph / photography | fó͘-tā-kle-f / fā-thá-klī-fì | Derived words shift stress; look up IPA each time |
 | Reduced ə | banana | pā-né-nà | Stressed syllable high, reduced syllables low |
-| Long vs short vowel | sheep / ship | sí-p / sek | Long vowel keeps the long tone; short vowel is checked |
+| Long vs short vowel | sheep / ship | sí-p / se̍k | Long vowel is written vowel + bare p; short vowel is a checked syllable |
 | Morpheme boundary | retroactively | le-tlō͘-ak-tī-v-lì | retro-actively split; no w glide |
 | Final θ | month / health | bán-s / hé-ò-s | th means only aspirated t, so final θ is written s |
 
