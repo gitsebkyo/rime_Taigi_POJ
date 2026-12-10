@@ -14,12 +14,12 @@
  },
  "principles": [
   "C1 Phonetic, not customary: every POJ letter comes from an IPA phone by this table. No word-specific exceptions, no imitation of existing loanword habits.",
-  "C2 Aspiration is decided by the narrow phone: [pʰ tʰ kʰ tsʰ tɕʰ tʃʰ] -> ph th kh chh; unaspirated or devoiced [p t k b̥ d̥ ɡ̊] -> p t k; truly voiced [b ɡ] -> b g; voiced [d] has no POJ match -> l (closest voiced coronal).",
-  "C3 Every output syllable must be a legal POJ final; an illegal rime is repaired by the rime_repair table (keeps the vowel quality, moves the coda to the nearest legal one).",
-  "C4 POJ codas are only p t k h m n ng. Other coda consonants are carried by at most one extra syllable per cluster (see epenthesis.cluster_rule).",
-  "C5 A falling vowel sequence (V + i/u) inside a word becomes one syllable only if the result is a legal POJ final (ai, au, ui, iu, oai, iau); otherwise the vowels stay separate (o.i -> o͘-i).",
-  "C6 Checked syllables (coda p t k h) can only carry tone 4 or 8: prominent -> 8, otherwise -> 4.",
-  "C7 A checked coda followed by a vowel-initial syllable copies its unaspirated stop to that onset (R6: kláp-ià -> kláp-pià)."
+  "C2 Aspiration is decided by the narrow phone: [pʰ tʰ kʰ tsʰ tɕʰ tʃʰ] -> ph th kh chh; unaspirated or devoiced [p t k b̥ d̥ ɡ̊] -> p t k; truly voiced [b ɡ] -> b g; voiced [d] has no POJ match -> l (closest voiced coronal; Japanese ドーパミン lo͘-pá-bèng).",
+  "C3 Rimes follow rime_policy. Default mode 'pronounceable' (user 2026-12-09): any rime that is read correctly with POJ letter values is written as is (extra_finals: en, et, ep, on, ot, ain…); only rimes that would be misread are repaired (ɛ/æ + k/ng, since POJ ek/eng are [ɪk ɪŋ]: bank páng). Mode 'legal_poj' repairs every non-traditional rime with rime_repair.",
+  "C4 POJ codas are only p t k h m n ng. Other coda consonants are written as bare-consonant syllables (no vowel, no tone, at most two consonants: gas ké-s, texts the̍k-s), see epenthesis.bare_note. With bare consonants off, they get one extra vowel syllable (epenthesis.cluster_rule).",
+  "C5 A falling vowel sequence (V + i/u) inside a word becomes one syllable only if the result is a POJ final (ai, au, ui, iu, oai, iau); otherwise the vowels stay separate (o.i -> o͘-i).",
+  "C6 Checked syllables (coda p t k h) can only carry tone 4 or 8; which one depends on stress/pitch and on the tone scheme of the language file.",
+  "C7 A checked coda followed by a vowel-initial syllable copies its unaspirated stop to that onset (-k + a -> -k-ka). Bare-consonant syllables are not copied."
  ],
  "onsets": {
   "pʰ": "ph",
@@ -156,7 +156,7 @@
    "ɔɪ": "o͘.i.o"
   }
  },
- "coda_vocalize_note": "Dark l [ɫ] is vowel-like (≈ o). After a back/rhotic vowel it merges into o͘ (Google kú-kò͘, world u-ó͘-to). After a front vowel it is its own syllable 'o', which takes the next consonant as coda when POJ allows it (film hi-om, help he-op, milk mi-ok). Other leftover consonants get one extra syllable with vowel o. (From the user's spellings world u-ó͘-tò, film hi-om.)",
+ "coda_vocalize_note": "Dark l [ɫ] is vowel-like (≈ o). After a back/rhotic vowel it merges into o͘ (Google kú-kò͘, world ū-ó͘-t). After a front vowel it is its own syllable 'o', which takes the next consonant as coda when POJ allows it (film fí-òm, help hé-op); otherwise it is o͘ and the consonant is bare (health hé-ò-s). (From the user's spellings world u-ó͘-tò, film hi-om.)",
  "coda_drop": [
   "ɹ",
   "r",
@@ -196,7 +196,7 @@
   ],
   "fallback_vowel": "a",
   "after_dark_l": "o",
-  "cluster_rule": "A coda cluster adds at most ONE extra syllable: its onset is the last fricative/affricate in the cluster (the most audible sound), a stop or nasal after it becomes its coda, the rest is absorbed (texts -> thek-su, glimpsed -> klēng-sut). If u + coda is not legal POJ, the vowel is a (the English reduced vowel ə).",
+  "cluster_rule": "Only when bare consonants are off: a coda cluster adds at most ONE extra syllable; its onset is the last fricative/affricate in the cluster, a stop or nasal after it becomes its coda, the rest is absorbed (texts -> thek-su, glimpsed -> kléng-sut). If u + coda is not legal POJ, the vowel is a. Default (bare consonants on): texts the̍k-s, glimpsed kléng-st.",
   "bare_letters": {
    "z": "s",
    "ʒ": "s",
@@ -219,7 +219,7 @@
    "f": "f",
    "v": "v"
   },
-  "bare_note": "Bare-consonant syllables (user 2026-12-05): extra consonants are written as a separate hyphenated syllable with no vowel and no tone (gas kē-s, spring s-plēng, sheep sī-p), at most two consonants. Final z/ʒ are devoiced to s. Turn off with eng options.bare_consonants=false to get the old vowel syllables (kē-su). Since bare syllables are pure sound annotation, f and v keep their own letters there (love lā-v, laugh lē-f; user 2026-12-05); as onsets they stay h/b. θ/ð at the end are written s (user 2026-12-09: th must only mean POJ aspirated t; month bán-s, path phé-s). Old behaviour: coda_h = coda_h_before_20261209 (month bánh)."
+  "bare_note": "Bare-consonant syllables (user 2026-12-05): extra consonants are written as a separate hyphenated syllable with no vowel and no tone (gas ké-s, spring s-pléng, sheep sí-p), at most two consonants. Final z/ʒ are devoiced to s (cookies khú-khì-s). Turn off with eng options.bare_consonants=false to get the old vowel syllables (ké-su). f and v keep their own letters (love lá-v). θ/ð at the end are written s (user 2026-12-09: th must only mean POJ aspirated t; month bán-s, with úi-s). Old behaviour: coda_h = coda_h_before_20261209 (month bánh)."
  },
  "legal_finals": [
   "a",
@@ -393,7 +393,7 @@
   "ieⁿ": "eⁿ",
   "oeⁿ": "oaⁿ"
  },
- "rime_repair_note": "Only rimes POJ lacks are listed. A falling diphthong (ai au iu ui) cannot take a consonant coda in POJ: + nasal -> nasalized vowel ⁿ (line -> láiⁿ), + stop -> glottal -h (cute -> khiu̍h). Example: Japanese/English [en] -> ian (POJ ian is pronounced [ɛn]); [on] -> ong, [ot] -> ok (keep the vowel, move the coda).",
+ "rime_repair_note": "Used fully only in rime_policy.mode=legal_poj. In the default 'pronounceable' mode most of these rimes are written as they are (line láin, ten thén, pot pha̍t), and only the misread ones are repaired (ɛ/æ + k/ng). legal_poj examples: diphthong + nasal -> nasalized vowel (line láiⁿ), [en] -> ian, [on] -> ong, [ot] -> ok.",
  "tone_marks": {
   "1": "",
   "2": "́",
@@ -421,7 +421,7 @@
    "m": "am",
    "ng": "ang"
   },
-  "note": "Lax vowels have no exact POJ match in closed syllables. ɪ is closest to the vowel of POJ ek/eng [ɪk ɪŋ], so ɪ + any stop -> ek, + any nasal -> eng (acid -> se̍k, ship se̍k vs sheep si̍p). æ is written e, but before labials/velars POJ has no e-rime, so it falls back to a (bank -> pang); before t/n it becomes iat/ian ([ɛt ɛn]). Long (tense) vowels i, eɪ, oʊ, u keep their quality before a stop and the stop becomes glottal -h (seek sih vs sick sek, late leh vs let liat, code kho͘h); eɪ + nasal -> nasalized eⁿ (rain lēⁿ vs ran liān). Added 2026-12-04 after the CMU collision audit, approved by the user.",
+  "note": "Lax vowels in closed syllables: ɪ is closest to the vowel of POJ ek/eng [ɪk ɪŋ], so ɪ + stop -> ek, + nasal -> eng (acid é-sek, sick se̍k). æ is written e (happy hep-phì, pen phén) but falls back to a before k/ng, where e would be read [ɪ] (bank páng, transaction -jak-); rime_policy.drop_overrides keeps æ + p/m as e. Tense vowels i, eɪ, oʊ, u + stop: with bare consonants on (default) the vowel stays and the stop is bare (sheep sí-p, like lái-k, code khó͘-t); the -h entries here are used only when bare consonants are off (seek sih). eɪ + nasal -> nasalized eⁿ (rain léⁿ). Added 2026-12-04 after the CMU collision audit, approved by the user.",
   "i": {
    "p": "ih",
    "t": "ih",
@@ -447,16 +447,16 @@
   }
  },
  "coda_h": [],
- "coda_h_note": "Final th [θ ð] has no POJ coda; it is heard as breath -> h (user's month -> bānh; after a nasal the h is added: nh). After a dark-l syllable it disappears (health -> he-o͘).",
+ "coda_h_note": "Old behaviour (before 2026-12-09): final th [θ ð] heard as breath -> h (month bānh). Now coda_h is empty and final θ/ð is a bare s (month bán-s, health hé-ò-s); the old table is kept as coda_h_before_20261209.",
  "o_m_split": true,
- "o_m_note": "POJ has no o͘m: o͘ + m is written as o͘ plus a light syllabic m (home -> hó--m̄), the user's spelling.",
+ "o_m_note": "POJ has no o͘m: in English, o͘ + m is written as o͘ plus a light syllabic m (home hó͘--m̄), the user's spelling. Japanese is not affected.",
  "denasalize": {
   "m": "b",
   "n": "l",
   "ng": "g"
  },
- "denasalize_note": "Taiwanese never has m/n/ng initials with a nasal coda (文 bûn, 林 lîm, 銀 gîn), so they become b/l/g there: month -> bānh, man -> bān. Syllabic ng (nńg) and nasal vowels (ⁿ) are not affected. Turned on 2026-12-04 by the user: native Taiwanese has no 'mian', only 'bian'; 'mian' would be misread.",
- "uk_note": "uk is accepted (user: book -> puk). ʊ is written u (cookie -> khu-khí).",
+ "denasalize_note": "Taiwanese never has m/n/ng initials with a nasal coda (文 bûn, 林 lîm, 銀 gîn), so they become b/l/g there: man bén, dementia tī-bén-sià, ドーパミン lo͘-pá-bèng. Syllabic ng (nǹg) and nasal vowels (ⁿ) are not affected. Turned on 2026-12-04 by the user: native Taiwanese has no 'mian', only 'bian'; 'mian' would be misread.",
+ "uk_note": "uk is accepted (user: book puk). ʊ is written u (book pu̍k, cookie khú-khì).",
  "denasalize_on": true,
  "tense_vowels": [
   "i",

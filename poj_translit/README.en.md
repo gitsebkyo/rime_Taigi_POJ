@@ -43,7 +43,7 @@ This is a recommended standard, not a mandatory one. Existing Taiwanese loanword
 ## 2. Architecture (IPA → Taiwanese filter → POJ)
 
 ```text
-[ English word ]──CMU Pronouncing Dictionary──┐   [ Kana ]──Wikipedia Japanese IPA key──┐
+[ English word ]──CMU → Wiktionary → espeak──┐   [ Kana ]──Wikipedia Japanese IPA key──┐
                                               ▼                                          ▼
                    1. Anchor IPA: phonemes, stress (English) / pitch accent (Japanese)
                                               │
@@ -66,7 +66,7 @@ This is a recommended standard, not a mandatory one. Existing Taiwanese loanword
 
 ```
 python3 poj_translit.py en acid "Lewis' acid"   ← English (needs pip install cmudict)
-python3 poj_translit.py en --ipa "/ˈæs.ɪd/"     ← give IPA directly for words not in the dictionary
+python3 poj_translit.py en --ipa "/ˈæs.ɪd/"     ← give IPA directly to set the pronunciation yourself
 python3 poj_translit.py ja カメラ "す'し"        ← Japanese; ' after the accented kana marks the accent
 ```
 
@@ -84,12 +84,12 @@ English words not in CMU: a whole word plus a suffix (influence+r) or two whole 
 
 | Source sound | POJ | Example |
 |---|---|---|
-| Aspirated [pʰ tʰ kʰ] (English word-initial or stressed onset; Japanese word-initial) | ph th kh | party → phá-tì, カメラ → khá-mē-là |
-| Unaspirated or devoiced [p t k b̥ d̥ ɡ̊] (English b d g are actually devoiced) | p t k | book → pu̍k |
+| Aspirated [pʰ tʰ kʰ] (English p, k everywhere except after s; t, ch only word-initially or in a stressed syllable; Japanese only word-initially) | ph th kh chh | party → phá-tì, cookie → khú-khì, カメラ → khá-mē-là |
+| Unaspirated or devoiced [p t k b̥ d̥ ɡ̊ d̥ʒ̊] (English b d g j are actually devoiced) | p t k ch | book → pu̍k, genomics → chi-nó͘-mek-s |
 | Truly voiced [b ɡ] (Japanese voiced consonants) | b g | バッテリー → bat-té-lì |
 | [d] (not in Taiwanese) | l | ドーパミン → lo͘-pá-bèng |
 
-- **Unaspirated t and ch:** in unstressed English syllables only t and ch are unaspirated (party → phá-tì); p and k stay aspirated. Setting: `options.aspiration`.
+- **Unaspirated t and ch:** in unstressed English syllables only t and ch are unaspirated (American t-flapping: party → phá-tì); p and k stay aspirated (cookie → khú-khì). Setting: `options.aspiration` (`always` aspirates every p t k).
 - **f and v are written as is**, since most Taiwanese speakers today can say them: physics → fí-jek-s, coffee → khá-fì.
   - z is not added, because POJ j is already pronounced [dz~z]; a separate z would give one sound two spellings.
   - Setting: `options.modern_onsets`.

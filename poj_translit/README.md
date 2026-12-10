@@ -37,7 +37,7 @@ English version: [README.en.md](README.en.md)
 ## 二、整體架構（IPA → 台灣口腔濾網 → POJ）
 
 ```text
-[ 英文原詞 ]──CMU 發音辭典──┐        [ 假名 ]──Wikipedia 日語 IPA 表──┐
+[ 英文原詞 ]──CMU→維基詞典→espeak──┐  [ 假名 ]──Wikipedia 日語 IPA 表──┐
                             ▼                                         ▼
                1. 定錨 IPA：音素、重音（英）／音高重音（日）
                             │
@@ -60,7 +60,7 @@ English version: [README.en.md](README.en.md)
 
 ```
 python3 poj_translit.py en acid "Lewis' acid"   ← 英文（需要 pip install cmudict）
-python3 poj_translit.py en --ipa "/ˈæs.ɪd/"     ← 辭典查不到的詞，直接給 IPA
+python3 poj_translit.py en --ipa "/ˈæs.ɪd/"     ← 自己指定發音時，直接給 IPA
 python3 poj_translit.py ja カメラ "す'し"        ← 日文；' 標在重音假名後
 ```
 
@@ -78,12 +78,12 @@ CMU 查不到的英文字：如果是完整單字加字尾（influence+r）或�
 
 | 源語言的音 | POJ | 例 |
 |---|---|---|
-| 送氣 [pʰ tʰ kʰ]（英文詞首、重讀音節開頭；日文詞首） | ph th kh | party → phá-tì、カメラ → khá-mē-là |
-| 不送氣或清化 [p t k b̥ d̥ ɡ̊]（英文的 b d g 其實是清化的） | p t k | book → pu̍k |
+| 送氣 [pʰ tʰ kʰ]（英文 p、k 除了 s 後都送氣；t、ch 只在詞首和重讀音節送氣；日文只在詞首） | ph th kh chh | party → phá-tì、cookie → khú-khì、カメラ → khá-mē-là |
+| 不送氣或清化 [p t k b̥ d̥ ɡ̊ d̥ʒ̊]（英文的 b d g j 其實是清化的） | p t k ch | book → pu̍k、genomics → chi-nó͘-mek-s |
 | 真濁音 [b ɡ]（日文濁音） | b g | バッテリー → bat-té-lì |
 | [d]（台語沒有） | l | ドーパミン → lo͘-pá-bèng |
 
-- 英文不重讀音節裡，只有 t、ch 不送氣（party → phá-tì），p、k 照樣送氣。設定：`options.aspiration`。
+- 英文不重讀音節裡，只有 t、ch 不送氣（美式 t 閃音化：party → phá-tì），p、k 照樣送氣（cookie → khú-khì）。設定：`options.aspiration`（`always` 回到每個 p t k 都送氣）。
 - **f、v 照寫**：現代台灣人大多會發。physics → fí-jek-s、coffee → khá-fì。不加 z，因為 POJ 的 j 本來就唸 [dz～z]，多一個 z 只會讓同一個音有兩種寫法。設定：`options.modern_onsets`。
 - **θ（英文 th）**：POJ 的 th 只代表送氣 t。所以 θ 在詞頭、詞中近似成送氣 t，寫 th（think → théng、method → mé-thek）；在詞尾寫成純子音 s（month → bán-s、health → hé-ò-s）。ð 在詞尾也一樣（with → úi-s）。
 - **緊連子音**：kl、phl、thl、tl、pl、fl、sl 照原文緊連（protein → phló͘-thin、free → flí），比補母音更接近原音。設定：`options.cluster_mode`。

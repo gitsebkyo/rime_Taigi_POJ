@@ -16,11 +16,11 @@
   "2026-12-09: ん/っ + じ・ず -> affricate [dʑ dz] (ん then [ɲ]/[n] -> n). Added kana クィ クェ グィ グェ グォ ヴュ so every kana in the 1991 外来語の表記 tables 1 and 2 is covered."
  ],
  "principles": [
-  "J1 Kana -> IPA with the Wikipedia key: し ɕi, ち tɕi, つ tsɯ, ふ ɸɯ, ひ çi, に ɲi, じ/ぢ ʑi, ず/づ zɯ, ら行 ɾ, う ɯ, わ wa.",
+  "J1 Kana -> IPA with the Wikipedia key: し ɕi, ち tɕi, つ tsɯ, ふ ɸɯ, ひ çi, に ɲi, じ/ぢ ʑi, ず/づ zɯ, ら行 ɾ, う ɯ, わ wa. じ/ず after ん or っ are the affricates [dʑ dz] (オレンジ ō͘-lén-jì). Every kana of the 1991 外来語の表記 tables 1-2 is covered.",
   "J2 Narrow IPA: word-initial voiceless stops and affricates are aspirated in Tokyo Japanese ([kʰ tʰ pʰ tsʰ tɕʰ]); medially they are unaspirated. Switch: options.aspirate_initial.",
   "J3 Moraic nasal and gemination are resolved to their IPA allophones before mapping (see changes_from_v3).",
   "J4 Pitch accent: if the input marks the accent with ꜜ (or ' after the accented kana) it is used; otherwise katakana words get the standard loanword accent (on the syllable holding the 3rd mora from the end), hiragana and kanji words get flat (heiban) accent. Input can also be IPA directly, e.g. from Wiktionary: [kaꜜmeɾa].",
-  "J5 Pitch -> tone: syllable carrying the accent (high then fall) -> 2; other high syllable -> 1; low -> 3; a heavy syllable rising low->high (word-initial in flat/mid accent) -> 9. Checked syllables: accent/high -> 8, low -> 4.",
+  "J5 Pitch -> tone: options.tone_scheme picks the table. Default 'sandhi' (user 2026-12-09): non-final syllables are written so that their sandhi form has the right pitch (accent/high 2, low 7, rising heavy first syllable 1, checked high 4 / low 8); the final syllable keeps its tone (accent 2, high 1, low 3, rise 2, checked high 8 / low 4). 'citation' = the older pitch_to_tone table (accent 2, high 1, low 3, rise 9; checked 8/4).",
   "J6 Spaces (or ・) separate words; each word gets its own accent."
  ],
  "options": {
