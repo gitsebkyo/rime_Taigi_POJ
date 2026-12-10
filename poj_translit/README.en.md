@@ -15,12 +15,15 @@ The rules live in three JSON files and are applied by `poj_translit.py`. The sam
 ## 1. Goals
 
 ### 1.1 Skip the detour through Mandarin
-Taiwanese usually borrows new words the long way round: the foreign word becomes Mandarin first, then the Chinese characters are read in Taiwanese. The sound gets lost, and so does the link to the original. This standard goes straight from the source pronunciation, so that:
+Taiwanese currently borrows new words the long way round: the foreign word translated to Mandarin first, then make the Chinese characters read in Taiwanese. The sound gets lost, and so does the link to the original. 
+
+This standard goes straight from the source pronunciation, so that:
 
 - Taiwanese speakers can say the word in POJ and be understood by foreigners.
 - A new or technical term has a spelling the moment it appears.
 
-Characters hide tone and syllable boundaries, which makes it easy to assume everyone says a word the same way. POJ shows both, and every spelling is checked against IPA, so pronunciation doesn't drift.
+Chinese characters hide tone and syllable boundaries, everyone says a word the same way is purely an assumption.
+POJ shows both, and every spelling is checked against IPA, so pronunciation doesn't drift.
 
 ### 1.2 Don't copy existing spellings
 Taiwanese loanwords come from different eras and follow no single system, and there is no agreed way to write English or Japanese words. So this standard **does not copy existing spellings**. The Ministry of Education loanword list is a point of comparison, not an answer key. Every rule comes from IPA.
@@ -29,7 +32,7 @@ Taiwanese loanwords come from different eras and follow no single system, and th
 - **Sound, not letters.** A letter's sound depends on stress and on where it sits in the word.
 - **No Japanese-style adaptation.** Keep the English stress. Don't add a vowel after every consonant.
 - **If it reads right, write it.** Rimes that traditional POJ lacks but that read correctly with POJ letters (ep, en, ot, ain…) are allowed.
-- **One spelling, one sound.** POJ th is always an aspirated t. It never stands for English θ.
+- **One spelling, one sound.** POJ "th" is always an aspirated t. It never stands for English θ.
 
 ### 1.4 Two tracks
 - **Transliterate** proper nouns, chemical and drug names, units and new technology.
