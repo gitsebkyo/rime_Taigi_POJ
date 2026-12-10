@@ -66,6 +66,8 @@ python3 poj_translit.py ja カメラ "す'し"        ← 日文；' 標在重�
 
 每行輸出：原詞、IPA、POJ、Rime 碼（o͘→oo、ⁿ→nn、數字是聲調；純子音音節不帶數字）。
 
+CMU 查不到的英文字：如果是完整單字加字尾（influence+r）或兩個完整單字（deep+fake），就照拆；其他（藥名、新造字）交給標準發音工具 espeak-ng（`apt install espeak-ng`），不自己猜拆法。例：semaglutide → sé-mā-klu-tài-t。沒有安裝 espeak-ng 時才退回舊的拆字猜測。
+
 ---
 
 ## 三、核心轉換標準與音韻規則

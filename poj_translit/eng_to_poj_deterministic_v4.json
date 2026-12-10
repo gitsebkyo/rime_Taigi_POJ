@@ -501,5 +501,52 @@
    "fɹ": "fl",
    "θɹ": "sl"
   }
+ },
+ "espeak_fallback": {
+  "rule": "Word not in CMU: use it only if it is a whole CMU word + known suffix/prefix, or two whole CMU words (deep+fake). Otherwise ask espeak-ng (en-us) for its IPA instead of guessing pieces (semaglutide was split into glut [ɡlʌt] + -ide). If espeak-ng is not installed, the old piece-guessing is used.",
+  "voice": "en-us",
+  "normalize": [
+   [
+    "‍",
+    ""
+   ],
+   [
+    "ɜː",
+    "ɝ"
+   ],
+   [
+    "ɐ",
+    "ə"
+   ],
+   [
+    "ᵻ",
+    "ɪ"
+   ],
+   [
+    "ɾ",
+    "t"
+   ],
+   [
+    "n̩",
+    "ən"
+   ],
+   [
+    "l̩",
+    "əl"
+   ],
+   [
+    "ʔ",
+    "t"
+   ],
+   [
+    "ɒ",
+    "ɑ"
+   ],
+   [
+    "ː",
+    ""
+   ]
+  ],
+  "note": "espeak-ng is a standard rule-based G2P (also the engine behind many IPA tools). Its American flap [ɾ] is written t; length marks are dropped like in the CMU path."
  }
 }

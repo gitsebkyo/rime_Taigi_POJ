@@ -72,6 +72,8 @@ python3 poj_translit.py ja カメラ "す'し"        ← Japanese; ' after the 
 
 Each output line shows the word, IPA, POJ and the Rime code (o͘→oo, ⁿ→nn, digit = tone; bare-consonant syllables have no digit).
 
+English words not in CMU: a whole word plus a suffix (influence+r) or two whole words (deep+fake) are split; anything else (drug names, coinages) goes to the standard pronunciation tool espeak-ng (`apt install espeak-ng`) instead of guessing pieces. Example: semaglutide → sé-mā-klu-tài-t. Without espeak-ng the old piece-guessing is used.
+
 ---
 
 ## 3. Core conversion rules
