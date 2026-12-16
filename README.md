@@ -59,6 +59,7 @@ Download: https://rime.im
 | `lua/taigi_poj_*.lua` | 分詞補空格、漢字模式、萬用字元、大小寫、注音反查 |
 | `taigi_poj_extra.*` | 俗諺＋整詞首字母 |
 | `taigi_goalaigi.dict.yaml`、`taigi_goalaigi_eng.*` | 外來語詞典與外語反查 |
+| `taigi_eng_cmu.dict.yaml` | 英文→POJ 反查：CMU 常用 3 萬字，依 poj_translit v4 音譯規則轉出，由 `taigi_goalaigi_eng.dict.yaml` 掛入 |
 | `default.custom.yaml` | 方案清單、記住漢字／POJ 輸出開關 |
 | `squirrel.custom.yaml` | 鼠鬚管（macOS）外觀，非必要 |
 
@@ -133,6 +134,9 @@ This project is a derivative work under the MIT License.
 ---
 
 ## 版本說明 Changelog
+
+### 3.7.1（2026-12）
+* **英文→POJ 反查**：新增 `taigi_eng_cmu.dict.yaml`（常用 3 萬字，去人名地名），`taigi_goalaigi_eng.dict.yaml` 加 `import_tables`。原形在 CMU 有兩個讀音時，選與複數／變化形一致的那個（例：mascot、mascots 都是 mé-s-ka̍t），變化形本身不改寫。
 
 ### 3.7（2026-12）
 * **簡拼／混打挑整句**：新增 `lua/taigi_poj_abbr.lua` 與 `taigi_poj_abbr.txt`。只在輸入沒辦法整串切成完整音節時啟動，全拼、帶調、臺羅結果不變。擬真測試（常用 300 詞打簡拼）首選正確率 11.0% → 18.3%，全縮短句 5.0% → 13.7%。

@@ -5,9 +5,11 @@
 
 ---
 name: taigi_goalaigi_eng
-version: "1.0"
+version: "1.1"
 sort: by_weight
 use_preset_vocabulary: false
+import_tables:
+  - taigi_eng_cmu   # 2026-12-09 加：CMU 常用英文 3 萬字（poj_translit v4）
 ...
 
 chhu-chhú-jih	tsutsuji	2
@@ -116,7 +118,7 @@ khu-lì-muh	kurimu	2
 クリーム	kurimu	1
 chhiŭ-khú-lì-muh	chukurimu	2
 チュークリーム	chukurimu	1
-ma-ió-nè-juh	mayonezu	2
+ma-ió͘-nè-juh	mayonezu	2
 マヨネーズ	mayonezu	1
 sa-lá-tah	sarada	2
 サラダ	sarada	1
@@ -215,7 +217,7 @@ chiok-kih	chokki	2
 チョッキ	chokki	1
 phu-lè-to͘h	pureto	2
 プレート	pureto	1
-la-jió	rajio	2
+la-jió͘	rajio	2
 ラジオ	rajio	1
 mài-khuh	maiku	2
 マイク	maiku	1
@@ -251,7 +253,7 @@ ba-lí-káng	barikan	2
 バリカン	barikan	1
 bá-pih	barbie	2
 lé-go͘h	lego	2
-ió-ioh	yoyo	2
+ió͘-io͘h	yoyo	2
 tha-lot-to͘h	tarotto	2
 タロット	tarotto	1
 ò͘-bah	oba	2
@@ -357,13 +359,13 @@ lu-té-ín	rutein	2
 ho͘-lú-bóng	horumon	2
 chhèng-kih	chinki	2
 チンキ	chinki	1
-iŏ-ló͘-chhèng-kih	yodochinki	2
+iŏ͘-ló͘-chhèng-kih	yodochinki	2
 ヨードチンキ	yodochinki	1
 phiă-no͘h	piano	2
 ピアノ	piano	1
 băi-ó͘-lín	baiorin	2
 バイオリン	baiorin	1
-biŏ-lah	biora	2
+biŏ͘-lah	biora	2
 ビオラ	biora	1
 chhé-lo͘h	chero	2
 チェロ	chero	1
@@ -500,12 +502,12 @@ miŭ-jek-khuh	myujikku	2
 ミュージック	myujikku	1
 gè-muh	gemu	2
 ゲーム	gemu	1
-bí-tī-ioh	video	2
-iò-gah	yoga	2
+bí-tī-io͘h	video	2
+iò͘-gah	yoga	2
 ヨーガ	yoga	1
 o͘-hú-lò͘-to͘h	ofurodo	2
 オフロード	ofurodo	1
-siò-to͘h	shoto	2
+siò͘-to͘h	shoto	2
 ショート	shoto	1
 khat-to͘h	katto	2
 カット	katto	1
