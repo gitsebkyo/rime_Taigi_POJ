@@ -1,6 +1,6 @@
 # Rime dictionary
 # encoding: utf-8
-# 英文→POJ 反查（打 ` 再打英文字，' 結束）。由 poj_translit v6 規則從 CMU 發音辭典產生，2026-12-17（v4 首版 2026-12-09）。
+# 英文→POJ 反查（打 ` 再打英文字，' 結束）。由 poj_translit v4 規則從 CMU 發音辭典產生，2026-12-09。
 # 收錄：wordfreq 常用度前 29993 個英文字，已去掉人名、地名（拼字檢查字典只收大寫的字，以及人名地名表裡的字）。
 # 權重是 wordfreq 的 Zipf 常用度 ×10，用來排序補全候選。
 # 這個檔由 taigi_goalaigi_eng.dict.yaml 的 import_tables 掛進來，不用另外設定方案。
@@ -157,7 +157,7 @@ lu̍k	look	58
 sám-thèng	something	58
 iú-s	use	58
 séⁿ	same	58
-iú-st	used	58
+iú-s	used	58
 pó͘-s	both	58
 é-vā-lì	every	58
 ém	am	58
@@ -276,7 +276,7 @@ sín	seen	55
 s-té-ts	states	55
 s-ta̍p	stop	55
 ū-ó͘-tò͘	water	55
-pé-st	based	55
+pé-s	based	55
 pī-lí-v	believe	55
 khó͘	call	55
 he̍t	head	55
@@ -474,7 +474,7 @@ só͘-vī-sì-s	services	53
 iō-sé-ò-f	yourself	53
 a̍k	act	53
 o͘-ló͘	although	53
-é-kt	asked	53
+é-k	asked	53
 chhái-ot	child	53
 fái-ò͘	fire	53
 fán	fun	53
@@ -680,7 +680,7 @@ mú-vì	movie	52
 pha̍k	park	52
 phō͘-fó͘-bàn-s	performance	52
 phlé-s	press	52
-lī-sí-vt	received	52
+lī-sí-v	received	52
 ló͘	role	52
 sén	sent	52
 lēm-sé-ò-vs	themselves	52
@@ -780,7 +780,7 @@ khām-phlí-t	complete	51
 to̍k	dog	51
 ek-khā-ná-mek	economic	51
 hé-ò͘	hell	51
-in-vá-ò-vt	involved	51
+in-vá-ò-v	involved	51
 it-sé-ò-f	itself	51
 láng-kùi-ch	language	51
 lo̍t	lord	51
@@ -844,7 +844,7 @@ pe̍t	bed	51
 pī-kén	began	51
 pí-ot	built	51
 khā-lí	career	51
-chhéⁿ-cht	changed	51
+chhéⁿ-ch	changed	51
 khlé-jì	crazy	51
 té-lì	daily	51
 tó͘-tò͘	daughter	51
@@ -860,7 +860,7 @@ oán-s	ones	51
 phé-phò͘	paper	51
 pha̍t-s	parts	51
 phá-phiā-lò͘	popular	51
-phá-plì-st	published	51
+phá-plì-s	published	51
 sé-f	safe	51
 s-tá-tèng	starting	51
 sí-s-tàm-s	systems	51
@@ -897,7 +897,7 @@ mí-sèng	missing	50
 ó͘-fò͘	offer	50
 phé-s	pass	50
 phlī-fé-siā-nò͘	professional	50
-lī-lí-st	released	50
+lī-lí-s	released	50
 lí-sk	risk	50
 s-kú-s	schools	50
 slí-p	sleep	50
@@ -989,7 +989,7 @@ tap-pò͘	double	50
 e̍k-s-pe̍k	expect	50
 ké-s	gas	50
 ái-làn	island	50
-mú-vt	moved	50
+mú-v	moved	50
 nó͘-mò͘	normal	50
 phlén-s	plans	50
 pha-phiā-lé-siùⁿ	population	50
@@ -1021,7 +1021,7 @@ in-tā-ví-chā-ò͘	individual	50
 chó͘-ìn	join	50
 khe̍p	kept	50
 lí-tèng	leading	50
-lá-vt	loved	50
+lá-v	loved	50
 mé-sì-ch	message	50
 mái-ò-s	miles	50
 ní-lì	nearly	50
@@ -1087,7 +1087,7 @@ s-té-t-bàn	statement	50
 sán	sun	50
 thím-s	teams	50
 ā-pí-lā-thi	ability	50
-ā-láun-st	announced	50
+ā-láun-s	announced	50
 é-s-kèng	asking	50
 khó͘-lèng	calling	50
 khó͘-ch	coach	50
@@ -1150,7 +1150,7 @@ khán-thla̍k	contract	49
 tī-klí	degree	49
 fé-mā-lì-s	families	49
 fí-chò͘-s	features	49
-fí-nì-st	finished	49
+fí-nì-s	finished	49
 fló͘	floor	49
 kló͘-èng	growing	49
 ho̍t	hurt	49
@@ -1208,7 +1208,7 @@ mó͘-tā-phò͘	multiple	49
 ó͘-tò͘	older	49
 a-phā-lé-siùⁿ	operation	49
 o͘-kā-nā-jé-siùⁿ	organization	49
-phé-st	passed	49
+phé-s	passed	49
 phek-chò͘-s	pictures	49
 phlī-the̍k	protect	49
 sí-khlit	secret	49
@@ -1234,7 +1234,7 @@ tlím	dream	49
 í-jā-lì	easily	49
 fí-nì-s	finish	49
 klén	grand	49
-in-khlí-st	increased	49
+in-khlí-s	increased	49
 ín-tiàn	indian	49
 lit-tā-lī-lì	literally	49
 la̍k	luck	49
@@ -1246,13 +1246,13 @@ lí-sō͘-sì-s	resources	49
 lí-ch	rich	49
 s-kín	skin	49
 s-pí-khèng	speaking	49
-sā-phó͘-st	supposed	49
+sā-phó͘-s	supposed	49
 súi-t	sweet	49
 lá-s	thus	49
 thá-ch	touch	49
 ié-s-tō͘-te	yesterday	49
 kha̍t	caught	49
-khló͘-st	closed	49
+khló͘-s	closed	49
 kháng-klì-s	congress	49
 té-mì-ch	damage	49
 tī-lek-lì	directly	49
@@ -1261,7 +1261,7 @@ tak-tò͘	doctor	49
 táu-t	doubt	49
 tléng-k	drink	49
 tlái-vèng	driving	49
-ī-s-té-plì-st	established	49
+ī-s-té-plì-s	established	49
 fí-ò-s	feels	49
 fí-s	fish	49
 ké	gay	49
@@ -1307,7 +1307,7 @@ e̍t-vái-s	advice	49
 ā-ū-o̍t	award	49
 pla̍k	block	49
 pló͘-khàn	broken	49
-khá-st	caused	49
+khá-s	caused	49
 chhé-làn-ch	challenge	49
 khé-le̍k-tò͘-s	characters	49
 khlí-s-chiùⁿ	christian	49
@@ -1317,7 +1317,7 @@ khá-bèn	comment	49
 hé-op-t	helped	49
 hó͘-lì	holy	49
 khí-lèng	killing	49
-lí-vt	lived	49
+lí-v	lived	49
 la̍t-s	lots	49
 né-siùⁿ	nation	49
 á-lō͘-oai-s	otherwise	49
@@ -1354,7 +1354,7 @@ láin	nine	49
 a-phā-lé-siàn-s	operations	49
 phá-lā-the̍k-s	politics	49
 pha̍p	pop	49
-phlī-tú-st	produced	49
+phlī-tú-s	produced	49
 lén	ran	49
 set-tō͘-tì	saturday	49
 s-tet-tì-s	status	49
@@ -1408,11 +1408,11 @@ lú-jèng	losing	48
 mó͘-pò͘	mobile	48
 nó͘-lòn	northern	48
 ó͘-phàn	opened	48
-phlé-st	placed	48
+phlé-s	placed	48
 pháu-ō͘-fò͘	powerful	48
 phlái-ò͘	prior	48
 phlī-thek-siùⁿ	protection	48
-lí-cht	reached	48
+lí-ch	reached	48
 lī-sí-v	receive	48
 lī-lí-chì-s	religious	48
 lái-t	ride	48
@@ -1449,7 +1449,7 @@ lái	lie	48
 nó͘-ts	notes	48
 phat-nò͘	partner	48
 phlé-s	plays	48
-lé-st	raised	48
+lé-s	raised	48
 lán-s	runs	48
 se̍t	sad	48
 sā-lú-siùⁿ	solution	48
@@ -1473,13 +1473,13 @@ kháun	count	48
 khá-vot	covered	48
 khlit-tī-khò͘	critical	48
 tí-chī-tò͘	digital	48
-fó͘-st	forced	48
+fó͘-s	forced	48
 fó͘-s	fourth	48
 flé-s	fresh	48
 lé-k	lake	48
 bén-tò͘	mental	48
 bén-siàn	mentioned	48
-mí-st	missed	48
+mí-s	missed	48
 mó͘-st-lì	mostly	48
 máu-s	mouth	48
 ó͘-nò͘	owner	48
@@ -1554,7 +1554,7 @@ phlá-chek-s	projects	48
 léng	ring	48
 lái-s	rise	48
 sé-lèng	selling	48
-só͘-vt	served	48
+só͘-v	served	48
 sí-ō͘-vò͘	silver	48
 só͘	soul	48
 s-ple̍t	spread	48
@@ -1589,7 +1589,7 @@ iú-jò͘-s	users	48
 oái-ot	wild	48
 úin-tò͘	window	48
 úi-nò͘	winner	48
-ā-lái-vt	arrived	48
+ā-lái-v	arrived	48
 pa̍k	bag	48
 pe̍t	bet	48
 khém	camp	48
@@ -1608,7 +1608,7 @@ lí-s	leaves	48
 mú-vì-s	movies	48
 nek-kā-tì-v	negative	48
 phlī-vén	prevent	48
-lī-mú-vt	removed	48
+lī-mú-v	removed	48
 s-pí-lit	spirit	48
 thé-lā-vi-jiùⁿ	television	48
 thí-ò͘	till	48
@@ -1696,7 +1696,7 @@ hó͘-s	horse	48
 nó͘-èng	knowing	48
 lái-k	liked	48
 mé-chek	magic	48
-mé-nì-cht	managed	48
+mé-nì-ch	managed	48
 me̍p	map	48
 ne̍t	net	48
 ón	owned	48
@@ -1708,7 +1708,7 @@ vá-liùm	volume	48
 óe-k	wake	48
 é-t	aid	48
 piú-tì	beauty	48
-pī-lí-vt	believed	48
+pī-lí-v	believed	48
 pí-liàn	billion	48
 pí-jì	busy	48
 pái-èng	buying	48
@@ -1839,7 +1839,7 @@ hā-ló͘	hello	47
 háu-sì-s	houses	47
 í-ò͘	ill	47
 i-ní-siò	initial	47
-in-tlī-tú-st	introduced	47
+in-tlī-tú-s	introduced	47
 khe̍k	kick	47
 léng-s	links	47
 mé-ò͘	mail	47
@@ -1864,12 +1864,12 @@ thlēn-s-fó͘	transfer	47
 ap-phò͘	upper	47
 iú-s-fò͘	useful	47
 vé-lì	valley	47
-óa-cht	watched	47
+óa-ch	watched	47
 úi-lèng	willing	47
 úin-tò͘-s	windows	47
 jón	zone	47
 ak-sā-tàn	accident	47
-i̍t-vén-st	advanced	47
+i̍t-vén-s	advanced	47
 ō͘-thó͘-nā-tì-v	alternative	47
 é-nī-oe	anywhere	47
 á-tī-khò͘-s	articles	47
@@ -1898,7 +1898,7 @@ phé-s	path	47
 phlén-s	plants	47
 phá-lā-sì-s	policies	47
 phlá-mì-s	promise	47
-phlī-phó͘-st	proposed	47
+phlī-phó͘-s	proposed	47
 phó͘-chì-s	purchase	47
 léⁿ	rain	47
 lī-mú-v	remove	47
@@ -1927,7 +1927,7 @@ te̍k	dick	47
 ēn-siú	ensure	47
 īn-vai-līn-bén-tò͘	environmental	47
 fí-ot	filled	47
-fe̍k-st	fixed	47
+fe̍k-s	fixed	47
 fó͘-lì-st	forest	47
 in-thé-lā-chàn-s	intelligence	47
 in-thén-tit	intended	47
@@ -2016,7 +2016,7 @@ s-ta̍k	stuck	47
 siú-kò͘	sugar	47
 sā-ché-s-tit	suggested	47
 sā-phó͘-tit	supported	47
-sō͘-phlái-st	surprised	47
+sō͘-phlái-s	surprised	47
 tho̍t	taught	47
 thlēn-s-po̍t	transport	47
 a̍k-sep-tit	accepted	47
@@ -2056,7 +2056,7 @@ lī-ká-tèng	regarding	47
 lī-lé-siàn-s	relations	47
 lī-khoái-ò͘-s	requires	47
 lú-t	route	47
-sé-vt	saved	47
+sé-v	saved	47
 s-ké-chù	schedule	47
 sai-ān-thí-fek	scientific	47
 siú-s	shoes	47
@@ -2126,7 +2126,7 @@ khiú-t	cute	46
 í-khò͘	equal	46
 fé-k	fake	46
 fī-lén-s	finance	46
-fó͘-khì-st	focused	46
+fó͘-khì-s	focused	46
 hi̍t-s	hits	46
 āi-tén-tī-thi	identity	46
 chó͘-nì	journey	46
@@ -2150,7 +2150,7 @@ a̍k-s	acts	46
 ā-fek-tit	affected	46
 é-khle-ft	aircraft	46
 e-phlā-khé-siàn-s	applications	46
-ā-phlú-vt	approved	46
+ā-phlú-v	approved	46
 ā-phlak-sā-mi̍t-lì	approximately	46
 á-kiā-bàn	argument	46
 ā-lé-s-tit	arrested	46
@@ -2175,11 +2175,11 @@ lé-tì-s	ladies	46
 lé	lay	46
 lái-ts	lights	46
 mí-liàn-s	millions	46
-me̍k-st	mixed	46
+me̍k-s	mixed	46
 fé-s	phase	46
 phlá-phō͘-lì	properly	46
 phiú	pure	46
-lī-tú-st	reduced	46
+lī-tú-s	reduced	46
 lī-khoái-bàn-s	requirements	46
 lé-jī-tàn-s	residents	46
 lé-vā-nu	revenue	46
@@ -2212,7 +2212,7 @@ tī-s-plé	display	46
 tái-èng	dying	46
 ī-lek-tit	elected	46
 e̍k-jém-phò͘-s	examples	46
-e̍k-s-pí-liàn-st	experienced	46
+e̍k-s-pí-liàn-s	experienced	46
 fó͘-s	falls	46
 fó͘-s	false	46
 fái-ot	fired	46
@@ -2221,13 +2221,13 @@ fán-tèng	funding	46
 āi-tén-tā-fai-t	identified	46
 in-khlet-tā-pò͘	incredible	46
 in-s-pái-ot	inspired	46
-lón-cht	launched	46
+lón-ch	launched	46
 má	ma	46
 mí-t	meat	46
 mí-nī-s-tlì	ministry	46
 mó͘-t	mode	46
 ne̍k	neck	46
-nó͘-tì-st	noticed	46
+nó͘-tì-s	noticed	46
 ná-vò͘	novel	46
 ap-vī-ì-s	obvious	46
 phé-sèng	passing	46
@@ -2249,7 +2249,7 @@ jí-lò͘	zero	46
 ā-láu-èng	allowing	46
 pī-kín-s	begins	46
 chhém-phiàn	champion	46
-chhá-cht	charged	46
+chhá-ch	charged	46
 khlím	cream	46
 khlái-sì-s	crisis	46
 tī-lí-vot	delivered	46
@@ -2311,7 +2311,7 @@ kí-ō͘-tì	guilty	46
 hiú-bàn-s	humans	46
 hán-tlit-s	hundreds	46
 i̍t	id	46
-im-phlú-vt	improved	46
+im-phlú-v	improved	46
 chú-ùi-s	jewish	46
 lá-ch-lì	largely	46
 lé-fèng	laughing	46
@@ -2409,7 +2409,7 @@ mú-s	moves	46
 ne̍k	nick	46
 phā-sí-fek	pacific	46
 phlái-s	prize	46
-lí-ā-lai-st	realized	46
+lí-ā-lai-s	realized	46
 lí-jā-nā-pò͘	reasonable	46
 lī-sí-vèng	receiving	46
 lé-chī-s-tò͘	register	46
@@ -2600,7 +2600,7 @@ phlé-t	plate	46
 phlak-tī-sì-s	practices	46
 phlī-phé	prepare	46
 lī-lí-f	relief	46
-li-phlé-st	replaced	46
+li-phlé-s	replaced	46
 lī-jí-s-tàn-s	resistance	46
 lí-the-ò͘	retail	46
 lái-s	rice	46
@@ -2649,7 +2649,7 @@ mó͘-tì	multi	45
 pha-lā-thí-siàn-s	politicians	45
 phlín	print	45
 khúi-t	quit	45
-lī-fiú-st	refused	45
+lī-fiú-s	refused	45
 lī-phó͘-tèng	reporting	45
 sái-t	sight	45
 se̍k-ní-fī-khān-lì	significantly	45
@@ -2708,7 +2708,7 @@ thlái-s	tries	45
 ó͘-tā-mit	ultimate	45
 ān-lón	unknown	45
 oán-tā-lèng	wondering	45
-ā-thé-cht	attached	45
+ā-thé-ch	attached	45
 ā-tha̍k	attacked	45
 o͘-tā-met-tī-khlì	automatically	45
 pó͘-s	balls	45
@@ -2723,9 +2723,9 @@ tē-piú	debut	45
 tē-khé-t	decade	45
 tī-s-tló͘-ì	destroy	45
 tí-fā-līn-sì-s	differences	45
-ēn-ké-cht	engaged	45
+ēn-ké-ch	engaged	45
 ek-s-pot-s	experts	45
-e̍k-s-plé-st	expressed	45
+e̍k-s-plé-s	expressed	45
 e̍k-s-tó͘-nò͘	external	45
 fén-tā-sì	fantasy	45
 kle̍p	grab	45
@@ -2738,7 +2738,7 @@ phéng-k	pink	45
 phle-jā-tén-siò	presidential	45
 phlín-sā-phò͘	principal	45
 lek-khe̍k-nai-s	recognize	45
-lek-khe̍k-nai-st	recognized	45
+lek-khe̍k-nai-s	recognized	45
 lé-chī-s-tot	registered	45
 lek-kiā-lō͘-lì	regularly	45
 le-phlī-jén-tā-tì-s	representatives	45
@@ -2772,7 +2772,7 @@ tī-má-khlī-sì	democracy	45
 tī-thé-ot	detailed	45
 ēn-thái-tò͘-t	entitled	45
 e̍k-ja̍k	exact	45
-e̍k-s-pó͘-st	exposed	45
+e̍k-s-pó͘-s	exposed	45
 fe̍t	fed	45
 fí	fee	45
 ín-chot	injured	45
@@ -2783,8 +2783,8 @@ la̍k	lock	45
 miú-jī-khò͘	musical	45
 nó͘-s	nose	45
 ap-chek-s	objects	45
-ā-phó͘-st	opposed	45
-ó͘-kā-nai-st	organized	45
+ā-phó͘-s	opposed	45
+ó͘-kā-nai-s	organized	45
 phlé-s-tek	plastic	45
 phlī-thek-tit	protected	45
 phó͘-phā-sì-s	purposes	45
@@ -2801,7 +2801,7 @@ vé-liū-pò͘	valuable	45
 óe-ò-s	wealth	45
 oái-s	wise	45
 ia̍t-s	yards	45
-é-cht	aged	45
+é-ch	aged	45
 ā-phlú-vò͘	approval	45
 é-s-pe̍k-s	aspects	45
 ā-thém-s	attempts	45
@@ -2858,7 +2858,7 @@ thlī-tí-siùⁿ	tradition	45
 ví-jī-tit	visited	45
 ví-jiā-ò͘	visual	45
 úi-ò͘	wheel	45
-ā-chhí-vt	achieved	45
+ā-chhí-v	achieved	45
 i̍t-mit-tit	admitted	45
 ā-phó͘-īn-bàn	appointment	45
 ó͘-thò͘-s	authors	45
@@ -2876,7 +2876,7 @@ khlit-tī-si-jàm	criticism	45
 tí-e-né	dna	45
 ī-fek-tī-v-lì	effectively	45
 e̍k-s-tén-sì-v	extensive	45
-fé-st	faced	45
+fé-s	faced	45
 fái-ot	filed	45
 fō͘-mé-siùⁿ	formation	45
 fo̍t	fought	45
@@ -2896,7 +2896,7 @@ bán-s-tò͘	monster	45
 a̍p-théⁿ	obtained	45
 fā-lá-sā-fì	philosophy	45
 phlái-t	pride	45
-phlá-mì-st	promised	45
+phlá-mì-s	promised	45
 lī-phí-t	repeat	45
 lī-thó͘-lèng	returning	45
 lái-tèng	riding	45
@@ -2939,7 +2939,7 @@ phō͘-sén-tì-ch	percentage	45
 phá-khit	pocket	45
 phlak-tī-khò͘	practical	45
 phlāi-mé-lī-lì	primarily	45
-phlú-vt	proved	45
+phlú-v	proved	45
 lé-p	rape	45
 lī-kat-lì-s	regardless	45
 lé-lā-tì-v	relative	45
@@ -2966,7 +2966,7 @@ chha̍t	chart	45
 só͘-khit	circuit	45
 khló͘-lèng	clothing	45
 khám-phlā-khe-tit	complicated	45
-khān-fiú-st	confused	45
+khān-fiú-s	confused	45
 khán-sā-khoen-sì-s	consequences	45
 tī-fén	defend	45
 tī-vái-tit	divided	45
@@ -2997,7 +2997,7 @@ nái-ts	nights	45
 phá-khèng	parking	45
 phlī-phó͘-jò͘	proposal	45
 phlá-vìn-s	province	45
-phó͘-chì-st	purchased	45
+phó͘-chì-s	purchased	45
 lek-khe̍k-ní-siùⁿ	recognition	45
 lep-phiā-thé-siùⁿ	reputation	45
 ló͘-lèng	rolling	45
@@ -3008,7 +3008,7 @@ thé-s	tears	45
 the̍k-ní-k	technique	45
 thín	thin	45
 thái-t	tied	45
-ā-khiú-st	accused	45
+ā-khiú-s	accused	45
 e̍t-vén-chò͘	adventure	45
 á-kiù	argue	45
 ā-sé-s-bàn	assessment	45
@@ -3090,7 +3090,7 @@ khá-vā-lèng	covering	44
 khiú-lī-ì-s	curious	44
 tī-lek-tò͘-s	directors	44
 tī-s-ká-vā-lì	discovery	44
-tī-s-ká-st	discussed	44
+tī-s-ká-s	discussed	44
 tú-k	duke	44
 ēn-khá-lì-ch	encourage	44
 ēn-fó͘-s-bàn	enforcement	44
@@ -3171,7 +3171,7 @@ mú-t	mood	44
 má-sò͘	muscle	44
 phé-siùⁿ	passion	44
 phek-khèng	picking	44
-phlí-st	pleased	44
+phlí-s	pleased	44
 phlī-sí-chò͘	procedure	44
 phlī-tú-sò͘	producer	44
 phú-sèng	pushing	44
@@ -3228,7 +3228,7 @@ phó͘-sàn-s	persons	44
 phí-ch	pitch	44
 phí-chhà	pizza	44
 phléⁿ	plain	44
-phú-st	pushed	44
+phú-s	pushed	44
 lé-jèng	raising	44
 lí	rear	44
 lī-ví-ò͘	reveal	44
@@ -3261,7 +3261,7 @@ kha̍t-s	cuts	44
 tī-jái-nò͘	designer	44
 tái-bàn	diamond	44
 ti-s-ā-phó͘-īn-tit	disappointed	44
-tlé-st	dressed	44
+tlé-s	dressed	44
 ek-khā-ná-mek-s	economics	44
 ī-fí-siàn	efficient	44
 ī-lek-tlī-khò͘	electrical	44
@@ -3378,7 +3378,7 @@ khān-khlú-jiùⁿ	conclusion	44
 khān-fó͘--m̄	confirm	44
 khān-kle-chā-lé-siàn-s	congratulations	44
 khán-thla̍k-s	contracts	44
-khān-vín-st	convinced	44
+khān-vín-s	convinced	44
 khle̍p	crap	44
 khlí-s-tò͘	crystal	44
 tín	dean	44
@@ -3445,7 +3445,7 @@ khān-sú-mò͘-s	consumers	44
 khān-thlip-piū-tit	contributed	44
 khlek-khit	cricket	44
 khlit-tek-s	critics	44
-té-mì-cht	damaged	44
+té-mì-ch	damaged	44
 tī-jé-s-tò͘	disaster	44
 tī-s-ká-vò͘	discover	44
 én-tlìn-s	entrance	44
@@ -3467,7 +3467,7 @@ mó͘-kì-ch	mortgage	44
 né-lī-tì-v	narrative	44
 né-lò͘	narrow	44
 én-pi-é	nba	44
-a̍p-jó͘-vt	observed	44
+a̍p-jó͘-v	observed	44
 ā-khé-jiā-nā-lì	occasionally	44
 phén	pan	44
 fí-jek-s	physics	44
@@ -3543,7 +3543,7 @@ vé-lit	valid	44
 vái-tò͘	vital	44
 oái-ò-st	whilst	44
 é-klī-kho͘-chò͘	agriculture	44
-ā-lé-cht	alleged	44
+ā-lé-ch	alleged	44
 pén-s	bands	44
 khā-le̍k	collect	44
 khá-mò͘-s	commerce	44
@@ -3657,7 +3657,7 @@ khān-khlú-tit	concluded	44
 khān-sám-siùⁿ	consumption	44
 khā-lap-siùⁿ	corruption	44
 khá-tàn	cotton	44
-khló͘-st	crossed	44
+khló͘-s	crossed	44
 tī-s-káun	discount	44
 tá-jàn	dozen	44
 én-chàn-s	engines	44
@@ -3737,7 +3737,7 @@ fla̍t	flood	43
 ché-nā-le-tit	generated	43
 chā-net-tek	genetic	43
 klé-sì-s	glasses	43
-im-phlé-st	impressed	43
+im-phlé-s	impressed	43
 ín-tā-khe-tit	indicated	43
 ín-s-tàn	instant	43
 in-vé-s-tò͘-s	investors	43
@@ -3858,7 +3858,7 @@ khiú	cure	43
 té-s-plit	desperate	43
 tī-vó͘-sī-tì	diversity	43
 tú-tì-s	duties	43
-ēn-khá-lì-cht	encouraged	43
+ēn-khá-lì-ch	encouraged	43
 í-v	eve	43
 fak-khō͘-tì	faculty	43
 fí-t-pa̍k	feedback	43
@@ -3893,7 +3893,7 @@ le̍k	rick	43
 lō͘-bén-s	romance	43
 sa̍p-mit-tit	submitted	43
 sā-fí-siàn	sufficient	43
-sō͘-vái-vt	survived	43
+sō͘-vái-v	survived	43
 sā-s-pén-tit	suspended	43
 the̍k-ná-lā-chì-s	technologies	43
 thí-siu	tissue	43
@@ -3907,7 +3907,7 @@ vó͘-chū-ò͘	virtual	43
 ún-tit	wounded	43
 ā-báng-st	amongst	43
 ā-láun-s-bàn	announcement	43
-ā-léⁿ-cht	arranged	43
+ā-léⁿ-ch	arranged	43
 á-sā-nò͘	arsenal	43
 ā-thén-tèng	attending	43
 ā-thlak-tit	attracted	43
@@ -4023,7 +4023,7 @@ sá-mit	summit	43
 thé-lān-tit	talented	43
 thló͘-t	throat	43
 thái-kò͘	tiger	43
-thá-cht	touched	43
+thá-ch	touched	43
 thó͘-ì	toy	43
 ví-jit-s	visits	43
 ū-ó͘-lī-ò͘-s	warriors	43
@@ -4046,7 +4046,7 @@ khá-lì-ks	colleagues	43
 khān-s-tlak-tit	constructed	43
 té-tit	dated	43
 tī-fó͘-t	default	43
-tā-lái-vt	derived	43
+tā-lái-v	derived	43
 tái-ā-lo̍k	dialogue	43
 tī-s-é-pò͘-t	disabled	43
 tī-s-téng	distinct	43
@@ -4175,7 +4175,7 @@ pán-s	bonds	43
 chhé-lān-chèng	challenging	43
 khé-à-s	chaos	43
 chhó͘-chì-s	churches	43
-khām-phó͘-st	composed	43
+khām-phó͘-s	composed	43
 khan-sān-thlé-siùⁿ	concentration	43
 khá-phò͘	copper	43
 kho̍p	corp	43
@@ -4211,7 +4211,7 @@ pha-plī-khé-siàn-s	publications	43
 khóe-st	quest	43
 le-tī-é-siùⁿ	radiation	43
 sia̍k	shocked	43
-sái-st	sized	43
+sái-s	sized	43
 s-tló͘-k	stroke	43
 s-tá-lèng	stunning	43
 tháng-s	tanks	43
@@ -4225,7 +4225,7 @@ vé-sò͘	vessel	43
 úi-t	weed	43
 ōe-lé-vò͘	wherever	43
 e-khōa-jí-siùⁿ	acquisition	43
-ā-tlé-st	addressed	43
+ā-tlé-s	addressed	43
 éⁿ-chò͘-s	angels	43
 e-nī-mé	anime	43
 ā-láun-s	announce	43
@@ -4338,7 +4338,7 @@ nú-s-phe-phò͘-s	newspapers	42
 áu-tò͘	outer	42
 ak-sī-chiùⁿ	oxygen	42
 phái-p	pipe	42
-phí-st	pissed	42
+phí-s	pissed	42
 phó͘-àm	poem	42
 pháu-tò͘	powder	42
 pháu-ot	powered	42
@@ -4405,7 +4405,7 @@ hep-pit	habit	42
 ché-lì-s	jealous	42
 na̍k	knocked	42
 lén-tit	landed	42
-lé-ft	laughed	42
+lé-f	laughed	42
 lé-jì	lazy	42
 má-mà	mama	42
 má-tā-fai-t	modified	42
@@ -4451,7 +4451,7 @@ ak-tī-v-lì	actively	42
 ā-sú-bèng	assuming	42
 pak-khèng	backing	42
 pé-khò͘	baker	42
-plé-st	blessed	42
+plé-s	blessed	42
 plī-jí-liàn	brazilian	42
 plá-s	brush	42
 pó͘-tàn	burden	42
@@ -4709,8 +4709,8 @@ tī-phat-bàn-s	departments	42
 tī-phén	depend	42
 tī-vé-lā-phò͘	developer	42
 tai-e̍k-nó͘-sì-s	diagnosis	42
-tī-s-mí-st	dismissed	42
-tī-s-téng-kùi-st	distinguished	42
+tī-s-mí-s	dismissed	42
+tī-s-téng-kùi-s	distinguished	42
 tó͘-s	dose	42
 é-ts	eighth	42
 e̍k-s-pé-lī-bàn-s	experiments	42
@@ -4723,7 +4723,7 @@ hé-tit	hated	42
 é-chhá	hr	42
 ím-phlā-bàn	implement	42
 in-khó͘-phā-le-tit	incorporated	42
-ín-flū-oàn-st	influenced	42
+ín-flū-oàn-s	influenced	42
 khit-tèng	kidding	42
 lé-jò͘	laser	42
 ló͘-ī-ò͘	loyal	42
@@ -4857,11 +4857,11 @@ ek-s-pa̍k-s	xbox	42
 a̍k-sep-tèng	accepting	42
 a̍k-sé-sā-pò͘	accessible	42
 a̍k-ná-lì-ch	acknowledge	42
-e̍t-vái-st	advised	42
+e̍t-vái-s	advised	42
 e̍t-vái-jā-lì	advisory	42
 e-nā-mé-siùⁿ	animation	42
 ā-sáin-bàn	assignment	42
-pé-làn-st	balanced	42
+pé-làn-s	balanced	42
 pé	bare	42
 pé-s-bàn	basement	42
 pé-sì-s	bases	42
@@ -4916,7 +4916,7 @@ fā-jí-siùⁿ	physician	42
 phlī-sí-t	proceed	42
 phlō͘-sí-tèng-s	proceedings	42
 phiú-phò͘-s	pupils	42
-lī-jó͘-vt	reserved	42
+lī-jó͘-v	reserved	42
 lī-s-tó͘	restore	42
 lái-fò͘	rifle	42
 lái-vò͘	rival	42
@@ -4930,7 +4930,7 @@ sle̍p	slept	42
 só͘-p	soap	42
 s-plé	spray	42
 s-to̍t	stored	42
-s-tlé-st	stressed	42
+s-tlé-s	stressed	42
 s-tlak-chā-lī-ò͘	structural	42
 súi-t	suite	42
 thlá-phī-khò͘	tropical	42
@@ -4950,7 +4950,7 @@ vín-tì-ch	vintage	42
 e-vī-é-siùⁿ	aviation	42
 pé-lī-ò͘	barrel	42
 pe̍t-s	beds	42
-pī-lá-vt	beloved	42
+pī-lá-v	beloved	42
 plé-s	bless	42
 pak-sèng	boxing	42
 sé-lā-ple-tèng	celebrating	42
@@ -4984,7 +4984,7 @@ chém	jam	42
 lé-ò͘-s	layers	42
 lí-s	lease	42
 lén-s	lens	42
-lái-sàn-st	licensed	42
+lái-sàn-s	licensed	42
 ló͘-ī-ō͘-tì	loyalty	42
 ma̍k-net-tek	magnetic	42
 mí-tò͘-s	metres	42
@@ -5021,7 +5021,7 @@ ak-sā-tàn-s	accidents	42
 é-niū-ōa-lì	annually	42
 ā-phá-lā-chai-s	apologize	42
 ā-phlí-sī-e-tit	appreciated	42
-ā-phló͘-cht	approached	42
+ā-phló͘-ch	approached	42
 ā-lái-vèng	arriving	42
 é-s	ash	42
 én	aunt	42
@@ -5039,7 +5039,7 @@ tó͘	der	42
 tī-jái-ot	desired	42
 tī-tho͘-mā-né-siùⁿ	determination	42
 ēm-plé-s	embrace	42
-ī-mó͘-cht	emerged	42
+ī-mó͘-ch	emerged	42
 e̍k-jip-pit	exhibit	42
 flú	flew	42
 chén-tō͘-bàn	gentleman	42
@@ -5047,7 +5047,7 @@ chi-ém	gm	42
 hé-mò͘	hammer	42
 hó͘-s-tèng	hosting	42
 ái-khàn	icon	42
-im-phó͘-st	imposed	42
+im-phó͘-s	imposed	42
 in-tí-chā-nì-s	indigenous	42
 ín-fā-nit	infinite	42
 in-s-tā-lé-siùⁿ	installation	42
@@ -5067,7 +5067,7 @@ o͘-kā-nī-jé-siàn-s	organisations	42
 áu-ò͘-s	ours	42
 phā-lé-t	parade	42
 phé-lī-tai-s	paradise	42
-phō͘-sí-vt	perceived	42
+phō͘-sí-v	perceived	42
 phléⁿ-s	planes	42
 pha-lā-thí-siùⁿ	politician	42
 phlī-lí-mā-ne-lì	preliminary	42
@@ -5100,7 +5100,7 @@ vó͘-khò͘	vocal	42
 ū-ó͘-lī-ò͘	warrior	42
 óa-lì-s	worries	42
 í-ot	yield	42
-ā-khám-phlì-st	accomplished	42
+ā-khám-phlì-s	accomplished	42
 e̍t-mí-siùⁿ	admission	42
 e̍t-vén-chò͘-s	adventures	42
 á-khà	aka	42
@@ -5194,8 +5194,8 @@ khān-vek-siùⁿ	conviction	41
 khā-la̍p	corrupt	41
 kháu	cow	41
 khó͘-v	curve	41
-tī-phlé-st	depressed	41
-tī-jó͘-vt	deserved	41
+tī-phlé-s	depressed	41
+tī-jó͘-v	deserved	41
 tái-lèng	dining	41
 tī-s-ó͘-tò͘-s	disorders	41
 tú-lé-siùⁿ	duration	41
@@ -5246,7 +5246,7 @@ phla̍k	plug	41
 phlī-ví-jiùⁿ	provision	41
 lī-lí-sèng	releasing	41
 lī-khoái-ā-lèng	requiring	41
-lī-vái-st	revised	41
+lī-vái-s	revised	41
 la̍t	rod	41
 s-klím	scream	41
 s-té-s	stairs	41
@@ -5256,7 +5256,7 @@ s-te̍k-s	sticks	41
 s-tléⁿ-chò͘-s	strangers	41
 se̍k-sí-tit	succeeded	41
 soe̍t	sweat	41
-súi-cht	switched	41
+súi-ch	switched	41
 sí-liàn	syrian	41
 thet-thú	tattoo	41
 thí-ne-ch	teenage	41
@@ -5362,7 +5362,7 @@ ví-jà	visa	41
 ā-klí-bàn-s	agreements	41
 ā-phli-sī-é-siùⁿ	appreciation	41
 ē-s-let-tek	athletic	41
-ó͘-thā-lai-st	authorized	41
+ó͘-thā-lai-s	authorized	41
 pé-nò͘	banner	41
 plú	blew	41
 plá-khèng	blocking	41
@@ -5403,7 +5403,7 @@ em-kí	mg	41
 phái-lit-s	pilots	41
 phlé-s	prayers	41
 phlī-tek-tit	predicted	41
-phlé-st	pressed	41
+phlé-s	pressed	41
 phlī-vén-tèng	preventing	41
 phlī-ví-jiàn-s	provisions	41
 phō͘-sú-t	pursuit	41
@@ -5577,7 +5577,7 @@ phlī-vái-tò͘	provider	41
 phá-plì-s	publish	41
 phiú-lì	purely	41
 lén-tò͘	rental	41
-lī-já-ò-vt	resolved	41
+lī-já-ò-v	resolved	41
 lī-ū-o̍t-s	rewards	41
 sáng	sang	41
 sí-bēng-lì	seemingly	41
@@ -5594,7 +5594,7 @@ thek-nī-khā-lì	technically	41
 thái-tò͘-t	titled	41
 thlī-tí-siàn-s	traditions	41
 ān-lí-mī-tit	unlimited	41
-óa-st	washed	41
+óa-s	washed	41
 óa-chì-s	watches	41
 e̍t-vái-s	advise	41
 áng-k-sì-s	anxious	41
@@ -5602,7 +5602,7 @@ e̍t-vái-s	advise	41
 pí	bee	41
 pá-bèng	bombing	41
 khā-fé	cafe	41
-chhé-làn-cht	challenged	41
+chhé-làn-ch	challenged	41
 sek-kā-le̍t-s	cigarettes	41
 khān-sí-s-tèng	consisting	41
 khó͘-t	cult	41
@@ -5619,7 +5619,7 @@ tlí-ò͘	drill	41
 é-chì-s	edges	41
 én-tlì-s	entries	41
 iú-lò͘	euro	41
-ī-vá-ò-vt	evolved	41
+ī-vá-ò-v	evolved	41
 ek-s-pot-s	exports	41
 fek-sèng	fixing	41
 fla̍k-s	flags	41
@@ -5655,7 +5655,7 @@ lá-chò͘-s	rogers	41
 lá-s-tò͘	roster	41
 sé-fò͘	safer	41
 sé-ò-s	sells	41
-sén-tàn-st	sentenced	41
+sén-tàn-s	sentenced	41
 só͘-vàn	servant	41
 set-tha̍p	setup	41
 s-kó͘	skull	41
@@ -5674,7 +5674,7 @@ vak-khiùm	vacuum	41
 ve-lī-é-siàn-s	variations	41
 vái	vi	41
 ū-ón	wont	41
-a̍k-ná-lì-cht	acknowledged	41
+a̍k-ná-lì-ch	acknowledged	41
 i̍t-vén-sì-s	advances	41
 ā-klí-s	agrees	41
 e-lā-ké-siàn-s	allegations	41
@@ -5704,7 +5704,7 @@ tám	dump	41
 tú-ò͘	duo	41
 tāi-né-mek-s	dynamics	41
 é-lā-fàn	elephant	41
-ēn-hén-st	enhanced	41
+ēn-hén-s	enhanced	41
 ē-sé-s	essays	41
 e̍k-jó͘-s-tit	exhausted	41
 fé-plek	fabric	41
@@ -5735,7 +5735,7 @@ mé-lit	merit	41
 mái-khlo͘	micro	41
 mí-s	myth	41
 a̍p-chek-tì-s	objectives	41
-a̍p-sé-st	obsessed	41
+a̍p-sé-s	obsessed	41
 o͘-vō͘-óe-ō͘-bèng	overwhelming	41
 phé-ò͘	pale	41
 phá-tī-khò͘-s	particles	41
@@ -5752,14 +5752,14 @@ phlé-sèng	pressing	41
 phlín-s	prints	41
 phlī-vín-siò	provincial	41
 lé-p	raped	41
-lí-ā-lai-st	realised	41
+lí-ā-lai-s	realised	41
 lep-pò͘	rebel	41
 lī-phé-s	repairs	41
 lō͘-thé-siùⁿ	rotation	41
 sep-phā-li̍t-lì	separately	41
 sié-khèng	shaking	41
 sā-sái-ā-tì-s	societies	41
-sá-ò-vt	solved	41
+sá-ò-v	solved	41
 s-tá-lèng	starring	41
 s-tlak-kò͘-s	struggles	41
 sat-tò͘	subtle	41
@@ -5852,14 +5852,14 @@ phé-nì	penny	41
 phet-thi	petty	41
 phí-e-ch-tí	phd	41
 pho̍t-s	ports	41
-phlī-jó͘-vt	preserved	41
+phlī-jó͘-v	preserved	41
 phlá-s-pek-s	prospects	41
 phá-plī-siò-s	publishers	41
 khoán-tā-tì	quantity	41
 khoán-tàm	quantum	41
 léⁿ-po͘	rainbow	41
 lep-pò͘-s	rebels	41
-lek-khe̍k-nai-st	recognised	41
+lek-khe̍k-nai-s	recognised	41
 lí-t	reed	41
 léⁿ	reign	41
 lī-s-pán-tèng	responding	41
@@ -5871,7 +5871,7 @@ s-ké	scare	41
 sek-tò͘-s	sectors	41
 sio̍t-s	shorts	41
 s-pén	span	41
-s-pé-siā-lai-st	specialized	41
+s-pé-siā-lai-s	specialized	41
 sa̍p-mí-siùⁿ	submission	41
 sá-nì	sunny	41
 sā-phó͘-tò͘	supporter	41
@@ -5948,7 +5948,7 @@ phā-lit-tī-khā-lì	politically	41
 phlī-jú-mā-plì	presumably	41
 phlī-thén-tèng	pretending	41
 phlāi-ó͘-lī-tì-s	priorities	41
-phlī-láun-st	pronounced	41
+phlī-láun-s	pronounced	41
 phla-sā-khiú-siùⁿ	prosecution	41
 phlú-s	proves	41
 phó͘-s	pulse	41
@@ -5999,7 +5999,7 @@ khla̍p-s	crops	40
 tī-khlé	declare	40
 tī-jái-nò͘-s	designers	40
 tī-the̍k	detect	40
-tai-e̍k-nó͘-st	diagnosed	40
+tai-e̍k-nó͘-s	diagnosed	40
 tí-sò͘	diesel	40
 tī-bén-siàn-s	dimensions	40
 ti̍p	dip	40
@@ -6008,7 +6008,7 @@ ta̍t	dot	40
 tlé-sì-s	dresses	40
 ī-fek-tī-v-nì-s	effectiveness	40
 ī-lí-mā-ne-tit	eliminated	40
-īm-pé-lì-st	embarrassed	40
+īm-pé-lì-s	embarrassed	40
 e̍k-sep-siā-nò͘	exceptional	40
 fái-lèng	filing	40
 fle̍t	fled	40
@@ -6095,10 +6095,10 @@ khá-lò͘	collar	40
 khām-phlái	comply	40
 khó͘-p	cope	40
 kháun-tit	counted	40
-khlé-st	crashed	40
+khlé-s	crashed	40
 khlí-phì	creepy	40
 khám	cum	40
-tī-vó͘-st	divorced	40
+tī-vó͘-s	divorced	40
 tó͘-ne-t	donate	40
 tló͘-èng-s	drawings	40
 tlái-t	dried	40
@@ -6118,7 +6118,7 @@ ha̍t	hart	40
 ek-nā-lìn-s	ignorance	40
 ek-nó͘-lèng	ignoring	40
 í-mā-klìn	immigrant	40
-in-tú-st	induced	40
+in-tú-s	induced	40
 in-s-pái-lèng	inspiring	40
 in-tō͘-mí-tī-it	intermediate	40
 in-vén-siùⁿ	invention	40
@@ -6162,7 +6162,7 @@ lí	thee	40
 thó͘-mò͘	thermal	40
 thlé-ts	trades	40
 thlēn-s-fó͘--m̄	transform	40
-úi-t-nì-st	witnessed	40
+úi-t-nì-s	witnessed	40
 ū-ok-phle-s	workplace	40
 ié-lèng	yelling	40
 ā-chhí-vèng	achieving	40
@@ -6183,7 +6183,7 @@ khán-fā-līn-sì-s	conferences	40
 khān-sit-tò͘-s	considers	40
 khān-thé-nò͘	container	40
 kháu-po͘-ì-s	cowboys	40
-khlá-st	crushed	40
+khlá-s	crushed	40
 tī-phló͘-it	deployed	40
 tí-fò͘	differ	40
 tī-bén-siā-nò͘	dimensional	40
@@ -6229,7 +6229,7 @@ lī-che̍k	reject	40
 lī-méⁿ-tò͘	remainder	40
 s-kím-s	schemes	40
 s-klín-s	screens	40
-sí-st	seized	40
+sí-s	seized	40
 sā-mé-s-tò͘	semester	40
 sén-tā-bàn	sentiment	40
 só͘-vàn-s	servants	40
@@ -6332,7 +6332,7 @@ phí-s	peers	40
 phén-tèng	pending	40
 phlet-làm	platinum	40
 phā-jé-s	possess	40
-phlé-st	praised	40
+phlé-s	praised	40
 phlé-mā-sì-s	premises	40
 phla-pā-pí-lā-thi	probability	40
 khóe-s-chàn	questioned	40
@@ -6372,7 +6372,7 @@ pī-lóng	belonged	40
 pló͘-tò͘	broader	40
 pa̍k	buck	40
 khé-ò͘	cal	40
-khé-le̍k-tā-lai-st	characterized	40
+khé-le̍k-tā-lai-s	characterized	40
 si-vā-lī-jé-siùⁿ	civilization	40
 khān-kle̍t-s	congrats	40
 khán-thlak-tò͘-s	contractors	40
@@ -6396,8 +6396,8 @@ lé-chit	legit	40
 lek-khò͘	liquor	40
 lú-jò͘	loser	40
 mā-sá-s	massage	40
-mé-cht	matched	40
-mé-st	messed	40
+mé-ch	matched	40
+mé-s	messed	40
 miū-jí-siùⁿ	musician	40
 né-tò͘	nato	40
 né-fiù	nephew	40
@@ -6416,7 +6416,7 @@ phlái-jì-s	prizes	40
 phú-s	pulls	40
 khóa-lā-fai-èng	qualifying	40
 lí-jā-lèng	reasoning	40
-lī-la̍k-st	relaxed	40
+lī-la̍k-s	relaxed	40
 lī-phó͘-tò͘-s	reporters	40
 ló͘-jì-s	roses	40
 lú-mò͘-s	rumors	40
@@ -6440,7 +6440,7 @@ thím-pò͘	timber	40
 thlēn-s-pé-lìn	transparent	40
 thúi-ts	tweets	40
 ap-sái-t	upside	40
-ó͘-cht	urged	40
+ó͘-ch	urged	40
 ví-jī-tò͘	visitor	40
 vái-tā-bàn	vitamin	40
 vó͘-it	void	40
@@ -6450,7 +6450,7 @@ vá-lān-tē-lì	voluntary	40
 oái-p	wipe	40
 ú-vs	wolves	40
 lí-st	wrist	40
-ā-piú-st	abused	40
+ā-piú-s	abused	40
 ā-khiú-t	acute	40
 et-mā-lī-ò͘	admiral	40
 ā-léⁿ-ch	arrange	40
@@ -6470,10 +6470,10 @@ khān-sit-tā-lī-plì	considerably	40
 khán-thak-tit	contacted	40
 khá-tì-ch	cottage	40
 khú	coup	40
-khlit-tā-sai-st	criticized	40
+khlit-tā-sai-s	criticized	40
 khlú-t	crude	40
 té-s	dash	40
-tī-khlí-st	decreased	40
+tī-khlí-s	decreased	40
 tī-fén-tit	defended	40
 tí-bàn-s	demons	40
 tī-phá-jit-s	deposits	40
@@ -6523,7 +6523,7 @@ phlī-s-klip-siùⁿ	prescription	40
 phló͘-the-s-tò͘-s	protesters	40
 phlú-vèng	proving	40
 phā-plí-sī-tì	publicity	40
-phá-nì-st	punished	40
+phá-nì-s	punished	40
 phap-phì	puppy	40
 lī-khlú-t-bàn	recruitment	40
 s-klú-t	screwed	40
@@ -6539,7 +6539,7 @@ thé-lā-kle-f	telegraph	40
 thi̍t-s	tits	40
 vak-sín	vaccine	40
 vái-nò͘	vinyl	40
-úi-st	wished	40
+úi-s	wished	40
 oán-tò͘-s	wonders	40
 ak-khiā-li̍t-lì	accurately	40
 ā-fí-lī-e-t	affiliate	40
@@ -6702,7 +6702,7 @@ lé-fiū-chì	refugee	40
 lek-kiā-le-tit	regulated	40
 láun-tit	rounded	40
 lú-pì	ruby	40
-lá-st	rushed	40
+lá-s	rushed	40
 sén-tò͘-s	sanders	40
 set-tī-s-fai	satisfy	40
 s-ké-ò-s	scales	40
@@ -6789,7 +6789,7 @@ phō͘-fó͘--m̄-s	performs	40
 phí-é-ch	ph	40
 phó͘-khò͘	poker	40
 phó͘-tā-pò͘	portable	40
-phlái-st	priced	40
+phlái-s	priced	40
 lén-tām-lì	randomly	40
 láng-khèng-s	rankings	40
 lí-ā-lai-jèng	realizing	40
@@ -6801,7 +6801,7 @@ lá-nò͘-s	runners	40
 sé-lì	sally	40
 s-ket-tot	scattered	40
 s-káu-t	scout	40
-só͘-cht	searched	40
+só͘-ch	searched	40
 sek-siū-óe-lā-tì	sexuality	40
 siáu-tèng	shouting	40
 sle̍p	slap	40
@@ -6847,7 +6847,7 @@ khú-lò͘	cooler	40
 kháun-lì-s	countless	40
 khá-lì	curry	40
 téⁿ	dame	40
-tī-sí-st	deceased	40
+tī-sí-s	deceased	40
 tet-tā-khé-siùⁿ	dedication	40
 tī-fái-lèng	defining	40
 tī-thén-siùⁿ	detention	40
@@ -6864,7 +6864,7 @@ flak-siùⁿ	fraction	40
 ín-fān-tlì	infantry	40
 ín-tā-klī-ò͘	integral	40
 in-vé-s-tò͘	investor	40
-chá-cht	judged	40
+chá-ch	judged	40
 khit-ne̍p	kidnapped	40
 lek-chò͘-s	lectures	40
 lái-t-lì	lightly	40
@@ -6884,7 +6884,7 @@ phái-lit	pirate	40
 phó͘-lò͘	polar	40
 phlī-tek-siùⁿ	prediction	40
 phlí-viu	preview	40
-phlá-sè-st	processed	40
+phlá-sè-s	processed	40
 phō͘-sú-ùing	pursuing	40
 phá-jò͘	puzzle	40
 lep-phò͘	rapper	40
@@ -6900,7 +6900,7 @@ s-pá	spa	40
 s-pái-k	spike	40
 s-plín	sprint	40
 s-tó͘	stir	40
-s-tá-ft	stuffed	40
+s-tá-f	stuffed	40
 sa̍p-s-tén-siā-lì	substantially	40
 sap-pop-s	suburbs	40
 sū-pho̍p	superb	40
@@ -6977,7 +6977,7 @@ im-phó͘-tit	imported	40
 in-tō͘-né-siā-nā-lì	internationally	40
 i-lak-khì	iraqi	40
 ái-thun-s	itunes	40
-khí-st	kissed	40
+khí-s	kissed	40
 léⁿ	lame	40
 lái-sān-sèng	licensing	40
 lí-lì	lily	40
@@ -6999,7 +6999,7 @@ phá-nì-s	punish	40
 phó͘-s	purse	40
 khó͘-tō͘-pa̍k	quarterback	40
 lé-f	ref	40
-lī-lí-vt	relieved	40
+lī-lí-v	relieved	40
 lī-phlái-s	replies	40
 le-jō͘-vé-siùⁿ	reservation	40
 let-tā-lek	rhetoric	40
@@ -7251,7 +7251,7 @@ piú-tā-flì	beautifully	39
 pí-plī-khò͘	biblical	39
 pí-em-tap-pā-liù	bmw	39
 pú	boo	39
-khā-le̍p-st	collapsed	39
+khā-le̍p-s	collapsed	39
 khá-lot	coloured	39
 khám-phā-tìn	competent	39
 khán-tlī-sai-t	countryside	39
@@ -7331,7 +7331,7 @@ ié	yay	39
 é-liò	aerial	39
 ō͘-pí-it	albeit	39
 e-ō͘-khā-há-lek	alcoholic	39
-ā-mé-st	amazed	39
+ā-mé-s	amazed	39
 ēm-pí-siùⁿ	ambition	39
 e-miā-ní-siùⁿ	ammunition	39
 én-thàm	anthem	39
@@ -7430,11 +7430,11 @@ iáng	yang	39
 et-vā-khā-sì	advocacy	39
 é-f-tō͘-me-s	aftermath	39
 ā-klé-siùⁿ	aggression	39
-é-nā-lai-st	analyzed	39
+é-nā-lai-s	analyzed	39
 áng-kò͘-s	angles	39
 á-kiū-ōa-plì	arguably	39
 á-mì-s	armies	39
-ā-sé-st	assessed	39
+ā-sé-s	assessed	39
 ā-thlak-siàn-s	attractions	39
 pā-lún	balloon	39
 pí-s	beers	39
@@ -7551,7 +7551,7 @@ vó͘-t	vault	39
 ve̍t	vet	39
 oak-kàn	wagon	39
 ūi-s-tlón	withdrawn	39
-ak-se-st	accessed	39
+ak-se-s	accessed	39
 e̍t-vó͘-s	adverse	39
 é-bèng	aiming	39
 ā-lám-nai	alumni	39
@@ -7666,7 +7666,7 @@ pá-mò͘	bomber	39
 pí-thí	bt	39
 pá-nì	bunny	39
 khén-tò͘	candle	39
-khá-vt	carved	39
+khá-v	carved	39
 khoái-ò͘	choir	39
 khlá-ch	clutch	39
 khó͘-khā-na̍t	coconut	39
@@ -7729,7 +7729,7 @@ khoa-lā-fā-khé-siàn-s	qualifications	39
 léⁿ-chò͘	ranger	39
 lén-tot	rendered	39
 lén-tit	rented	39
-lī-vó͘-st	reversed	39
+lī-vó͘-s	reversed	39
 la̍p	robbed	39
 set-nì-s	sadness	39
 sī-né-lī-ò͘-s	scenarios	39
@@ -7740,7 +7740,7 @@ só͘-siā-li-jàm	socialism	39
 sáu-ò͘	sour	39
 s-pún	spoon	39
 s-tlé-s-fò͘	stressful	39
-s-tlé-cht	stretched	39
+s-tlé-ch	stretched	39
 sak-khèng	sucking	39
 thet-tì	teddy	39
 thé-làn-s	tenants	39
@@ -7769,18 +7769,18 @@ khé-pò͘-s	cables	39
 khé-ō͘-khiā-le-t	calculate	39
 khe-ō͘-khiā-lé-siàn-s	calculations	39
 chhe̍k-s	chicks	39
-khān-sí-vt	conceived	39
+khān-sí-v	conceived	39
 khān-só͘-t	consult	39
 khlé-sì-s	crashes	39
 khláu-ts	crowds	39
 khán	cunt	39
 tém	damned	39
-tī-já-ò-vt	dissolved	39
+tī-já-ò-v	dissolved	39
 tī-s-téng-kùi-s	distinguish	39
 tá-mā-ne-t	dominate	39
 tái-nā-s-tì	dynasty	39
 ī-khá-nā-mì-st	economist	39
-ēn-tó͘-st	endorsed	39
+ēn-tó͘-s	endorsed	39
 iu-lī-phí-àn-s	europeans	39
 e̍k-jé-mī-lèng	examining	39
 e̍k-s-tén-sī-v-lì	extensively	39
@@ -7983,7 +7983,7 @@ e̍t	aired	38
 á-pī-thle-lì	arbitrary	38
 é-thi-ém	atm	38
 ō͘-thá-nā-mì-s	autonomous	38
-é-v-lì-cht	averaged	38
+é-v-lì-ch	averaged	38
 pé-t	bait	38
 pa̍k	bark	38
 pe̍t-s	bets	38
@@ -8049,7 +8049,7 @@ phé-lì	para	38
 pha̍p	popped	38
 phó͘-ch	porch	38
 phō͘-thlé-t	portrayed	38
-phā-jé-st	possessed	38
+phā-jé-s	possessed	38
 phla-phā-jí-siùⁿ	proposition	38
 lé-ō͘-oe-s	railways	38
 lí-tèng-s	readings	38
@@ -8130,7 +8130,7 @@ né-siā-nā-lì	nationally	38
 phéⁿ-s	pains	38
 phé-phō͘-ū-o̍k	paperwork	38
 phi-ti-é-f	pdf	38
-phí-cht	pitched	38
+phí-ch	pitched	38
 phó͘-it-s	poets	38
 phó͘-ī-jā-lèng	poisoning	38
 phlám-lì	promptly	38
@@ -8147,7 +8147,7 @@ sīn-sí	sincere	38
 s-ké-tèng	skating	38
 s-kí-èng	skiing	38
 sló͘-tò͘	slaughter	38
-s-mé-st	smashed	38
+s-mé-s	smashed	38
 sa̍k-s	sox	38
 s-pó͘--m̄	sperm	38
 s-pí-ò͘	spill	38
@@ -8196,7 +8196,7 @@ khā-ne̍k-s	connects	38
 khān-vé	convey	38
 khlī-thí-k	critique	38
 khlá-sèng	crushing	38
-khó͘-vt	curved	38
+khó͘-v	curved	38
 tī-khé	decay	38
 tī-khlái-lèng	declining	38
 tī-phlé-sèng	depressing	38
@@ -8261,7 +8261,7 @@ phlí-jàn-s	prisons	38
 phló͘-tā-thai-p	prototype	38
 phám-khìn	pumpkin	38
 phám-s	pumps	38
-phán-cht	punched	38
+phán-ch	punched	38
 lém	ramp	38
 lén	rand	38
 lī-ak-tò͘	reactor	38
@@ -8269,7 +8269,7 @@ lí-f	reef	38
 lī-fáin	refined	38
 lī-flé-sèng	refreshing	38
 lī-fiú-jò͘	refusal	38
-li-īn-fó͘-st	reinforced	38
+li-īn-fó͘-s	reinforced	38
 lé-mā-tì-s	remedies	38
 lī-se̍t	reset	38
 sé-ch	sage	38
@@ -8279,7 +8279,7 @@ sím-phā-lò͘	simpler	38
 séng-khèng	sinking	38
 sla̍t-s	slots	38
 só͘-tit	sorted	38
-s-té-cht	staged	38
+s-té-ch	staged	38
 s-tá-tha̍p	startup	38
 s-té-chù-t	statute	38
 s-tém-s	stems	38
@@ -8293,7 +8293,7 @@ thot-fò͘	thoughtful	38
 thlú	thru	38
 thí-siu-s	tissues	38
 that-lò͘	toddler	38
-iú-tā-lai-st	utilized	38
+iú-tā-lai-s	utilized	38
 ví-sì-s	vicious	38
 vek-tā-lì-s	victories	38
 vái-khèng-s	vikings	38
@@ -8324,7 +8324,7 @@ khā-lek-tī-v-lì	collectively	38
 khā-mó͘-siò-s	commercials	38
 khā-mí-siàn-s	commissions	38
 khām-phlé-siùⁿ	compression	38
-khām-phlái-st	comprised	38
+khām-phlái-s	comprised	38
 khān-fé-s	confess	38
 khān-fáin	confined	38
 khang-klī-ké-siùⁿ	congregation	38
@@ -8393,7 +8393,7 @@ phat-nō͘-si̍p-s	partnerships	38
 phō͘-sóe-t	persuade	38
 phí	pier	38
 pho̍t	poured	38
-phlak-tì-st	practiced	38
+phlak-tì-s	practiced	38
 phlet-tā-se-sò͘	predecessor	38
 phlé-mì-s	premise	38
 khúi-s	quiz	38
@@ -8455,7 +8455,7 @@ ple̍k-s	bricks	38
 pat-tì-s	buddies	38
 pō͘-ké-liàn	bulgarian	38
 khá-phān-tò͘	carpenter	38
-sí-st	ceased	38
+sí-s	ceased	38
 khó͘-tèng	coding	38
 khām-phet-tī-tò͘	competitor	38
 khlī-é-tò͘-s	creators	38
@@ -8504,9 +8504,9 @@ ne̍t-s	nets	38
 phá-tā-jàn	partisan	38
 phlén-tèng	planting	38
 phó͘-ni	pony	38
-phó͘-st	posed	38
+phó͘-s	posed	38
 phā-jé-siàn-s	possessions	38
-phlí-v-lì-cht	privileged	38
+phlí-v-lì-ch	privileged	38
 phlī-lóng	prolonged	38
 phló͘-mo͘	promo	38
 phlá-tā-s-tàn	protestant	38
@@ -8572,8 +8572,8 @@ khló͘	crow	38
 tī-sái-sì-v	decisive	38
 té-khlī-tì-v	decorative	38
 tī-fí-nī-tì-v	definitive	38
-tī-s-khló͘-st	disclosed	38
-tī-s-plé-st	displaced	38
+tī-s-khló͘-s	disclosed	38
+tī-s-plé-s	displaced	38
 tī-s-to̍p	disturbed	38
 ep-phī-té-mek	epidemic	38
 ī-thó͘-nā-tì	eternity	38
@@ -8622,7 +8622,7 @@ lī-khóe-s-tèng	requesting	38
 lī-s-pán-s	responds	38
 lī-s-tle̍k	restrict	38
 lī-thái-lèng	retiring	38
-lī-thlí-vt	retrieved	38
+lī-thlí-v	retrieved	38
 li̍p-s	ribs	38
 lái-chì-s	righteous	38
 lái-vō͘-lì	rivalry	38
@@ -8637,7 +8637,7 @@ s-téng	sting	38
 sā-fí-siān-lì	sufficiently	38
 tháng-k-fā-lì	thankfully	38
 the̍k	tick	38
-thlé-st	traced	38
+thlé-s	traced	38
 thlá-s	trusts	38
 thū-thó͘-liò	tutorial	38
 thoén-tī-ì-s	twentieth	38
@@ -8683,7 +8683,7 @@ kho̍p	curb	38
 tén-sì-s	dances	38
 tí-ts	deeds	38
 té-s-tìn	destined	38
-tī-thé-cht	detached	38
+tī-thé-ch	detached	38
 té-vò͘-s	devils	38
 tī-s-káun-s	discounts	38
 tī-s-tlip-più-t	distribute	38
@@ -8691,7 +8691,7 @@ tóng	dong	38
 ī-fí-siān-lì	efficiently	38
 ī-lí-mā-ne-tèng	eliminating	38
 ēn-khá-lī-ch-bàn	encouragement	38
-ēn-fó͘-st	enforced	38
+ēn-fó͘-s	enforced	38
 e̍k-s-pló͘-sì-s	explosives	38
 fak-siùⁿ	faction	38
 fé-sì-st	fascist	38
@@ -8784,9 +8784,9 @@ pá-tā-lì	bodily	38
 pá-fò͘	buffer	38
 chha̍p	chopped	38
 khā-lep-pā-le-tì-v	collaborative	38
-khā-bén-st	commenced	38
+khā-bén-s	commenced	38
 khám-phān-se-t	compensate	38
-khám-phlī-mai-st	compromised	38
+khám-phlī-mai-s	compromised	38
 khān-s-tlak-tì-v	constructive	38
 khān-vén-siàn-s	conventions	38
 khá-s-mek	cosmic	38
@@ -8918,7 +8918,7 @@ khān-thé-s-tit	contested	38
 khan-tā-nú-ōa-tì	continuity	38
 khló͘	crawl	38
 khlet-tā-pò͘	credible	38
-khó͘-st	cursed	38
+khó͘-s	cursed	38
 tí-phì-st	deepest	38
 tí-fek-s	defects	38
 tī-lái-t-fò͘	delightful	38
@@ -8974,7 +8974,7 @@ né-ot	nailed	38
 nā-phó͘-liàn	napoleon	38
 né-pā-lèng	neighbouring	38
 a̍p-chek-siùⁿ	objection	38
-ā-plái-cht	obliged	38
+ā-plái-ch	obliged	38
 a̍p-jó͘-vò͘-s	observers	38
 ā-khá-lìn-s	occurrence	38
 ó͘-f-s-pleng	offspring	38
@@ -9037,7 +9037,7 @@ e̍t-mí-siàn-s	admissions	38
 pím-s	beams	38
 pī-hó͘-t	behold	38
 pī-thlé-t	betrayed	38
-pái-ì-st	biased	38
+pái-ì-s	biased	38
 pi-liā-né	billionaire	38
 pló͘-kò͘-s	bloggers	38
 plú-ùing	brewing	38
@@ -9063,7 +9063,7 @@ té-v	dev	38
 tái-s	dice	38
 tī-phló͘-mà	diploma	38
 tī-jé-s-tò͘-s	disasters	38
-tī-s-chhá-cht	discharged	38
+tī-s-chhá-ch	discharged	38
 tī-s-pé-ch	dispatch	38
 tī-s-phiú-tit	disputed	38
 ta̍t-s	dots	38
@@ -9109,7 +9109,7 @@ fā-ná-mā-nò͘	phenomenal	38
 fo͘-tā-klé-fek	photographic	38
 phín-ch	pinch	38
 phéng	ping	38
-phá-lì-st	polished	38
+phá-lì-s	polished	38
 pha̍t-s	pots	38
 phlī-tek-tā-pò͘	predictable	38
 phlí-v-lī-chì-s	privileges	38
@@ -9159,14 +9159,14 @@ véⁿ-s	veins	38
 vén-chò͘-s	ventures	38
 vi-ai-phí	vip	38
 ví-jiàn-s	visions	38
-vó͘-ì-st	voiced	38
+vó͘-ì-s	voiced	38
 vā-ō͘-khé-nò͘	volcano	38
 ū-ó͘-mò͘	warmer	38
 oet-tèng-s	weddings	38
 ié-ot	yelled	38
 a̍k-sé-lā-le-tit	accelerated	38
 ā-khám-phlī-s-bàn-s	accomplishments	38
-et-vō͘-thai-st	advertised	38
+et-vō͘-thai-s	advertised	38
 et-vō͘-thai-s-bàn-s	advertisements	38
 a̍k	ark	38
 á-mò͘	armour	38
@@ -9194,7 +9194,7 @@ tlím	dreamed	38
 tó͘-f	dwarf	38
 é-tì	eighty	38
 e-lī-chā-pí-lī-tì	eligibility	38
-ēm-plé-st	embraced	38
+ēm-plé-s	embraced	38
 ē-nak-tit	enacted	38
 ēn-tó͘-s-bàn	endorsement	38
 en-lí-s-tit	enlisted	38
@@ -9225,7 +9225,7 @@ lái-flóng	lifelong	38
 láim-s-ton	limestone	38
 lái-nò͘	liner	38
 mé-chò͘-s	majors	38
-má-cht	marched	38
+má-ch	marched	38
 mé-lī-èng	marrying	38
 bém-s	memes	38
 bén-siā-lèng	mentioning	38
@@ -9279,7 +9279,7 @@ thó͘-mā-ne-tit	terminated	38
 thek-s-tai-ò͘	textile	38
 thek-nì-s	thickness	38
 thlet-tàn-s	threatens	38
-thó͘-st	tossed	38
+thó͘-s	tossed	38
 thlé	tray	38
 ān-lí-s-nā-pò͘	unreasonable	38
 ān-siú	unsure	38
@@ -9315,7 +9315,7 @@ khā-thún-s	cartoons	37
 sā-lé-mek	ceramic	37
 sí-liò	cereal	37
 chhé-līn-chò͘	challenger	37
-chhé-st	chased	37
+chhé-s	chased	37
 khló͘-chì	clergy	37
 khó͘-ts	coats	37
 khó͘-là	cola	37
@@ -9336,13 +9336,13 @@ tlái-èng	drying	37
 tóe-lèng	dwelling	37
 ī-khá-lā-chì	ecology	37
 ī-mó͘-chàn-s	emergence	37
-ēn-khló͘-st	enclosed	37
+ēn-khló͘-s	enclosed	37
 én-tā-lìn-s	endurance	37
 í-khò͘-s	equals	37
 ī-lá-tek	erotic	37
 ī-vak-khiā-óe-siùⁿ	evacuation	37
 e̍k-sep-siā-nā-lì	exceptionally	37
-e̍k-s-chhéⁿ-cht	exchanged	37
+e̍k-s-chhéⁿ-ch	exchanged	37
 e̍k-s-pén-tī-chò͘	expenditure	37
 fé-ō͘-khàn	falcon	37
 fé-vò͘-s	favors	37
@@ -9387,7 +9387,7 @@ phlet-tā-tò͘-s	predators	37
 sái-khò͘	psycho	37
 lé-nì	rainy	37
 lém-s	rams	37
-léⁿ-cht	ranged	37
+léⁿ-ch	ranged	37
 lek-khe̍k-nai-jì-s	recognizes	37
 le-nā-vé-siùⁿ	renovation	37
 lé-vā-lìn	reverend	37
@@ -9414,7 +9414,7 @@ thó͘-ch	torch	37
 thlēn-s-fá-lèng	transferring	37
 thám-plò͘	tumblr	37
 thó͘-pò͘	turbo	37
-ān-chhéⁿ-cht	unchanged	37
+ān-chhéⁿ-ch	unchanged	37
 an-tō͘-s-tén-tā-pò͘	understandable	37
 ā-phlái-t	upright	37
 ā-phlái-jèng	uprising	37
@@ -9446,7 +9446,7 @@ khlí-lò͘	clearer	37
 khó͘-ì	coil	37
 khām-páin-s	combines	37
 khā-má-tā-tì-s	commodities	37
-khān-fé-st	confessed	37
+khān-fé-s	confessed	37
 khān-s-tí-chū-oàn-s	constituents	37
 khān-thén-siùⁿ	contention	37
 khān-vó͘-tèng	converting	37
@@ -9593,12 +9593,12 @@ táun-s-té-s	downstairs	37
 ān-sám-pò͘	ensemble	37
 fí-jā-pò͘	feasible	37
 flo̍t	flawed	37
-fó͘-cht	forged	37
+fó͘-ch	forged	37
 ché-nā-lī-ò-s	generals	37
 jián-lì-s	genres	37
 kó͘-ts	goats	37
 klí-s	grease	37
-ké-st	guessed	37
+ké-s	guessed	37
 hó͘-oe	hallway	37
 hé-vàn-s	heavens	37
 hé-lī-khap-tò͘-s	helicopters	37
@@ -9641,7 +9641,7 @@ phō͘-sí-v	perceive	37
 pho͘-sā-khiú-siùⁿ	persecution	37
 phé-tlò͘	petrol	37
 fā-lá-sā-fò͘	philosopher	37
-fó͘-tā-kle-ft	photographed	37
+fó͘-tā-kle-f	photographed	37
 phi̍t-s	pits	37
 phek-sò͘	pixel	37
 phlen-thé-siùⁿ	plantation	37
@@ -9687,11 +9687,11 @@ thlá-s-tèng	trusting	37
 thó͘-tò͘-s	turtles	37
 ān-ám	unarmed	37
 án-tō͘-the-khèng	undertaking	37
-ān-fí-nì-st	unfinished	37
+ān-fí-nì-s	unfinished	37
 ān-hé-ō͘-thì	unhealthy	37
 ān-ló͘-fò͘	unlawful	37
 an-phá-phiā-lò͘	unpopular	37
-vé-nì-st	vanished	37
+vé-nì-s	vanished	37
 vo̍p	verb	37
 vó͘-sà	versa	37
 vá-lā-tò͘	volatile	37
@@ -9740,7 +9740,7 @@ ti-s-i̍t-vén-tì-ch	disadvantage	37
 tī-s-lap-siùⁿ	disruption	37
 tī-s-tla̍k	distract	37
 táun-ot	downward	37
-ém-fā-sai-st	emphasized	37
+ém-fā-sai-s	emphasized	37
 e-nō͘-chet-tek	energetic	37
 en-chā-ní-t	engineered	37
 fé-st	fest	37
@@ -10017,7 +10017,7 @@ khān-thín-chàn	contingent	37
 khā-lek-siàn-s	corrections	37
 khó͘-s-tèng	costing	37
 sái-khā-lì-s	cyclists	37
-tī-phlái-vt	deprived	37
+tī-phlái-v	deprived	37
 tí-phlā-me̍t	diplomat	37
 tí-sā-phlàn-s	disciplines	37
 tó͘-s	dos	37
@@ -10031,7 +10031,7 @@ e̍k-s-pló͘-jiàn-s	explosions	37
 fó͘-lau-t	fallout	37
 fé-lò͘	feather	37
 fek-kiā-lèng	figuring	37
-fī-lén-st	financed	37
+fī-lén-s	financed	37
 fái-ā-lam	firearm	37
 fí-siā-lì-s	fisheries	37
 fla̍k	flock	37
@@ -10043,7 +10043,7 @@ klím	grim	37
 hé-ō͘-phlì-s	helpless	37
 hé-mī-s-fi	hemisphere	37
 hái-ts	hides	37
-háu-st	housed	37
+háu-s	housed	37
 hái-phò͘	hyper	37
 in-khān-ví-liàn-s	inconvenience	37
 in-khó͘-phā-le-tèng	incorporating	37
@@ -10153,7 +10153,7 @@ khān-thló͘-lò͘-s	controllers	37
 khá-phī-èng	copying	37
 kháun-taun	countdown	37
 khá-lī-ò͘	courier	37
-tén-st	danced	37
+tén-s	danced	37
 tā-pé-tèng	debating	37
 tī-khlí-sèng	decreasing	37
 tí-fek	defect	37
@@ -10287,7 +10287,7 @@ tén	dent	37
 tī-pha̍t	depart	37
 tī-s-tló͘-ì-s	destroys	37
 tī-thek-tì-s	detectives	37
-tī-mí-nì-st	diminished	37
+tī-mí-nì-s	diminished	37
 ti-s-ā-phí-s	disappears	37
 ti-s-ā-phó͘-ìn	disappoint	37
 tá-ō͘-fàn	dolphin	37
@@ -10335,7 +10335,7 @@ lō͘-khé-lā-tì	locality	37
 lú	lure	37
 mā-lí-sì-s	malicious	37
 mé-tlì-s	mattress	37
-mó͘-cht	merged	37
+mó͘-ch	merged	37
 mé-lit-s	merits	37
 mí-st	mist	37
 mó͘	mole	37
@@ -10364,7 +10364,7 @@ lé-s	rash	37
 li-é-lā-thi-s	realities	37
 lí-kho͘-s	recalls	37
 lī-sí-vò͘-s	receivers	37
-lé-fā-lìn-st	referenced	37
+lé-fā-lìn-s	referenced	37
 lī-flek-siàn-s	reflections	37
 lī-che̍k-s	rejects	37
 lé-phlī-khà	replica	37
@@ -10374,7 +10374,7 @@ lái-p	ripe	37
 lí-chū-ò͘-s	rituals	37
 lí-vō͘-sai-t	riverside	37
 sa̍k	sac	37
-sé-khlī-fai-st	sacrificed	37
+sé-khlī-fai-s	sacrificed	37
 séⁿ	sane	37
 sé-v-iò	savior	37
 sí-nek	scenic	37
@@ -10514,7 +10514,7 @@ lú-mò͘-s	rumours	37
 sé-chā-le-tit	saturated	37
 s-ké-s	scares	37
 s-klín	screened	37
-sié-vt	shaved	37
+sié-v	shaved	37
 siú-tò͘-s	shooters	37
 siá-v	shove	37
 s-ki̍p	skipped	37
@@ -10581,7 +10581,7 @@ fé-ch	fetch	36
 fí-siō-bìn	fishermen	36
 fli̍p	flipped	36
 fó͘-mā-tā-pò͘	formidable	36
-fó͘-nì-st	furnished	36
+fó͘-nì-s	furnished	36
 fá-jì	fuzzy	36
 ká-thek	gothic	36
 klī-fí-tì	graffiti	36
@@ -10611,7 +10611,7 @@ lú-ps	loops	36
 mā-lé-lià	malaria	36
 me-nī-fé-s-to͘	manifesto	36
 mé-niā-s-kli̍p-s	manuscripts	36
-mé-kt	masked	36
+mé-k	masked	36
 mé-s	maze	36
 má-nā-s-te-lì	monastery	36
 mó͘-lī-ò-s	morals	36
@@ -10765,7 +10765,7 @@ phé-st	pest	36
 phí-lò͘	pillar	36
 phí-chì-s	pitches	36
 phló͘-jā-pò͘	plausible	36
-phlé-cht	pledged	36
+phlé-ch	pledged	36
 phá-lì	poly	36
 phá-lā-mò͘	polymer	36
 phlī-sip-phī-thé-siùⁿ	precipitation	36
@@ -10781,7 +10781,7 @@ lī-ak-tit	reacted	36
 lī-s-tléⁿ	restraint	36
 lé-s	rests	36
 lī-théⁿ-s	retains	36
-lī-vái-vt	revived	36
+lī-vái-v	revived	36
 lí-ft	rift	36
 sé-ō-s-bàn	salesman	36
 s-ká-lit	scarlet	36
@@ -10796,7 +10796,7 @@ sau-s-óe-s-tòn	southwestern	36
 s-pe̍t	spared	36
 s-pó͘-k-s-pō͘-sàn	spokesperson	36
 s-tó͘-khèng	stalking	36
-s-tén-tō͘-tai-st	standardized	36
+s-tén-tō͘-tai-s	standardized	36
 s-tí-ch	stitch	36
 sap-s-tle-t	substrate	36
 só͘-tàn	sultan	36
@@ -10809,7 +10809,7 @@ thi-ā-let-tī-khā-lì	theoretically	36
 thó͘-st	thirst	36
 thlēn-sí-siā-nò͘	transitional	36
 thú-nà	tuna	36
-ā-niú-st	unused	36
+ā-niú-s	unused	36
 vé-lì-s	valleys	36
 viú-pho͘-ìn	viewpoint	36
 ví-nā-kò͘	vinegar	36
@@ -10824,7 +10824,7 @@ et-vā-khe-tèng	advocating	36
 ā-láin	align	36
 é-lō͘-chì-s	allergies	36
 ém-nā-s-tì	amnesty	36
-ā-phá-lā-chai-st	apologized	36
+ā-phá-lā-chai-s	apologized	36
 ā-só͘-siùⁿ	assertion	36
 ā-s-tlá-nā-mì	astronomy	36
 ā-tha̍p	atop	36
@@ -10917,7 +10917,7 @@ phó͘-tiàm	podium	36
 phō͘-thlé	portray	36
 phla̍k-thí-siā-nò͘	practitioner	36
 phlī-té-s	pradesh	36
-phlī-klé-st	progressed	36
+phlī-klé-s	progressed	36
 pha̍k	puck	36
 lé-sī-o͘-s	ratios	36
 li-khān-sit-tò͘	reconsider	36
@@ -10966,7 +10966,7 @@ vá-mā-tèng	vomiting	36
 úin-tò͘-s	winters	36
 úm	womb	36
 ió-kot	yogurt	36
-ā-pá-lì-st	abolished	36
+ā-pá-lì-s	abolished	36
 ā-piú-jèng	abusing	36
 é-ō͘-phain	alpine	36
 ém-piàn	ambient	36
@@ -10989,7 +10989,7 @@ khep-tàn-s	captains	36
 khé-lī-ven	caravan	36
 khé-lit	carrot	36
 chhén-tèng	chanting	36
-khām-phlé-st	compressed	36
+khām-phlé-s	compressed	36
 khām-phlái-s	comprise	36
 kham-phiū-thé-siā-nò͘	computational	36
 khān-sep-chū-ò͘	conceptual	36
@@ -11002,7 +11002,7 @@ te-mā-lí-siùⁿ	demolition	36
 tī-thé-lèng	detailing	36
 ti-fā-lén-sī-e-t	differentiate	36
 tím	dim	36
-tī-s-ká-lì-cht	discouraged	36
+tī-s-ká-lì-ch	discouraged	36
 tī-s-ká-vò͘-s	discovers	36
 táng-khì	donkey	36
 táun-s-tlím	downstream	36
@@ -11010,7 +11010,7 @@ táun-s-tlím	downstream	36
 ó͘-s-khoe-ks	earthquakes	36
 ī-lí-ts	elites	36
 em-phí-lī-khò͘	empirical	36
-en-lá-cht	enlarged	36
+en-lá-ch	enlarged	36
 én-jaim-s	enzymes	36
 fén-tā-sì-s	fantasies	36
 fó͘-tì	faulty	36
@@ -11041,7 +11041,7 @@ chó͘-nì-s	journeys	36
 lé-pò͘-t	labelled	36
 ló͘-fò͘	lawful	36
 ló͘-me-khò͘-s	lawmakers	36
-lí-st	leased	36
+lí-s	leased	36
 lú-s-lì	loosely	36
 ló͘-tì-s	lotus	36
 mé-ò-s	mails	36
@@ -11055,7 +11055,7 @@ nō͘-s-té-ō͘-chà	nostalgia	36
 á-tā-bàn	ottoman	36
 phet-tì	paddy	36
 phé-phō͘-pa̍k	paperback	36
-phé-vt	paved	36
+phé-v	paved	36
 phā-ví-liàn	pavilion	36
 phé-jàn	peasant	36
 pho̍k-s	perks	36
@@ -11089,7 +11089,7 @@ siat-taun	shutdown	36
 se̍k	sic	36
 slém	slammed	36
 s-tlé-sì-s	stresses	36
-sō͘-phé-st	surpassed	36
+sō͘-phé-s	surpassed	36
 súi-ts	sweets	36
 thé-lì	tally	36
 thó͘--m̄	termed	36
@@ -11139,7 +11139,7 @@ te̍k-s	decks	36
 tái-ā-lì-s	diaries	36
 tí-fā-lèng	differing	36
 tī-s-ká-st	disgust	36
-tī-s-pé-cht	dispatched	36
+tī-s-pé-ch	dispatched	36
 ti-sā-lú-siùⁿ	dissolution	36
 tī-s-tó͘-pàn-s	disturbance	36
 tap-pā-lèng	doubling	36
@@ -11389,7 +11389,7 @@ sáiⁿ-s	shines	36
 sí-nī-s-tò͘	sinister	36
 s-te̍t	stared	36
 s-tlé-t	strait	36
-sā-phlé-st	suppressed	36
+sā-phlé-s	suppressed	36
 thím	teamed	36
 thén-s	tents	36
 the-s-tá-s-tā-lon	testosterone	36
@@ -11410,7 +11410,7 @@ et-mā-lé-siùⁿ	admiration	36
 ā-vé-ò͘	avail	36
 páng-khùi-t	banquet	36
 pá-khò͘	barker	36
-pī-hé-vt	behaved	36
+pī-hé-v	behaved	36
 pí-ot	billed	36
 pí-lèng	billing	36
 pú-tì	booty	36
@@ -11437,7 +11437,7 @@ khā-lé-chì-s	courageous	36
 khló͘-lèng	crawling	36
 khlū-sé-t	crusade	36
 sí-nī-khò͘	cynical	36
-tī-vái-st	devised	36
+tī-vái-s	devised	36
 tī-s-ká-tit	discarded	36
 tī-s-la̍p	disrupt	36
 tó͘-ne-tèng	donating	36
@@ -11507,7 +11507,7 @@ phá-phì	poppy	36
 phlī-khó͘-siàn-s	precautions	36
 phlet-tā-se-sò͘-s	predecessors	36
 phlī-thé-s-tit	protested	36
-lé-st	raced	36
+lé-s	raced	36
 let-tī-nì-s	readiness	36
 lī-tán-tàn	redundant	36
 lek-kiā-le-tò͘-s	regulators	36
@@ -11531,7 +11531,7 @@ s-pán-ch	sponge	36
 sak-khò͘	sucker	36
 sán-s	suns	36
 su-phī-lī-ó͘-lī-tì	superiority	36
-sú-phō͘-vai-st	supervised	36
+sú-phō͘-vai-s	supervised	36
 sā-lí-ò͘	surreal	36
 thí-s	tease	36
 thén-tān-sì-s	tendencies	36
@@ -11574,7 +11574,7 @@ chhó͘-khèng	choking	36
 sí-tlì-s	citrus	36
 khle̍t	clad	36
 khla̍k-s	clocks	36
-khó͘-cht	coached	36
+khó͘-ch	coached	36
 khó͘-tit	coded	36
 khá-lām-nì-st	columnist	36
 khám-phā-tìn-s	competence	36
@@ -11709,7 +11709,7 @@ pli̍t-s	blitz	36
 pla-khé-t	blockade	36
 plái-t-nì-s	brightness	36
 plú-ùin-s	bruins	36
-plá-st	brushed	36
+plá-s	brushed	36
 khé-ō͘-khiā-le-tèng	calculating	36
 khém-phā-sì-s	campuses	36
 khá-tlì-ch	cartridge	36
@@ -11734,7 +11734,7 @@ tī-jó͘-vèng	deserving	36
 tī-s-ká-lì-ch	discourage	36
 tī-s-ká-s-tit	disgusted	36
 tī-s-pó͘-jā-pò͘	disposable	36
-tī-s-tlé-st	distressed	36
+tī-s-tlé-s	distressed	36
 tám-pe-s	dumbass	36
 tán-chiùⁿ	dungeon	36
 tóe-ò͘	dwell	36
@@ -11787,7 +11787,7 @@ ná-mā-ne-t	nominate	36
 ā-fén	offend	36
 ó͘-chot	orchard	36
 ó͘-kā-nai-jò͘	organizer	36
-áu-thle-cht	outraged	36
+áu-thle-ch	outraged	36
 ó͘-vō͘-to͘-s	overdose	36
 phé-lī-kle-s	paragraphs	36
 phé-lī-le-ò-s	parallels	36
@@ -11820,7 +11820,7 @@ séⁿ-fò͘	shameful	36
 sió-tì-st	shortest	36
 s-kip-phèng	skipping	36
 s-ko̍t-s	skirts	36
-slái-st	sliced	36
+slái-s	sliced	36
 só͘-ì-s	soils	36
 s-té-phò͘-s	staples	36
 s-tó͘-ks	stokes	36
@@ -11834,7 +11834,7 @@ thó͘	tor	36
 thlēn-s-fó͘-mò͘-s	transformers	36
 thlé-vā-lò͘	traveler	36
 ám	umm	36
-ān-ó͘-thā-lai-st	unauthorized	36
+ān-ó͘-thā-lai-s	unauthorized	36
 ān-tú	undo	36
 ān-néⁿ	unnamed	36
 a̍p-set-tèng	upsetting	36
@@ -11897,7 +11897,7 @@ te-mā-klé-fek-s	demographics	36
 tī-phá-tèng	departing	36
 tín	din	36
 tī-s-klí-t	discrete	36
-tī-s-kái-st	disguised	36
+tī-s-kái-s	disguised	36
 tī-sén	dissent	36
 tī-s-to̍p	disturb	36
 ta̍k-s	docks	36
@@ -11951,13 +11951,13 @@ mo͘-thai-né-siā-nò͘	multinational	36
 né-siā-nā-lì-s	nationalists	36
 ō͘-é-sì-s	oasis	36
 at-lì	oddly	36
-ā-phlé-st	oppressed	36
+ā-phlé-s	oppressed	36
 áu-ch	ouch	36
 āu-t-sái-tò͘-s	outsiders	36
 áu-t-s-ko̍t-s	outskirts	36
 ó͘-vō͘-lep-phèng	overlapping	36
 ó͘-vò͘-s	overs	36
-phé-st	paced	36
+phé-s	paced	36
 phé-kàn	pagan	36
 phéⁿ-tò͘-s	painters	36
 phé-ò-s	pals	36
@@ -11975,7 +11975,7 @@ phō͘-sú-oàn	pursuant	36
 lī-sái-khò͘-t	recycled	36
 lé-nā-ve-tit	renovated	36
 lī-phet-tī-tì-v	repetitive	36
-lī-só͘-cht	researched	36
+lī-só͘-ch	researched	36
 le-vā-lé-siàn-s	revelations	36
 lī-vó͘-sò͘	reversal	36
 láim	rhyme	36
@@ -12056,14 +12056,14 @@ tí-ā-tì	deity	36
 te-s-pā-lé-siùⁿ	desperation	36
 te-tlī-bén-tò͘	detrimental	36
 tai-ā-lí-à	diarrhea	36
-tī-s-pó͘-st	disposed	36
+tī-s-pó͘-s	disposed	36
 tī-s-tó͘-siùⁿ	distortion	36
 tak-tā-lī-ò͘	doctoral	36
 tlé-lèng	draining	36
 tléⁿ-s	drains	36
 tlá-mì-s	dramas	36
 tlí-f-tèng	drifting	36
-é-cht	edged	36
+é-ch	edged	36
 é-chū-khe-tò͘	educator	36
 ēn-thái-tō͘-bàn	entitlement	36
 fo̍k-s	faux	36
@@ -12077,7 +12077,7 @@ ká-nò͘	garner	36
 kí-vā-oe	giveaway	36
 klé-s	graphs	36
 chip-sì	gypsy	36
-hā-lé-st	harassed	36
+hā-lé-s	harassed	36
 hí-tò͘	heater	36
 he-jā-thé-siùⁿ	hesitation	36
 hiū-mi-lī-é-siùⁿ	humiliation	36
@@ -12327,7 +12327,7 @@ ve̍t	vat	35
 vín-iot	vineyard	35
 vāi-ó͘-là	viola	35
 ū-ó͘-tō͘-fo͘	waterfall	35
-óe-vt	waved	35
+óe-v	waved	35
 úi-vèng	weaving	35
 óe-ō͘-tèng	welding	35
 óe-lī-pau-ts	whereabouts	35
@@ -12341,7 +12341,7 @@ et-tā-lé-sàn-s	adolescents	35
 á-bàn	almond	35
 ā-mé-nī-tì-s	amenities	35
 ā-báun-tit	amounted	35
-ā-miú-st	amused	35
+ā-miú-s	amused	35
 ā-lé-piàn	arabian	35
 é-s-fo͘-t	asphalt	35
 ā-thlá-sā-tì-s	atrocities	35
@@ -12421,7 +12421,7 @@ phé-s-tlì	pastry	35
 phón	pawn	35
 phi-tī-é-tlek	pediatric	35
 phō͘-sí-st	persist	35
-phó͘-sā-nā-lai-st	personalized	35
+phó͘-sā-nā-lai-s	personalized	35
 phlé-nò͘	planner	35
 phlé-s-tò͘	plaster	35
 phlé-fò͘	playful	35
@@ -12455,7 +12455,7 @@ s-né-ch	snatch	35
 s-ní-khò͘-s	sneakers	35
 s-pái-ks	spikes	35
 s-pú-khì	spooky	35
-s-kúi-st	squeezed	35
+s-kúi-s	squeezed	35
 s-té-fèng	staffing	35
 s-té-ò-s	stealth	35
 s-tléⁿ	strained	35
@@ -12467,8 +12467,8 @@ só͘	swore	35
 sín-tha̍k-s	syntax	35
 the̍t	tad	35
 thén-tàm	tandem	35
-thé-kt	tasked	35
-thé-lā-vai-st	televised	35
+thé-k	tasked	35
+thé-lā-vai-s	televised	35
 thém-phot	tempered	35
 thó͘-siā-lì	tertiary	35
 thái-lō͘-it	thyroid	35
@@ -12503,7 +12503,7 @@ pán-tò͘-s	bundles	35
 khé-nā-phì	canopy	35
 chhé-lì-s	cherish	35
 chhak-khò͘	chuckle	35
-sí-vā-lai-st	civilized	35
+sí-vā-lai-s	civilized	35
 khó͘--m̄	comb	35
 khām-phlí-ts	completes	35
 khám-phle̍k-sì-s	complexes	35
@@ -12518,7 +12518,7 @@ tém-s	dams	35
 te̍t	dared	35
 ta̍t	dart	35
 tī-fén-s	defends	35
-tī-má-lì-st	demolished	35
+tī-má-lì-s	demolished	35
 té-làm	denim	35
 tī-phén-tān-sì	dependency	35
 tī-thek-tèng	detecting	35
@@ -12533,13 +12533,13 @@ tī-s-fáng-k-siùⁿ	dysfunction	35
 í-khō͘-si-s-tàm-s	ecosystems	35
 īn-sai-khlā-phí-tià	encyclopedia	35
 ēn-táu-bàn	endowment	35
-īn-klé-vt	engraved	35
+īn-klé-v	engraved	35
 ēn-lí-ch-bàn	enrichment	35
 ī-le̍k	erect	35
 ī-lek-siùⁿ	erection	35
 i-lap-siùⁿ	eruption	35
 e̍k-jé-mā-nò͘	examiner	35
-ek-sō͘-sai-st	exercised	35
+ek-sō͘-sai-s	exercised	35
 e̍k-s-pén-tī-chò͘-s	expenditures	35
 e̍k-s-pái-ò͘-s	expires	35
 fó͘-nà	fauna	35
@@ -12593,7 +12593,7 @@ nó͘-siàn-s	notions	35
 ó͘-līn-chì-s	oranges	35
 áu-tot	outward	35
 o͘-vō͘-lé-tit	overrated	35
-phak-khì-cht	packaged	35
+phak-khì-ch	packaged	35
 phak-khit-s	packets	35
 phé-s-po̍t-s	passports	35
 phí-nit-s	peanuts	35
@@ -12628,7 +12628,7 @@ s-tlek-khàn	stricken	35
 s-tlip-phèng	stripping	35
 sa̍p-s-klái-pò͘	subscriber	35
 si-s-tā-met-tī-khlì	systematically	35
-tha̍k-st	taxed	35
+tha̍k-s	taxed	35
 tháng-khèng	thanking	35
 thle̍t	tread	35
 thlip-phèng	tripping	35
@@ -12779,7 +12779,7 @@ s-pín-s	spins	35
 s-té-tiàm-s	stadiums	35
 s-tó͘-s	stalls	35
 s-tlái-p	stripe	35
-sa̍p-mó͘-cht	submerged	35
+sa̍p-mó͘-ch	submerged	35
 só͘-chā-lì-s	surgeries	35
 sí-mā-tlì	symmetry	35
 sín-tī-khit	syndicate	35
@@ -12809,7 +12809,7 @@ e-lā-ké-siùⁿ	allegation	35
 én-sē-s-tlì	ancestry	35
 áng-khò͘-s	ankles	35
 é-ne̍k-s	annex	35
-é-nek-st	annexed	35
+é-nek-s	annexed	35
 en-tī-pāi-á-tek	antibiotic	35
 ā-lé-s-tèng	arresting	35
 a̍k-bén-tit	augmented	35
@@ -12853,11 +12853,11 @@ té-fī-sit-s	deficits	35
 tī-s-pái-s	despise	35
 tī-s-tló͘-ī-ò͘	destroyer	35
 tái-ā-si-s	diocese	35
-tī-s-pó͘-st	dispersed	35
+tī-s-pó͘-s	dispersed	35
 ta̍k-s	docs	35
 tó͘-s-te̍p	doorstep	35
 ēm-pa̍k	embarked	35
-ēn-lí-cht	enriched	35
+ēn-lí-ch	enriched	35
 ī-khúi-p	equip	35
 fé-lì-s	fellas	35
 fú-tèng	footing	35
@@ -12877,7 +12877,7 @@ i-lú-mā-ne-tit	illuminated	35
 ái-bèm	imam	35
 im-phlén-s	implants	35
 in-tái-tit	indicted	35
-ī-ne̍k-s-pí-liàn-st	inexperienced	35
+ī-ne̍k-s-pí-liàn-s	inexperienced	35
 ín-flu-oān-sèng	influencing	35
 in-vé-tèng	invading	35
 í-lī-the-tit	irritated	35
@@ -13015,7 +13015,7 @@ té-lek	derrick	35
 tái-phò͘	diaper	35
 tī-fā-len-sī-é-siùⁿ	differentiation	35
 táin	dine	35
-tī-s-i̍t-vén-tì-cht	disadvantaged	35
+tī-s-i̍t-vén-tì-ch	disadvantaged	35
 ti-s-i̍t-vén-tī-chì-s	disadvantages	35
 tī-s-ā-klí-t	disagreed	35
 tī-já-ò-v	dissolve	35
@@ -13026,7 +13026,7 @@ tú-pī-ì-s	dubious	35
 ī-chip-siàn-s	egyptians	35
 é-ok	elk	35
 en-lái-tàn	enlightened	35
-ī-lé-st	erased	35
+ī-lé-s	erased	35
 ē-s-kó͘-tit	escorted	35
 e̍k-jó͘-s-chiùⁿ	exhaustion	35
 e̍k-s-pek-tān-sì	expectancy	35
@@ -13069,7 +13069,7 @@ le̍p-s	lapse	35
 lón-tā-lèng	laundering	35
 lé-chò͘	ledger	35
 ló͘-f	loaf	35
-lá-cht	lodged	35
+lá-ch	lodged	35
 ló͘-kin	login	35
 lú-t	loot	35
 ma̍k-ní-jiàm	magnesium	35
@@ -13109,7 +13109,7 @@ láim-s	rhymes	35
 á-phí-ém	rpm	35
 sé-nā-tì	sanity	35
 s-ken-tī-né-viàn	scandinavian	35
-s-klé-cht	scratched	35
+s-klé-ch	scratched	35
 sí-s	sears	35
 siá-lià	sharia	35
 sió-taun	showdown	35
@@ -13289,7 +13289,7 @@ sié-ō͘-tot	sheltered	35
 sí-à	shia	35
 siat-tò͘	shutter	35
 s-má-tì-st	smartest	35
-s-né-cht	snatched	35
+s-né-ch	snatched	35
 s-pén-s	spans	35
 s-pé-lò͘	sparrow	35
 s-pek-khiā-le-t	speculate	35
@@ -13323,7 +13323,7 @@ ap-flan	upfront	35
 vō͘-chí-nī-tì	virginity	35
 vó͘-chù-s	virtues	35
 váu-chò͘-s	vouchers	35
-óe-vt	waived	35
+óe-v	waived	35
 ū-ó͘-f	wharf	35
 oái-jò͘	wiser	35
 lé-sò͘	wrestle	35
@@ -13347,7 +13347,7 @@ pú-lì-s	bullies	35
 pá-s-tò͘	buster	35
 khē-s-ké-t	cascade	35
 khā-sí-nò͘-s	casinos	35
-sén-tlī-lai-st	centralized	35
+sén-tlī-lai-s	centralized	35
 chhá	char	35
 khlén-s	cleanse	35
 khām-phléⁿ-s	complains	35
@@ -13360,7 +13360,7 @@ khlé-t	crate	35
 khlé-v	crave	35
 khló͘-s	crows	35
 téⁿ-chā-lī-s-lì	dangerously	35
-tī-láun-st	denounced	35
+tī-láun-s	denounced	35
 tāi-lú-tit	diluted	35
 et-tì	eddy	35
 ī-lú-sì-v	elusive	35
@@ -13439,7 +13439,7 @@ sli̍t	slit	35
 s-nep-phèng	snapping	35
 sá-pèng	sobbing	35
 s-pit-tèng	spitting	35
-s-tá-vt	starved	35
+s-tá-v	starved	35
 s-to̍t	stirred	35
 s-tá-khèng-s	stockings	35
 s-tá-fèng	stuffing	35
@@ -13460,7 +13460,7 @@ thó͘-piā-làn	turbulent	35
 thúi-s-tèng	twisting	35
 ān-pé-lī-pò͘	unbearable	35
 án-tā-lì-ch	underage	35
-ān-lí-st	unleashed	35
+ān-lí-s	unleashed	35
 ān-mé-lì-t	unmarried	35
 vé-klì	vaguely	35
 vé-chì-s	veggies	35
@@ -13483,10 +13483,10 @@ et-vot	advert	35
 á-tā-lì-s	arteries	35
 é-jiàn-s	asians	35
 é-s-tlī-no̍t-s	astronauts	35
-pe̍p-thái-st	baptized	35
+pe̍p-thái-s	baptized	35
 pán-tì-ch	bondage	35
 pó͘-tàm	boredom	35
-páun-st	bounced	35
+páun-s	bounced	35
 pó͘-bàn	bowman	35
 plí-tò͘-s	breeders	35
 plí-liān-lì	brilliantly	35
@@ -13547,7 +13547,7 @@ klú-phèng	grouping	35
 hó͘-lī-nì-s	holiness	35
 hó͘-lī-fai-èng	horrifying	35
 hiū-mí-lī-e-tèng	humiliating	35
-ái-st	iced	35
+ái-s	iced	35
 í-lā-s-tle-tò͘	illustrator	35
 īm-pé-làn-s	imbalance	35
 i-mó͘-lī-ò͘	immoral	35
@@ -13584,7 +13584,7 @@ phe̍k	peck	35
 phí-nò͘	penal	35
 phō͘-mit-tèng	permitting	35
 phet-tò͘-s	petals	35
-phí-st	pierced	35
+phí-s	pierced	35
 phí-s-tò͘-s	pistols	35
 phláng-k	plank	35
 phlen-thé-siàn-s	plantations	35
@@ -13598,12 +13598,12 @@ lé-chī-s-tā-lèng	registering	35
 lī-chó͘-ì-s	rejoice	35
 lé-lek-s	relics	35
 lén	ren	35
-li-phlī-tú-st	reproduced	35
+li-phlī-tú-s	reproduced	35
 ló͘--m̄	roam	35
 sén-tò͘-s	sandals	35
 só͘-phàn	serpent	35
 sé-sā-mì	sesame	35
-siá-vt	shoved	35
+siá-v	shoved	35
 sím-phlā-fai	simplify	35
 sái-lìn	siren	35
 slí-phò͘	sleeper	35
@@ -13693,7 +13693,7 @@ tā-lī-pí-lī-tì	durability	34
 ēn-ló͘	enroll	34
 en-tō͘-thé-nò͘	entertainer	34
 ēn-thlá-s-tit	entrusted	34
-é-vī-tàn-st	evidenced	34
+é-vī-tàn-s	evidenced	34
 ek-s-tla̍k-s	extracts	34
 fā-thé-lī-tì-s	fatalities	34
 fē-s-tí-vā-tì-s	festivities	34
@@ -13852,7 +13852,7 @@ khān-thín-chān-sì	contingency	34
 khó͘-ū-ó͘-khò͘-s	coworkers	34
 khap-pot	cupboard	34
 khiū-lé-tit	curated	34
-khá-s-tā-mai-st	customized	34
+khá-s-tā-mai-s	customized	34
 té-ft	daft	34
 tī-phén-tit	depended	34
 te-phlī-vé-siùⁿ	deprivation	34
@@ -13883,7 +13883,7 @@ fū-fí-ō͘-bàn	fulfillment	34
 kat-fa-lò͘	godfather	34
 klén	gran	34
 kláun-toa-tò͘	groundwater	34
-há-s-pī-tā-lai-st	hospitalized	34
+há-s-pī-tā-lai-s	hospitalized	34
 hā-s-tí-lā-tì-s	hostilities	34
 hián-te	hyundai	34
 i-lú-jiàn-s	illusions	34
@@ -13919,7 +13919,7 @@ o͘-i-si-tí	oecd	34
 ó͘-tō͘-lì	orderly	34
 ó͘-lī-en	orient	34
 áu-t-se̍t	outset	34
-phé-lī-lai-st	paralyzed	34
+phé-lī-lai-s	paralyzed	34
 phé-lì	parry	34
 phá-tit	parted	34
 phet-tī-o͘	patio	34
@@ -13969,7 +13969,7 @@ s-ní-f	sniff	34
 só͘-lèng	soaring	34
 sá-liā-pò͘	soluble	34
 sá-ō͘-vàn	solvent	34
-s-pé-st	spaced	34
+s-pé-s	spaced	34
 s-kúi-t	squid	34
 s-ta̍k	stocked	34
 s-tó͘-k	stoked	34
@@ -14055,7 +14055,7 @@ flé-bèng	flaming	34
 fó͘-s	foes	34
 fó͘-ts	folds	34
 fó͘-tā-fai-t	fortified	34
-ché-nā-lī-lai-st	generalized	34
+ché-nā-lī-lai-s	generalized	34
 kló͘-sì	glossy	34
 kli̍t	grit	34
 hé-mot	hammered	34
@@ -14118,7 +14118,7 @@ phā-thí-siàn-s	petitions	34
 fá-mà	pharma	34
 phím	pimp	34
 phái-phlain-s	pipelines	34
-phó͘-ì-st	poised	34
+phó͘-ì-s	poised	34
 phó͘	pol	34
 pho͘-s-tí-iò	posterior	34
 pháu-ch	pouch	34
@@ -14151,7 +14151,7 @@ s-té-lī-ò͘	sterile	34
 s-tlái-t	stride	34
 s-tlín-chàn	stringent	34
 só͘-fò͘	sulfur	34
-só͘-fì-st	surfaced	34
+só͘-fì-s	surfaced	34
 thá-khò͘-s	tacos	34
 thé-lī-phì-s	therapists	34
 thó͘-lìn	torrent	34
@@ -14317,8 +14317,8 @@ iū-pí-khūi-tì-s	ubiquitous	34
 an-pā-lí-vā-plì	unbelievably	34
 an-khān-vén-siā-nò͘	unconventional	34
 ān-né-sā-se-lī-lì	unnecessarily	34
-ān-nó͘-tì-st	unnoticed	34
-ān-thá-cht	untouched	34
+ān-nó͘-tì-s	unnoticed	34
+ān-thá-ch	untouched	34
 vó͘	ver	34
 vāi-plé-siàn-s	vibrations	34
 vín	vin	34
@@ -14350,7 +14350,7 @@ khe̍t	cad	34
 khén-tī-tā-sì	candidacy	34
 khá-tlī-chì-s	cartridges	34
 khá-v	carve	34
-chhé-lì-st	cherished	34
+chhé-lì-s	cherished	34
 khláim-s	climbs	34
 khlap-hau-s	clubhouse	34
 khó͘-s	coarse	34
@@ -14413,7 +14413,7 @@ hap-pì	hubby	34
 hiū-mí-lī-e-tit	humiliated	34
 hó͘-tò͘	hurdle	34
 hai-phō͘-thén-siùⁿ	hypertension	34
-i-mó͘-st	immersed	34
+i-mó͘-s	immersed	34
 i-mō͘-thé-lī-tì	immortality	34
 in-té-fā-nit	indefinite	34
 ín-tī-si-s	indices	34
@@ -14494,7 +14494,7 @@ thlén-s-kli̍p-s	transcripts	34
 thlī-bén-tā-s-lì	tremendously	34
 thám-pò͘	tumble	34
 ān-lí-s	unleash	34
-ān-phá-plì-st	unpublished	34
+ān-phá-plì-s	unpublished	34
 ān-thlú	untrue	34
 vō͘-pé-lì	verbally	34
 vāi-thé-lā-tì	vitality	34
@@ -14507,7 +14507,7 @@ jó͘-tī-a̍k	zodiac	34
 e̍k-sé-siùⁿ	accession	34
 ā-khoáⁿ-tān-sì-s	acquaintances	34
 é-mā-tho͘-s	amateurs	34
-á-khai-vt	archived	34
+á-khai-v	archived	34
 e-lī-s-met-tek	arithmetic	34
 á-sàn	arson	34
 ā-s-tlá-nā-mò͘-s	astronomers	34
@@ -14536,7 +14536,7 @@ khlón-s	clones	34
 khó͘-hot	cohort	34
 khā-bén-bàn-s	commandments	34
 khān-sí-v	conceive	34
-khān-tén-st	condensed	34
+khān-tén-s	condensed	34
 khān-thém-phā-le-lì-s	contemporaries	34
 khán-tlī-vo͘-sì-s	controversies	34
 khān-vín	convened	34
@@ -14569,7 +14569,7 @@ fái-nò͘	finer	34
 fit-tèng-s	fittings	34
 flá-sèng	flushing	34
 flí-èng	freeing	34
-fiú-st	fused	34
+fiú-s	fused	34
 kó͘-ch	gorge	34
 klín-u̍t	greenwood	34
 kló͘-s	groves	34
@@ -14590,7 +14590,7 @@ lā-khló͘-s	lacrosse	34
 lé-the̍k-s	latex	34
 lé-f-tho͘-vò͘	leftover	34
 li-kā-lā-jé-siùⁿ	legalization	34
-ló͘-khā-lai-st	localized	34
+ló͘-khā-lai-s	localized	34
 mé-mì-s	mammoth	34
 má-tò͘-s	martyrs	34
 má-vā-lì-s	marvellous	34
@@ -14605,13 +14605,13 @@ nó͘-pò͘-s	nobles	34
 ó͘-ts	oats	34
 á-mā-nì-s	ominous	34
 ó͘-phān-nì-s	openness	34
-ap-tā-mai-st	optimized	34
+ap-tā-mai-s	optimized	34
 ó͘-vō͘-ho̍t	overheard	34
-ó͘-vō͘-sai-st	oversized	34
+ó͘-vō͘-sai-s	oversized	34
 phé-nek	panicked	34
 phé-phò͘	papal	34
 phé-lī-ò͘	peril	34
-phlán-cht	plunged	34
+phlán-ch	plunged	34
 phó͘-s	pores	34
 phá-s	posh	34
 phlī-khó͘-siùⁿ	precaution	34
@@ -14678,7 +14678,7 @@ e-nā-ní-mī-tì	anonymity	34
 ā-sé-sā-ne-tit	assassinated	34
 pé-ps	babes	34
 pén-tit-s	bandits	34
-pé-nì-st	banished	34
+pé-nì-s	banished	34
 pé-fu̍t	barefoot	34
 pā-lá-s	barrage	34
 piú-tì-s	beauties	34
@@ -14686,7 +14686,7 @@ pī-s-tó͘-t	bestowed	34
 pó͘-tā-lèng	bordering	34
 plí-liàn-s	brilliance	34
 pló͘-s	broth	34
-plú-st	bruised	34
+plú-s	bruised	34
 pán-s	buns	34
 khep-pàn-s	cabins	34
 khēm-phéⁿ	campaigned	34
@@ -14714,7 +14714,7 @@ té-jā-lèng	dazzling	34
 tí	dea	34
 tí-khàn	deacon	34
 té-più-s	debuts	34
-tī-sí-vt	deceived	34
+tī-sí-v	deceived	34
 tī-lé-èng	delaying	34
 tén-tī-s-tlì	dentistry	34
 té-s	desks	34
@@ -14764,12 +14764,12 @@ lái-nò͘-s	liners	34
 mak-làm	magnum	34
 bén-te-ts	mandates	34
 má-siùⁿ	martian	34
-mé-st	mashed	34
+mé-s	mashed	34
 mak-sàm	maxim	34
 me̍k-tá-nò͘-ts	mcdonalds	34
 mé-lān-kha-lì	melancholy	34
 mi-tī-o͘-lī-lá-chī-khò͘	meteorological	34
-mī-s-plé-st	misplaced	34
+mī-s-plé-s	misplaced	34
 mí-s-tì	misty	34
 má-tā-fai-èng	modifying	34
 mó͘-ìn-s	moines	34
@@ -14806,7 +14806,7 @@ khúi-ts	quits	34
 láin-fo͘-lì-st	rainforest	34
 lí-pón	reborn	34
 let-tì-s	reddish	34
-lī-fó͘-pì-st	refurbished	34
+lī-fó͘-pì-s	refurbished	34
 li-phō͘-khá-siàn-s	repercussions	34
 lī-phlín	reprint	34
 lé-s-tlum	restroom	34
@@ -14829,7 +14829,7 @@ sī-bén-tek-s	semantics	34
 set-tò͘-s	settles	34
 séⁿ-lì-s	shameless	34
 sió-thaim	showtime	34
-sái-làn-st	silenced	34
+sái-làn-s	silenced	34
 sí-nò͘	sinner	34
 s-ké-lā-tò͘	skeletal	34
 s-ké-lā-tàn-s	skeletons	34
@@ -14947,7 +14947,7 @@ im-phlín	imprint	34
 in-khlī-bén-tò͘	incremental	34
 in-tī-phén-tàn-s	independents	34
 ín-fān-sì	infancy	34
-in-fiú-st	infused	34
+in-fiú-s	infused	34
 in-hip-pā-tò͘	inhibitor	34
 i-ní-sī-e-tèng	initiating	34
 ín-chā-lèng	injuring	34
@@ -14977,7 +14977,7 @@ ní-lò͘	nearer	34
 a̍p-nak-sì-s	obnoxious	34
 ó͘-fā-nì-ch	orphanage	34
 ó͘-vō͘-si-èng	overseeing	34
-phó͘-st	paused	34
+phó͘-s	paused	34
 phén	penned	34
 phó͘-phā-thle-tò͘-s	perpetrators	34
 fí-pì	phoebe	34
@@ -15111,7 +15111,7 @@ hái-plit-s	hybrids	34
 āi-tén-tā-fai-ā-pò͘	identifiable	34
 i-lit-tā-lit	illiterate	34
 i-mak-khiū-lit	immaculate	34
-ím-phlī-vai-st	improvised	34
+ím-phlī-vai-s	improvised	34
 in-khlā-né-siùⁿ	inclination	34
 in-fé-s-tit	infested	34
 in-só͘-chàn-s	insurgents	34
@@ -15154,7 +15154,7 @@ phō͘-khá-siùⁿ	percussion	34
 phek-bàn	pigment	34
 phá-phiā-lì-st	populist	34
 phó͘-lì-s	porous	34
-phlí-cht	preached	34
+phlí-ch	preached	34
 phlī-tek-tì-v	predictive	34
 phlú-s	proofs	34
 phó͘-sì-s	pulses	34
@@ -15168,7 +15168,7 @@ lé-lek	relic	34
 lī-tha̍t	retard	34
 li-ū-nái-t	reunite	34
 lī-iú-s	reuse	34
-lí-kt	risked	34
+lí-k	risked	34
 ló͘-toe	roadway	34
 lá-s-tek	rustic	34
 sé-nī-the-lì	sanitary	34
@@ -15207,7 +15207,7 @@ thlén-jiàn	transient	34
 thlāi-ám-fàn	triumphant	34
 ám-phai-ò͘	umpire	34
 án-pón	unborn	34
-an-tī-s-khló͘-st	undisclosed	34
+an-tī-s-khló͘-s	undisclosed	34
 ān-tán	undone	34
 ān-ho̍t	unheard	34
 vén-tèng	vending	34
@@ -15237,7 +15237,7 @@ e-tlī-piú-siùⁿ	attribution	34
 pé-fò͘-t	baffled	34
 pai-ō͘-khé-mā-s-tlì	biochemistry	34
 pa̍p	bop	34
-plí-cht	breached	34
+plí-ch	breached	34
 pó͘	burr	34
 kha̍p-s	carbs	34
 khe-vā-lí-s	cavaliers	34
@@ -15367,7 +15367,7 @@ s-pé-s-si̍p	spaceship	34
 s-pá-s	sparse	34
 s-pí-nò͘	spinner	34
 s-tí-mò͘	steamer	34
-sap-sī-tai-st	subsidized	34
+sap-sī-tai-s	subsidized	34
 sak-siùⁿ	suction	34
 sán-flau-ò͘	sunflower	34
 sa-phlā-bén-tā-lì	supplementary	34
@@ -15404,14 +15404,14 @@ e̍t-mi-nī-s-tlé-siàn-s	administrations	34
 é-chā-the-tit	agitated	34
 ā-nú-ūi-tì	annuity	34
 ā-phlái-àn-s	appliance	34
-ā-láu-st	aroused	34
+ā-láu-s	aroused	34
 ā-só͘-tèng	asserting	34
 é-s-tlò͘-s	astros	34
 ō͘-then-tā-khé-siùⁿ	authentication	34
 ā-óe-khàn	awaken	34
 é-jiò	azure	34
 pet-sai-t	bedside	34
-pī-sí-cht	besieged	34
+pī-sí-ch	besieged	34
 pāi-á-lā-chì-st	biologist	34
 pló͘-cha̍p	blowjob	34
 pó͘-ī-lò͘-s	boilers	34
@@ -15460,9 +15460,9 @@ e̍k-sí-tēng-lì	exceedingly	34
 e̍k-sé-sī-v-lì	excessively	34
 fé-k	faked	34
 fám-len	farmland	34
-fé-cht	fetched	34
+fé-ch	fetched	34
 fí-slì	fiercely	34
-flé-st	flashed	34
+flé-s	flashed	34
 fá-s-tā-lèng	fostering	34
 fó͘-thín-s	fourteenth	34
 flán-lain	frontline	34
@@ -15487,7 +15487,7 @@ hán-s	hunts	34
 ai-tī-á-lā-chì-s	ideologies	34
 ek-nái-t	ignite	34
 i-lu-mā-né-siùⁿ	illumination	34
-im-phá-v-lì-st	impoverished	34
+im-phá-v-lì-s	impoverished	34
 im-phlá-phō͘-lì	improperly	34
 in-chí-nì-s	ingenious	34
 in-khōa-jí-siùⁿ	inquisition	34
@@ -15547,10 +15547,10 @@ slé-bèng	slamming	34
 slé	slay	34
 s-mú-lò͘	smoother	34
 s-pí-ò-s	spills	34
-s-té-ft	staffed	34
+s-té-f	staffed	34
 s-tám-pā-lèng	stumbling	34
 s-tán-s	stunts	34
-sá-mā-lai-st	summarized	34
+sá-mā-lai-s	summarized	34
 thak-khò͘-t	tackled	34
 thé-kho͘-f	takeoff	34
 the̍t	tat	34
@@ -15597,7 +15597,7 @@ plá-sàm-s	blossoms	33
 pa̍k	bog	33
 pām-pat-bàn	bombardment	33
 pó͘-tō͘-lain	borderline	33
-pa̍k-st	boxed	33
+pa̍k-s	boxed	33
 pláu-s	brows	33
 páng-kā-lo͘	bungalow	33
 pó͘-klò͘	burglar	33
@@ -15639,7 +15639,7 @@ fō͘-sí-ā-pò͘	foreseeable	33
 flén-ch-bèn	frenchman	33
 fiúm-s	fumes	33
 ká-not	garnered	33
-klé-st	glazed	33
+klé-s	glazed	33
 há-tu̍t	hardwood	33
 hái-nì-s	highness	33
 hái-ks	hikes	33
@@ -15671,7 +15671,7 @@ lúm	loom	33
 lú-tā-khlì-s	ludicrous	33
 mé-s	maize	33
 mé-lì-s	malice	33
-má-chā-nā-lai-st	marginalized	33
+má-chā-nā-lai-s	marginalized	33
 me̍k-mé-àn	mcmahon	33
 mái-ō͘-s-ton-s	milestones	33
 mí-lèng	milling	33
@@ -15698,7 +15698,7 @@ phí-s-tàn-s	pistons	33
 phí-chhì-s	pizzas	33
 phá-phiā-lì-s	populace	33
 phlái-sì	pricey	33
-phlái-st	prized	33
+phlái-s	prized	33
 phló͘-fai-lèng	profiling	33
 phlā-klé-sì-s	progressives	33
 phlám-s	prompts	33
@@ -15706,7 +15706,7 @@ phla-phā-ké-siùⁿ	propagation	33
 sai-khā-té-lek	psychedelic	33
 khoái-ā-tò͘	quieter	33
 lé-tī-e-tò͘	radiator	33
-lén-tā-mai-st	randomized	33
+lén-tā-mai-s	randomized	33
 lé-phì-s	rapists	33
 lek-tò͘	rector	33
 lī-tím	redeemed	33
@@ -15814,7 +15814,7 @@ tlém	dreamt	33
 tán	dun	33
 í-lì	eerie	33
 ī-lek-tèng	electing	33
-ēn-lé-cht	enraged	33
+ēn-lé-ch	enraged	33
 én-vā-lo͘-ps	envelopes	33
 ī-ló͘-tit	eroded	33
 é-s-tā-me-tèng	estimating	33
@@ -15889,13 +15889,13 @@ phé-s-tò͘-s	pastors	33
 phé-thā-chàn-s	pathogens	33
 phé-nā-thle-tèng	penetrating	33
 phō͘-sóe-jiùⁿ	persuasion	33
-fé-st	phased	33
+fé-s	phased	33
 phle̍t	plaid	33
 phlé-pa̍k	playback	33
 phlá-s	plush	33
 phō͘-thlé-èng	portraying	33
 phō͘-thlé-s	portrays	33
-phlak-tì-st	practised	33
+phlak-tì-s	practised	33
 phlé-sā-tàn-s	precedence	33
 phlī-fá-lèng	preferring	33
 phlí-viu-s	previews	33
@@ -15941,7 +15941,7 @@ thó͘-s-tò͘	toaster	33
 thlep-pò͘	treble	33
 thó͘-khō͘-ì-s	turquoise	33
 o͘-tlī-vái-ā-lit	ultraviolet	33
-an-pái-ì-st	unbiased	33
+an-pái-ì-s	unbiased	33
 ān-khé-nì	uncanny	33
 án-tō͘-to̍k	underdog	33
 ān-fó͘-tèng	unfolding	33
@@ -16008,7 +16008,7 @@ ti-sē-tī-s-fak-siùⁿ	dissatisfaction	33
 ī-lek-tì-v	elective	33
 ī-mit-tit	emitted	33
 īn-té-vò͘-s	endeavors	33
-ēn-slé-vt	enslaved	33
+ēn-slé-v	enslaved	33
 én	ent	33
 én-tlīn-sì-s	entrances	33
 e-s-kā-lé-siùⁿ	escalation	33
@@ -16020,7 +16020,7 @@ fa̍k	fag	33
 fé-vò͘-s	favours	33
 fí-ò͘	fil	33
 flí-tèng	fleeting	33
-flá-lì-st	flourished	33
+flá-lì-s	flourished	33
 fó͘-fit	forfeit	33
 fó͘-chèng	forging	33
 fáun-tlì	foundry	33
@@ -16107,14 +16107,14 @@ s-kám-pa̍k	scumbag	33
 sím-s	seams	33
 sí-jèng	seizing	33
 sā-lek-tī-v-lì	selectively	33
-sén-st	sensed	33
+sén-s	sensed	33
 sle̍t	shred	33
 sái-t-lain	sideline	33
 sái-t-lain-s	sidelines	33
 sīm-phlí-s-tek	simplistic	33
 s-ké-tò͘	skater	33
 s-pá-lèng	spawning	33
-s-té-pā-lai-st	stabilized	33
+s-té-pā-lai-s	stabilized	33
 s-té-s	stares	33
 s-tí-bèng	steaming	33
 sap-s-tā-thu-ts	substitutes	33
@@ -16126,7 +16126,7 @@ súi-tò͘	sweeter	33
 sí-lā-pò͘	syllable	33
 sí-nit	synod	33
 thé-khā-oe	takeaway	33
-thí-st	teased	33
+thí-s	teased	33
 thí-s	tees	33
 thé-s-kò͘	tesco	33
 thó͘-èng	towing	33
@@ -16163,11 +16163,11 @@ plí-s	briefs	33
 khén-sā-lèng	cancelling	33
 khé-lèng	canning	33
 khep-phā-tā-lì-s	capitalists	33
-khet-tā-kā-lai-st	categorized	33
+khet-tā-kā-lai-s	categorized	33
 chhá-phò͘	chopper	33
 khló͘-mā-jo͘--m̄-s	chromosomes	33
 chháng-khì	chunky	33
-khlé-st	classed	33
+khlé-s	classed	33
 khlo̍k-s	clerks	33
 khō͘-hí-sì-v	cohesive	33
 khā-bén-to͘	commando	33
@@ -16204,12 +16204,12 @@ tán-chàn-s	dungeons	33
 ēn-khó͘-tit	encoded	33
 īn-klé-vèng	engraving	33
 ēn-hén-sì-s	enhances	33
-ēn-thlén-cht	entrenched	33
+ēn-thlén-ch	entrenched	33
 e̍k-s-plé-nā-tho͘-lì	explanatory	33
 ek-s-tlé-mī-jàm	extremism	33
 fé-lì-s	fairies	33
 fī-ō͘-thlé-siùⁿ	filtration	33
-fái-nā-lai-st	finalized	33
+fái-nā-lai-s	finalized	33
 fla̍k	flagged	33
 flí-ts	fleets	33
 fú-lèng	fooling	33
@@ -16446,11 +16446,11 @@ phet-tō͘-fāi-ò͘	pedophile	33
 phep-thai-t	peptide	33
 phō͘-fek-tit	perfected	33
 phā-lí-fā-lì	periphery	33
-phé-lì-st	perished	33
+phé-lì-s	perished	33
 fí-jī-sì-s	physicists	33
 phek-kì	piggy	33
 phái-lèng	piling	33
-phó͘-lā-lai-st	polarized	33
+phó͘-lā-lai-s	polarized	33
 phó͘-tò͘-s	portals	33
 phli-tī-thó͘-bìn	predetermined	33
 phlé-lu-t	prelude	33
@@ -16498,7 +16498,7 @@ thak-sàn	toxin	33
 thlé-t-ma̍k-s	trademarks	33
 thái-phò͘	typo	33
 ān-í-khò͘	unequal	33
-ān-lī-já-ò-vt	unresolved	33
+ān-lī-já-ò-v	unresolved	33
 ān-s-pé-sā-fai-t	unspecified	33
 vē-khé-tit	vacated	33
 vā-ní-siùⁿ	venetian	33
@@ -16557,7 +16557,7 @@ khlám-pā-lèng	crumbling	33
 khó͘-tī-ve-tèng	cultivating	33
 táng-kā-lèng	dangling	33
 té-te-vò͘	daredevil	33
-tī-sén-tlī-lai-st	decentralized	33
+tī-sén-tlī-lai-s	decentralized	33
 tī-no͘-mā-né-siàn-s	denominations	33
 tī-nó͘-t	denote	33
 tí-tha̍k-s	detox	33
@@ -16609,7 +16609,7 @@ chá-s-tā-fai-èng	justifying	33
 khé-ō͘-vìn	kelvin	33
 khí-ū-o̍t	keyword	33
 lé-pā-lò͘-s	laborers	33
-lé-st	laced	33
+lé-s	laced	33
 lé-bàn-s	lemons	33
 léng-khān-si	lincolnshire	33
 lái-phit	lipid	33
@@ -16756,7 +16756,7 @@ khló͘-t	crawled	33
 khó͘-mā-ne-tèng	culminating	33
 khat-tò͘-s	cutters	33
 té	dae	33
-té-st	dashed	33
+té-s	dashed	33
 té-sā-mò͘	decimal	33
 tī-fén-sī-v-lì	defensively	33
 tī-fáng	defunct	33
@@ -16778,7 +16778,7 @@ i-lek-thlá-nī-khā-li	electronically	33
 én-tlī-phì	entropy	33
 ī-phit-tā-mì	epitome	33
 ī-s-tím	esteemed	33
-e̍k-s-khiú-st	excused	33
+e̍k-s-khiú-s	excused	33
 ek-s-tlī-tí-siùⁿ	extradition	33
 ái-sai-t	eyesight	33
 fái-t	fide	33
@@ -16800,7 +16800,7 @@ hā-lé-s	harass	33
 hú-tit	hooded	33
 hó͘-lit	horrid	33
 im-phlak-tī-khò͘	impractical	33
-ín-tek-st	indexed	33
+ín-tek-s	indexed	33
 in-sā-khiú-lī-tì-s	insecurities	33
 in-tō͘-chhéⁿ-chā-pò͘	interchangeable	33
 in-tā-lap-tèng	interrupting	33
@@ -16810,7 +16810,7 @@ cho̍k-s	jerks	33
 chó͘-k	joked	33
 ló͘-lì-s	lawless	33
 lé-f-tì-s	leftists	33
-lí-kā-lai-st	legalized	33
+lí-kā-lai-s	legalized	33
 lek-kèng-s	leggings	33
 lí-chàn-s	legions	33
 lé-vò͘-t	leveled	33
@@ -16863,7 +16863,7 @@ s-kén-tā-lì-s	scandalous	33
 sí-jā-lèng	seasoning	33
 sī-khiú-lì	securely	33
 siep-pì	shabby	33
-sió-khe-st	showcased	33
+sió-khe-s	showcased	33
 sái-tèng-s	sightings	33
 sái-nì-s	sinus	33
 s-ki̍t	skid	33
@@ -16893,7 +16893,7 @@ an-e̍k-s-pléⁿ	unexplained	33
 an-īn-thén-tit	unintended	33
 ān-bén	unmanned	33
 ā-nó͘	uno	33
-ān-sá-ò-vt	unsolved	33
+ān-sá-ò-v	unsolved	33
 an-se̍k-sé-s-fā-lì	unsuccessfully	33
 ap-the-k	uptake	33
 vén-tì-ch	vantage	33
@@ -16916,7 +16916,7 @@ e-f-tō͘-lún-s	afternoons	33
 áng-kò͘-t	angled	33
 ēn-thé-nì-s	antennas	33
 ā-só͘-siàn-s	assertions	33
-ā-s-tá-nì-st	astonished	33
+ā-s-tá-nì-s	astonished	33
 ā-té-sā-tì	audacity	33
 pén-cho͘	banjo	33
 pā-pé-lek	barbaric	33
@@ -16947,12 +16947,12 @@ khlú-sā-fai-t	crucified	33
 khá-s-tā-mai-s	customize	33
 té-sèng	dashing	33
 tī-phat-mé-nò͘	departmental	33
-tī-phó͘-st	deposed	33
+tī-phó͘-s	deposed	33
 tá-mà	dharma	33
 tāi-é-lī-sì-s	dialysis	33
 tī-s-khló͘-jiò-s	disclosures	33
 tí-s-tò͘	distal	33
-tí-cht	ditched	33
+tí-ch	ditched	33
 tī-ví-jiā-nò͘	divisional	33
 tak-mà	dogma	33
 tó͘-ì	doi	33
@@ -16972,7 +16972,7 @@ fái-phau-ò͘	firepower	33
 fe̍k-sé-siùⁿ	fixation	33
 fláng	flanked	33
 flet-tò͘	flatter	33
-flá-st	flushed	33
+flá-s	flushed	33
 fó͘-mā-tì-v	formative	33
 fle̍t	fret	33
 flīn-thí-s	frontiers	33
@@ -17025,7 +17025,7 @@ né-fiù-s	nephews	33
 nó͘-vā-s-lì	nervously	33
 nái-t-thaim	nighttime	33
 lān-lí-ni-ò͘	nonlinear	33
-nó͘-mā-lai-st	normalized	33
+nó͘-mā-lai-s	normalized	33
 lám-pā-lèng	numbering	33
 áu-thoe	outweigh	33
 phe-lī-sit-tek	parasitic	33
@@ -17123,7 +17123,7 @@ pái-sàn	bison	33
 pla̍k	blacked	33
 plak-s-mi-s	blacksmith	33
 pláng-s	blanks	33
-pléⁿ-oa-st	brainwashed	33
+pléⁿ-oa-s	brainwashed	33
 plá-thò͘	brothel	33
 pā-lí-tò͘	burrito	33
 pái-ts	bytes	33
@@ -17133,7 +17133,7 @@ khá-tā-lì-ch	cartilage	33
 khé-s-kit	casket	33
 khlé-bàn-s	claimants	33
 khlén-lī-nì-s	cleanliness	33
-khló͘-st	clothed	33
+khló͘-s	clothed	33
 khó͘-lì	coli	33
 khā-lái-tit	collided	33
 khá-bān-the-lì-s	commentaries	33
@@ -17165,14 +17165,14 @@ tā-mé-s-tī-khlì	domestically	33
 ēn-tó͘-s-bàn-s	endorsements	33
 ī-khóe-tò͘	equator	33
 é-s-chū-oe-lì	estuary	33
-é-cht	etched	33
+é-ch	etched	33
 ī-thó͘-nā-lì	eternally	33
 e̍k-sái-s	excise	33
 e̍k-s-pé-ò͘	expel	33
 e̍k-s-pó͘-jiò-s	exposures	33
 fé-sit-s	facets	33
 fe̍t	fad	33
-flé-cht	fledged	33
+flé-ch	fledged	33
 fó͘-s-fā-lì	forcefully	33
 fó͘-klaun	foreground	33
 fláun	frown	33
@@ -17185,7 +17185,7 @@ kló͘-ìn	groin	33
 kláun-tèng	grounding	33
 kán-phau-tò͘	gunpowder	33
 hém-phò͘	hamper	33
-hé-cht	hatched	33
+hé-ch	hatched	33
 hí-lek-s	helix	33
 hé-lō͘-i-jàm	heroism	33
 hai-lá-khā-khò͘	hierarchical	33
@@ -17223,7 +17223,7 @@ mi-s-tí-liā-s-lì	mysteriously	33
 né-v	nav	33
 lān-fek-siùⁿ	nonfiction	33
 láun-s	nouns	33
-nú-oàn-st	nuanced	33
+nú-oàn-s	nuanced	33
 ā-khá-līn-sì-s	occurrences	33
 o̍p	orb	33
 ō͘-khé-s-tlī-ò͘	orchestral	33
@@ -17255,7 +17255,7 @@ lī-fó͘-bèng	reforming	33
 lī-ló͘-t	reload	33
 lī-miu-nā-lé-siùⁿ	remuneration	33
 lé-phlī-khe-tit	replicated	33
-lī-phlé-st	repressed	33
+lī-phlé-s	repressed	33
 lī-phiú-tit	reputed	33
 lī-jái-lèng	resigning	33
 lī-s-tléⁿ-s	restraints	33
@@ -17266,7 +17266,7 @@ s-ké-nò͘-s	scanners	33
 sí-khlī-tì-v	secretive	33
 set-tā-bàn-s	sediments	33
 sā-lī-thó͘-lìn	serotonin	33
-só͘-vì-st	serviced	33
+só͘-vì-s	serviced	33
 sió-tì	shorty	33
 sí-ō͘-khì	silky	33
 slé-èng	slaying	33
@@ -17368,7 +17368,7 @@ tī-phén-tā-pò͘	dependable	32
 tī-thí-liā-le-tèng	deteriorating	32
 tek-he̍t	dickhead	32
 tī-s-ā-klí-s	disagrees	32
-í-st	eased	32
+í-s	eased	32
 í-jèng	easing	32
 ái-t	eid	32
 e-lā-vé-siàn-s	elevations	32
@@ -17463,7 +17463,7 @@ phán-tit-s	pundits	32
 khúi-ot	quilt	32
 lep-phèng	rapping	32
 lí-s	rees	32
-lī-flé-st	refreshed	32
+lī-flé-s	refreshed	32
 lí-chān-sì	regency	32
 lep-tāi-ò͘	reptile	32
 lé-s-khiu-s	rescues	32
@@ -17521,13 +17521,13 @@ ia̍t-s	yachts	32
 ié-op	yelp	32
 e̍p	abt	32
 e-fō͘-mé-siùⁿ	affirmation	32
-ā-mé-st	amassed	32
+ā-mé-s	amassed	32
 é-ó͘-é-ò͘	aol	32
 é-phí-sí	apc	32
 ā-phí-s	apiece	32
 ā-phó͘-t	appalled	32
 ā-phlí-sī-e-tì-v	appreciative	32
-á-cht	arched	32
+á-ch	arched	32
 ā-sén	ascend	32
 pén-tì-ch	bandage	32
 pāi-á-lā-chì-s	biologists	32
@@ -17575,7 +17575,7 @@ tla̍k	drugged	32
 ēn-tó͘-sèng	endorsing	32
 ī-nek-mà	enigma	32
 ī-khúi-vā-làn-s	equivalents	32
-ē-s-tléⁿ-cht	estranged	32
+ē-s-tléⁿ-ch	estranged	32
 iū-fó͘-lià	euphoria	32
 fái-ōa-ò͘	firewall	32
 flet-tot	flattered	32
@@ -17650,7 +17650,7 @@ phā-thó͘-nī-tì	paternity	32
 phe-tlī-á-khò͘	patriarchal	32
 phí-èng	peeing	32
 phí-lèng	peeling	32
-phó͘-cht	perched	32
+phó͘-ch	perched	32
 phit-tā-fò͘	pitiful	32
 phlé-thā-lì	plethora	32
 phlū-thó͘-liàm	plutonium	32
@@ -17700,7 +17700,7 @@ s-té-liàn	stallion	32
 s-tep-fa-lò͘	stepfather	32
 s-tláng-kò͘-t	strangled	32
 sí-lā-pò͘-s	syllables	32
-sín-thī-sai-st	synthesized	32
+sín-thī-sai-s	synthesized	32
 thep-phā-s-tlì	tapestry	32
 thé-phèng	taping	32
 thén-tō͘-nì-s	tenderness	32
@@ -17719,7 +17719,7 @@ thó͘-khì-s	turkeys	32
 ān-ló͘-t	unload	32
 ān-ló͘-tèng	unloading	32
 ān-ma̍k	unmarked	32
-ān-lī-lí-st	unreleased	32
+ān-lī-lí-s	unreleased	32
 ap-khi-p	upkeep	32
 ón	urn	32
 ví-chò͘	vigil	32
@@ -17784,7 +17784,7 @@ tī-slái-ks	dislikes	32
 tá-mī-no͘	domino	32
 táun-klé-t	downgrade	32
 tlí-mì	dreamy	32
-tlén-cht	drenched	32
+tlén-ch	drenched	32
 tló͘-it	droid	32
 tú-ks	dukes	32
 tá-mì-s	dummies	32
@@ -17957,7 +17957,7 @@ pé-s	bathe	32
 pī-het-tit	beheaded	32
 pó͘-s-tit	boasted	32
 pá-lo͘-s	boroughs	32
-plí-st	breathed	32
+plí-s	breathed	32
 pló͘-tì	brodie	32
 khā-lé-mī-tì	calamity	32
 khá-pā-ne-t	carbonate	32
@@ -17988,7 +17988,7 @@ khó͘-vā-chò͘	curvature	32
 sái-pok	cyborg	32
 té-s	dares	32
 tī-flek-siùⁿ	deflection	32
-tī-s-pái-st	despised	32
+tī-s-pái-s	despised	32
 tái-ā-lo̍k-s	dialogues	32
 tī-s-ká-lī-chèng	discouraging	32
 tī-s-tí-lā-lì	distillery	32
@@ -18110,7 +18110,7 @@ sáu-s-paun	southbound	32
 s-pe-sā-fí-sā-tì	specificity	32
 s-ko̍t	squirt	32
 s-tú-o̍t-si̍p	stewardship	32
-s-tí-cht	stitched	32
+s-tí-ch	stitched	32
 s-tá-phì-ch	stoppage	32
 s-tó͘-lī-lain-s	storylines	32
 s-tlé-lèng	straining	32
@@ -18129,7 +18129,7 @@ thlái-àm-s	triumphs	32
 ān-pló͘-khàn	unbroken	32
 ān-set-tò͘-t	unsettled	32
 ān-vé-lèng	unveiling	32
-vó͘-st	versed	32
+vó͘-s	versed	32
 úi-f	whiff	32
 óa-phèng	whopping	32
 úi-ot	wilt	32
@@ -18137,7 +18137,7 @@ a̍p-só͘-tā-tì	absurdity	32
 ā-chhí-vā-pò͘	achievable	32
 et-vō͘-se-lì-s	adversaries	32
 é-ō͘-khā-mì	alchemy	32
-ém-pu-st	ambushed	32
+ém-pu-s	ambushed	32
 e-nā-thá-mī-khò͘	anatomical	32
 én-tā-chiùⁿ	antigen	32
 ep-phā-s-tó͘-lek	apostolic	32
@@ -18153,7 +18153,7 @@ pái-ò͘	bile	32
 pai-ō͘-khé-mī-khò͘	biochemical	32
 ple̍t	bled	32
 pó͘-nò͘	boner	32
-pá-cht	botched	32
+pá-ch	botched	32
 páu-ts	bouts	32
 pláu-nì	brownie	32
 pá-nì-s	bunnies	32
@@ -18267,7 +18267,7 @@ phláim-thaim	primetime	32
 phló͘-pèng	probing	32
 phlī-lóng	prolong	32
 phló͘-pheⁿ	propane	32
-phá-plī-sai-st	publicized	32
+phá-plī-sai-s	publicized	32
 phiú-lì-st	purest	32
 phi-vi-sí	pvc	32
 khiú-s	queues	32
@@ -18318,9 +18318,9 @@ tho͘-the-lī-thé-liàn	totalitarian	32
 thlém	tramp	32
 thlēn-jí-s-tò͘	transistor	32
 thlēn-slú-sàn	translucent	32
-thlé-st	trashed	32
+thlé-s	trashed	32
 thla̍t	trot	32
-ān-pé-làn-st	unbalanced	32
+ān-pé-làn-s	unbalanced	32
 an-fé-vā-lī-pò͘	unfavorable	32
 an-īn-thén-siā-nā-lì	unintentionally	32
 iū-ní-k-nì-s	uniqueness	32
@@ -18383,7 +18383,7 @@ tī-fó͘	defer	32
 tī-fo͘-lī-s-té-siùⁿ	deforestation	32
 tī-mí-nò͘	demeanor	32
 tī-phló͘-lī-pò͘	deplorable	32
-tī-léⁿ-cht	deranged	32
+tī-léⁿ-ch	deranged	32
 tī-thó͘-chàn	detergent	32
 tī-thú	detour	32
 tí-f	diff	32
@@ -18511,7 +18511,7 @@ s-tón-ch	staunch	32
 s-tí-f-nì-s	stiffness	32
 sóe-t	swayed	32
 sú-p	swoop	32
-séng-khlī-nai-st	synchronized	32
+séng-khlī-nai-s	synchronized	32
 thé-lì	telly	32
 thén-tā-khò͘-s	tentacles	32
 the-lī-phiú-tek-s	therapeutics	32
@@ -18530,7 +18530,7 @@ iū-thén-sò͘-s	utensils	32
 vó͘-ts	vaults	32
 vō͘-khé-siùⁿ	vocation	32
 vó͘-ts	volts	32
-óe-cht	waged	32
+óe-ch	waged	32
 ū-ó͘-mì-st	warmest	32
 oén-thó͘-s	wentworth	32
 ú-p	whoop	32
@@ -18559,7 +18559,7 @@ plé-nò͘	brainer	32
 plé-khā-oe	breakaway	32
 plé-k-taun-s	breakdowns	32
 plé-s-lì-s	breathless	32
-plí-ft	briefed	32
+plí-f	briefed	32
 pláu-nì-s	brownies	32
 pláu-jò͘-s	browsers	32
 plū-nái	brunei	32
@@ -18613,7 +18613,7 @@ ep-phek	epoch	32
 e̍k-jé-chā-le-t	exaggerate	32
 e̍k-jé-chā-le-tèng	exaggerating	32
 e̍k-sé-ot	excelled	32
-e̍k-s-téng-kùi-st	extinguished	32
+e̍k-s-téng-kùi-s	extinguished	32
 fé-tit	fated	32
 fém	femme	32
 fái-pò͘-s	fibres	32
@@ -18678,7 +18678,7 @@ nat-tì	nutty	32
 áu-s-tit	ousted	32
 phé-ō͘-phā-pò͘	palpable	32
 phe-lī-met-tek	paramedic	32
-phé-cht	patched	32
+phé-ch	patched	32
 pho̍k	perk	32
 phō͘-phé-chā-oe-t	perpetuate	32
 phō͘-vó͘-s	perverse	32
@@ -18744,7 +18744,7 @@ tháu-tit	touted	32
 thlé-sò͘	tracer	32
 thlēn-s-pó͘-tò͘	transporter	32
 án-tō͘-ko͘-s	undergoes	32
-ā-nó͘-st	unearthed	32
+ā-nó͘-s	unearthed	32
 iú-nā-fo͘--m̄-lì	uniformly	32
 ān-khóa-lī-fai-t	unqualified	32
 ān-khóe-s-chā-nā-plì	unquestionably	32
@@ -18783,7 +18783,7 @@ pé-sk	basque	32
 pek-kì	biggie	32
 pek-kit	bigot	32
 pó͘-à	boa	32
-plén-cht	branched	32
+plén-ch	branched	32
 plú-s	bruise	32
 plú-jèng	bruising	32
 pá-fit	buffett	32
@@ -18804,7 +18804,7 @@ khla̍k	clocked	32
 khó͘-s-tò͘-s	coasters	32
 khá-lò͘-s	collars	32
 khām-phó͘-jiò	composure	32
-khām-phiú-tā-lai-st	computerized	32
+khām-phiú-tā-lai-s	computerized	32
 khān-khó͘	concur	32
 khān-vé-èng	conveying	32
 khó͘-not	cornered	32
@@ -18922,7 +18922,7 @@ sláng-k	shrunk	32
 sit-tò͘	sitter	32
 sek-sò͘-s	sixers	32
 slén	slant	32
-slé-st	slashed	32
+slé-s	slashed	32
 slí-phlì-s	sleepless	32
 sló͘	slur	32
 s-nó͘-po͘	snowball	32
@@ -18997,7 +18997,7 @@ só͘-khò͘-t	circled	32
 só͘-khiā-le-t	circulate	32
 khló͘-chī-bàn	clergyman	32
 khlái-mò͘	climber	32
-khlín-cht	clinched	32
+khlín-ch	clinched	32
 khlá-chèng	clutching	32
 kha-lā-sí-àm	coliseum	32
 khó͘--m̄-s	combs	32
@@ -19028,7 +19028,7 @@ té-sā-lit	desolate	32
 tī-váu-ò͘	devour	32
 tek-kò͘	digger	32
 tī-s-á-mā-bàn	disarmament	32
-tī-s-klé-st	disgraced	32
+tī-s-klé-s	disgraced	32
 tī-sá-nā-s-tì	dishonesty	32
 tāi-vó͘-chàn-s	divergence	32
 tā-mé-s-tā-khe-tit	domesticated	32
@@ -19051,11 +19051,11 @@ fut-no͘-t	footnote	32
 fá-s-tot	fostered	32
 fó͘-thì-st	furthest	32
 ká-nit	garnet	32
-klén-st	glanced	32
+klén-s	glanced	32
 klé-p-flu-t	grapefruit	32
 klé-t	grate	32
 klé-haun	greyhound	32
-kló͘-st	grossed	32
+kló͘-s	grossed	32
 chím-s	gyms	32
 hé-tle-sò͘	hairdresser	32
 hat-nì-s	hardness	32
@@ -19112,7 +19112,7 @@ phlak-sā-mò͘	proximal	32
 lē-phó͘	rapport	32
 lep-chò͘	rapture	32
 lé-siùⁿ	ration	32
-lé-vì-cht	ravaged	32
+lé-vì-ch	ravaged	32
 lī-khā-ne̍k	reconnect	32
 lek-tā-fai	rectify	32
 lái-vō͘-lì-s	rivalries	32
@@ -19124,7 +19124,7 @@ s-ké-lī-ì-st	scariest	32
 siú-mò͘	schumer	32
 s-klín-lai-tò͘	screenwriter	32
 sek-khān-tit	seconded	32
-sī-tú-st	seduced	32
+sī-tú-s	seduced	32
 séⁿ	seine	32
 sió	shawl	32
 sí-lèng	shilling	32
@@ -19147,7 +19147,7 @@ thá-jen	tarzan	32
 thí-s	teas	32
 thím-pò͘-s	timbers	32
 thó͘-ben-tit	tormented	32
-thló͘-mā-thai-st	traumatized	32
+thló͘-mā-thai-s	traumatized	32
 thúing-khò͘	twinkle	32
 ān-chhá-tit	uncharted	32
 an-fō͘-sín	unforeseen	32
@@ -19190,7 +19190,7 @@ pá-tā-lèng	bottling	32
 plé-sò͘	brasil	32
 pá-chī-the-lì	budgetary	32
 pá-sā-lèng	bustling	32
-khep-phī-tā-lai-st	capitalized	32
+khep-phī-tā-lai-s	capitalized	32
 kha̍t	carte	32
 khé-vān-tì-s	cavendish	32
 chhí-li-tèng	cheerleading	32
@@ -19230,7 +19230,7 @@ tái-nā-mo͘	dynamo	32
 fé-pò͘	fable	32
 fā-thé-lī-tì	fatality	32
 fé-vā-lèng	favoring	32
-fén-st	fenced	32
+fén-s	fenced	32
 fái-ō͘-u̍t	firewood	32
 fut-hi-ò-s	foothills	32
 fó͘-sai-t	foresight	32
@@ -19397,9 +19397,9 @@ chhó͘	chore	32
 so͘-khām-vén	circumvent	32
 khlí-k	clique	32
 khó͘	coe	32
-khān-só͘-vt	conserved	32
+khān-só͘-v	conserved	32
 khan-tām-phlé-siùⁿ	contemplation	32
-khān-thlái-vt	contrived	32
+khān-thlái-v	contrived	32
 khā-lá-là	corolla	32
 khó͘-lī-ke-tit	corrugated	32
 khláng-khì	cranky	32
@@ -19451,7 +19451,7 @@ hé-st	hast	32
 hí-lo͘-thú	hitherto	32
 hó͘-nit	hornet	32
 hai-phō͘-pá-lek	hyperbolic	32
-im-phí-cht	impeached	32
+im-phí-ch	impeached	32
 im-phí-tàn-s	impedance	32
 in-khláin	incline	32
 eng-khiū-pé-siùⁿ	incubation	32
@@ -19479,7 +19479,7 @@ mái-khlō͘-fon-s	microphones	32
 béng-k	mink	32
 mí-s-chā-vì-s	mischievous	32
 mi-s-ān-tō͘-s-tén	misunderstand	32
-mó͘-pā-lai-st	mobilized	32
+mó͘-pā-lai-s	mobilized	32
 mā-lé-s-tit	molested	32
 má-nì-s	monies	32
 má-nā-kle-f	monograph	32
@@ -19645,7 +19645,7 @@ khan-thek-s-chhu-ò͘	contextual	31
 khan-tlī-tek-tit	contradicted	31
 khó͘-tàn	cordon	31
 khlém	cram	31
-khlé-st	crazed	31
+khlé-s	crazed	31
 khló͘-so̍t	crossword	31
 khak-khu	cuckoo	31
 khat-lì	cuddly	31
@@ -19731,7 +19731,7 @@ miú-lī-ò-s	murals	31
 né-f-tà	nafta	31
 nú-fáun	newfound	31
 láin-tì-s	nineties	31
-nó͘-st	nosed	31
+nó͘-s	nosed	31
 nú-ks	nukes	31
 ap-jō͘-vé-siā-nò͘	observational	31
 ám-pi̍t-s-bàn	ombudsman	31
@@ -19744,7 +19744,7 @@ phā-siá	pasha	31
 phi-lī-á-tī-khò͘	periodical	31
 fiú	phew	31
 phek-kha̍p-s	pickups	31
-phín-cht	pinched	31
+phín-ch	pinched	31
 phlé-tèng	plating	31
 phó͘-s-tèng-s	postings	31
 phó͘-st-me-s-tò͘	postmaster	31
@@ -19836,7 +19836,7 @@ en-tī-só͘-siò	antisocial	31
 ó͘-tī-tit	audited	31
 pé-fā-lèng	baffling	31
 pén-tit	banded	31
-pé-st	bathed	31
+pé-s	bathed	31
 pī-thlé-èng	betraying	31
 plé-khli-st	blacklist	31
 plá-khò͘-s	blockers	31
@@ -19860,10 +19860,10 @@ khan-sī-é-s	concierge	31
 kháng-klī-s-bìn	congressmen	31
 sí-nī-si-jàm	cynicism	31
 tá-khàn	darkened	31
-té-st	dazed	31
+té-s	dazed	31
 tā-pé-tā-pò͘	debatable	31
 tī-ná-mā-ne-tò͘	denominator	31
-tī-vá-ò-vt	devolved	31
+tī-vá-ò-v	devolved	31
 tái-ā-tèng	dieting	31
 tí-lā-chān-lì	diligently	31
 tái-nò͘-s	diners	31
@@ -19879,7 +19879,7 @@ e̍k-s-to͘-mā-né-siùⁿ	extermination	31
 fén-sì-t	fancied	31
 fái-ō͘-flai	firefly	31
 flō͘-thé-siùⁿ	flotation	31
-fó͘-khì-st	focussed	31
+fó͘-khì-s	focussed	31
 fó͘-lī-chèng	foraging	31
 fō͘-pi̍t-s	forbids	31
 fó͘-ū-o̍t	foreword	31
@@ -19905,7 +19905,7 @@ i-ne̍p	inept	31
 i-ne̍k-s-plí-sā-pò͘	inexplicable	31
 í-nā-ve-t	innovate	31
 in-sep-phā-lī-pò͘	inseparable	31
-in-s-tī-thú-siā-nā-lai-st	institutionalized	31
+in-s-tī-thú-siā-nā-lai-s	institutionalized	31
 in-s-tlak-tèng	instructing	31
 in-tlī-ví-nì-s	intravenous	31
 in-vé-s	invests	31
@@ -20002,7 +20002,7 @@ tháng	tung	31
 thúi-khèng	tweaking	31
 ān-plé-khā-pò͘	unbreakable	31
 an-tō͘-báin-s	undermines	31
-ān-mé-cht	unmatched	31
+ān-mé-ch	unmatched	31
 a̍p-hí-vò͘	upheaval	31
 á-phlo͘-ts	uploads	31
 vak-sā-né-siàn-s	vaccinations	31
@@ -20060,7 +20060,7 @@ chhí-s-pō͘-kò͘	cheeseburger	31
 chhó͘-lèng	churning	31
 sái-fò͘	cipher	31
 khle-lī-ne̍t	clarinet	31
-khlé-st	clashed	31
+khlé-s	clashed	31
 khám-fō͘-tit	comforted	31
 khan-tān-sé-siùⁿ	condensation	31
 khán-tò͘-s	condos	31
@@ -20085,7 +20085,7 @@ tī-ó͘-tā-lìn	deodorant	31
 tet-tā-ne-tit	detonated	31
 tī-s-ā-phó͘-īn-bàn-s	disappointments	31
 ti-s-ā-phlú-v	disapprove	31
-tá-cht	dodged	31
+tá-ch	dodged	31
 tó͘-mā-tho͘-lì	dormitory	31
 tlé-chèng	dredging	31
 é-mā-kle-tit	emigrated	31
@@ -20127,7 +20127,7 @@ háng-k	hunk	31
 āi-tén-tā-fai-ò͘	identifier	31
 in-sái-t	incite	31
 éng-khlī-bàn-s	increments	31
-in-tá-s-tliā-lai-st	industrialized	31
+in-tá-s-tliā-lai-s	industrialized	31
 in-fo̍t	inferred	31
 in-fó͘-mā-lì	informally	31
 ī-nā-lé-siùⁿ	inhalation	31
@@ -20153,7 +20153,7 @@ báin-tèng	minding	31
 mó͘-t	moat	31
 mó͘-ts	molds	31
 mó͘-tì	morty	31
-mó͘-tā-lai-st	motorized	31
+mó͘-tā-lai-s	motorized	31
 máu-s-phi-s	mouthpiece	31
 ma̍k	muck	31
 mó͘-khì	murky	31
@@ -20167,7 +20167,7 @@ nek-khī-ló͘-tiàn	nickelodeon	31
 ó͘-khit-s	orchids	31
 o͘-vō͘-klón	overgrown	31
 ó͘-vō͘-lu̍k-s	overlooks	31
-ó͘-vō͘-phlai-st	overpriced	31
+ó͘-vō͘-phlai-s	overpriced	31
 o͘-vō͘-lú-t	overruled	31
 phéⁿ-khi-lò͘-s	painkillers	31
 phé-lit	pallet	31
@@ -20180,7 +20180,7 @@ fī-lén-thlī-phì-st	philanthropist	31
 phín-tho͘	pinto	31
 phlī-tek-tò͘	predictor	31
 phlē-mí-s	premiers	31
-phlī-fé-st	professed	31
+phlī-fé-s	professed	31
 khéng	qing	31
 lí-tō͘-si̍p	readership	31
 li-ā-fó͘--m̄	reaffirmed	31
@@ -20268,7 +20268,7 @@ chhé-s-tō͘-fi-ot	chesterfield	31
 khle̍p	clapped	31
 khlé-lek-s	clerics	31
 khá-khlo͘-chì-s	cockroaches	31
-khō͘-ó͘-st	coerced	31
+khō͘-ó͘-s	coerced	31
 khā-lek-tā-pò͘-s	collectibles	31
 khān-s-pí-lī-tò͘-s	conspirators	31
 khān-s-pái-ot	conspired	31
@@ -20289,7 +20289,7 @@ tī-phek-siàn-s	depictions	31
 tī-lé-ot	derailed	31
 tí-ò͘	dill	31
 tī-s-kān-thí-niù	discontinue	31
-tī-jí-st	diseased	31
+tī-jí-s	diseased	31
 tī-s-klán-tò͘-t	disgruntled	31
 tī-s-pén-s	dispense	31
 tī-s-koa-lā-fā-khé-siùⁿ	disqualification	31
@@ -20299,7 +20299,7 @@ tá-s-tit	dusted	31
 í-khan	econ	31
 ē-nak-tèng	enacting	31
 e-ne̍k-met-tek	enigmatic	31
-ēn-ví-jì-cht	envisaged	31
+ēn-ví-jì-ch	envisaged	31
 é-s-koai	esquire	31
 é-thī-khā-lì	ethically	31
 e̍k-s-hé-ò͘	exhale	31
@@ -20349,7 +20349,7 @@ chá-ch-bàn-s	judgements	31
 khí-òn	kiln	31
 lén-to͘-nò͘	landowner	31
 let-viàn	latvian	31
-lí-vā-lì-cht	leveraged	31
+lí-vā-lì-ch	leveraged	31
 lé-vò͘-s	levers	31
 lái-la̍k	lilac	31
 láim-lai-t	limelight	31
@@ -20471,7 +20471,7 @@ a-chān-thí-liàn	argentinian	31
 ā-thé-nā-pò͘	attainable	31
 pep-khok	babcock	31
 pe-lā-lí-nà	ballerina	31
-pé-st	bashed	31
+pé-s	bashed	31
 pet-tò͘-s	batters	31
 pé-nit	bennet	31
 pī-úi-ō͘-tot	bewildered	31
@@ -20484,7 +20484,7 @@ pá-lò͘	burrow	31
 khé-ō͘-khiā-le-ts	calculates	31
 khó͘-lò͘-s	callers	31
 khém-fai-ò͘	campfire	31
-khé-st	cashed	31
+khé-s	cashed	31
 khé-s-tò͘	caster	31
 khet-tā-lì-s	catalysts	31
 khé-tot	catered	31
@@ -20571,7 +20571,7 @@ i-lí-kò͘-s	illegals	31
 im-phí-ch	impeach	31
 im-phlā-vī-jé-siùⁿ	improvisation	31
 in-tō͘-ka-vōn-bén-tò͘	intergovernmental	31
-in-tō͘-s-pó͘-st	interspersed	31
+in-tō͘-s-pó͘-s	interspersed	31
 in-vó͘-khèng	invoking	31
 ái-ō͘-lèng	ironing	31
 chā-jí-lì	jazeera	31
@@ -20711,7 +20711,7 @@ thá-s	tufts	31
 án-tō͘-lain	underlined	31
 ān-flén-lì	unfriendly	31
 iú-nā-vo͘-sì-s	universes	31
-ān-lái-sàn-st	unlicensed	31
+ān-lái-sàn-s	unlicensed	31
 an-phlī-tak-tì-v	unproductive	31
 vé-liū-pò͘-s	valuables	31
 vái-ò͘	vial	31
@@ -20784,7 +20784,7 @@ tí-sā-tàn-s	dissidents	31
 táu-t-lì-s	doubtless	31
 tlí-mò͘-s	dreamers	31
 túin-tā-lèng	dwindling	31
-ēm-pé-lì-st	embellished	31
+ēm-pé-lì-s	embellished	31
 ēm-fet-tek	emphatic	31
 en-lái-tā-lèng	enlightening	31
 ek-s-khlā-mé-siùⁿ	exclamation	31
@@ -20852,7 +20852,7 @@ mai-tā-khán-tlià	mitochondria	31
 mek-s-chò͘-s	mixtures	31
 bāng-kó͘-liàn	mongolian	31
 mat-lì	motley	31
-máu-st	mouthed	31
+máu-s	mouthed	31
 máu-èng	mowing	31
 mo͘-tī-khó͘-chā-lī-li-jàm	multiculturalism	31
 má-sò͘-s	mussels	31
@@ -20893,7 +20893,7 @@ lī-jám-siùⁿ	resumption	31
 lí-the-lèng	retailing	31
 lé-tlī-kle-t	retrograde	31
 lī-u-nā-fā-khé-siùⁿ	reunification	31
-lī-ú-st	reused	31
+lī-ú-s	reused	31
 lī-ví	revere	31
 ló͘-pò͘	robo	31
 lō͘-bén-tī-khā-lì	romantically	31
@@ -21013,7 +21013,7 @@ tú-phlī-khe-tit	duplicated	31
 ī-vó͘-ks	evokes	31
 fe̍t	fared	31
 féng-kot	fingered	31
-fí-st	fished	31
+fí-s	fished	31
 fle̍k-s	flicks	31
 fō͘-kó͘-èng	foregoing	31
 flái-tàn	frighten	31
@@ -21062,7 +21062,7 @@ mak-khā-lī-ò͘	mackerel	31
 má-ch	marge	31
 mā-sá-jì-s	massages	31
 mé-fi-ot	mayfield	31
-mé-mā-lai-st	memorized	31
+mé-mā-lai-s	memorized	31
 mā-thep-pā-lai-ts	metabolites	31
 met-tā-fí-jek-s	metaphysics	31
 mā-thek-khiā-lā-s-lì	meticulously	31
@@ -21089,7 +21089,7 @@ ak-tì-v	octave	31
 óng	ong	31
 ó͘-kā-nai-jì-s	organizes	31
 phak-khī-s-té-nì-s	pakistanis	31
-phí-nā-lai-st	penalized	31
+phí-nā-lai-s	penalized	31
 phlak-kìn-s	plugins	31
 phō͘-lé-lì-s	polaris	31
 phán-tā-lèng	pondering	31
@@ -21104,7 +21104,7 @@ phlū-tén-siò	prudential	31
 phlái	pry	31
 sai-khō͘-ā-né-lī-sì-s	psychoanalysis	31
 phá-s	puffs	31
-phó͘-cht	purged	31
+phó͘-ch	purged	31
 phó͘-phī-s-fā-lì	purposefully	31
 phō͘-sú-s	pursues	31
 lé-siā-nā-lì	rationally	31
@@ -21171,7 +21171,7 @@ vek-kàn-s	vegans	31
 vé-nā-mì-s	venomous	31
 vái-s-lō͘-ì	viceroy	31
 vit-tī-ō͘-thé-p	videotape	31
-oa̍k-st	waxed	31
+oa̍k-s	waxed	31
 óe-lò͘	wearer	31
 oe̍p-s	webs	31
 oái-tèng	whiting	31
@@ -21213,7 +21213,7 @@ khā-thú-nì-st	cartoonist	31
 khé-sā-lo͘	casserole	31
 sé-liā-lo͘-s	cellulose	31
 chha̍t	charred	31
-khó͘-liā-kle-ft	choreographed	31
+khó͘-liā-kle-f	choreographed	31
 chhón	churn	31
 só͘-khā-tlì	circuitry	31
 khlí-līn-sì-s	clearances	31
@@ -21247,7 +21247,7 @@ ek-sā-mà	eczema	31
 ē-lí-tì-st	elitist	31
 ī-mé-lèng	emailing	31
 ēm-fet-tī-khlì	emphatically	31
-īn-kó͘-ft	engulfed	31
+īn-kó͘-f	engulfed	31
 í-khoain	equine	31
 ek-s-khlu-sí-vā-tì	exclusivity	31
 ek-sì-s	exes	31
@@ -21274,12 +21274,12 @@ klet-tā-fai-èng	gratifying	31
 chím-nì-st	gymnast	31
 hé-kha̍t-s	haircuts	31
 hé-lain	hairline	31
-hén-kha-ft	handcuffed	31
+hén-kha-f	handcuffed	31
 hén-se̍t	handset	31
 hé-lō͘-èng	harrowing	31
 het-lai-lèng	headlining	31
 é-lì-s	heiress	31
-hín-cht	hinged	31
+hín-ch	hinged	31
 hó͘-s-tò͘	holster	31
 hó͘-s-bàn	horseman	31
 hiú-mā-nì-st	humanist	31
@@ -21365,7 +21365,7 @@ lá-s-tò͘-s	rosters	31
 sak-khèng	sacking	31
 s-ká-lèng	scarring	31
 s-kí-bèng	scheming	31
-s-kó͘-cht	scorched	31
+s-kó͘-ch	scorched	31
 s-kat-s-bàn	scotsman	31
 sí-t-pe-ot	seatbelt	31
 siáng-k	shank	31
@@ -21427,7 +21427,7 @@ it-tì-s	yiddish	31
 én-sā-le-lì	ancillary	31
 e-nī-s-thet-tek	anesthetic	31
 én-tā-khoe-tit	antiquated	31
-ā-phá-lā-chai-st	apologised	31
+ā-phá-lā-chai-s	apologised	31
 é-s-ka̍t	ascot	31
 ā-vó͘-s	averse	31
 pén-tī-chì-s	bandages	31
@@ -21442,7 +21442,7 @@ pú-mā-lang	boomerang	31
 plí-ò͘	brill	31
 plím	brim	31
 pló͘-tā-lèng	broadening	31
-khé-cht	caged	31
+khé-ch	caged	31
 khéⁿ	caine	31
 khā-lí-klī-fì	calligraphy	31
 khé-phlì	capri	31
@@ -21492,7 +21492,7 @@ tlip-pò͘	dribble	31
 tá-ch-bàn	dutchman	31
 ī-ke-lā-thé-liàn	egalitarian	31
 én-tō͘-khlain	endocrine	31
-é-nō͘-chai-st	energized	31
+é-nō͘-chai-s	energized	31
 ē-phī-thé-liò	epithelial	31
 ī-khóe-ts	equates	31
 é-s-tò͘	ester	31
@@ -21589,12 +21589,12 @@ phán-tit	pundit	31
 phiú-lī-fai	purify	31
 khoa̍k	quack	31
 khó͘-lì-s	quarries	31
-lé-cht	raged	31
+lé-ch	raged	31
 lé-chì-s	rages	31
 lá	rah	31
 lī-ké-lèng	regaining	31
 lī-klú-p	regroup	31
-lī-hó͘-st	rehearsed	31
+lī-hó͘-s	rehearsed	31
 li-īm-pó͘-s	reimburse	31
 li-īn-vén	reinvent	31
 lī-phe-tlī-é-siùⁿ	repatriation	31
@@ -21603,7 +21603,7 @@ le-jā-le̍k	resurrect	31
 lí-ngò͘	ringer	31
 ló͘-lau-t	rollout	31
 lú-f-tha̍p-s	rooftops	31
-sé-ō͘-vì-cht	salvaged	31
+sé-ō͘-vì-ch	salvaged	31
 sá-lì	sari	31
 só͘-sò͘	saucer	31
 s-klep-phèng	scrapping	31
@@ -21625,7 +21625,7 @@ s-pú-k	spooked	31
 s-plín-s	sprints	31
 s-tí-miā-làn	stimulant	31
 s-tó͘	stow	31
-s-tái-lai-st	stylized	31
+s-tái-lai-s	stylized	31
 sa̍p-tú	subdue	31
 sa̍p-s-klái-pèng	subscribing	31
 sā-khám	succumb	31
@@ -21760,7 +21760,7 @@ im-phet-tā-bàn	impediment	30
 im-phō͘-thé-siùⁿ	importation	30
 i-na̍k-thí-vī-tì	inactivity	30
 in-sén-tī-ē-lì	incendiary	30
-in-tī-ví-chū-ōa-lài-st	individualized	30
+in-tī-ví-chū-ōa-lài-s	individualized	30
 in-sí-s-tàn	insistent	30
 ín-s-tā-ke-tit	instigated	30
 in-thé-lī-chān-lì	intelligently	30
@@ -21782,10 +21782,10 @@ mā-thí-liā-li-jàm	materialism	30
 mí	mea	30
 mí-kò͘	meager	30
 mé-lā-tla-mà	melodrama	30
-mí-nā-mai-st	minimized	30
+mí-nā-mai-s	minimized	30
 mí-liàn	minion	30
 mī-s-tlí-tit	mistreated	30
-mī-siú-st	misused	30
+mī-siú-s	misused	30
 bón	morn	30
 má-lō͘-len	motherland	30
 nep-khìn-s	napkins	30
@@ -21799,12 +21799,12 @@ a̍p-jó͘-vàn	observant	30
 phé-lī-kan	paragon	30
 phā-ló͘-khiò	parochial	30
 phé-s-tlì-s	pastries	30
-phō͘-phle̍k-st	perplexed	30
+phō͘-phle̍k-s	perplexed	30
 phō͘-sí-s-tān-lì	persistently	30
 phet-tèng	petting	30
 fí-nā-thai-p	phenotype	30
 phláng-k-tàn	plankton	30
-phlé-chā-tì-st	prejudiced	30
+phlé-chā-tì-s	prejudiced	30
 phla̍p	propped	30
 phló͘-than-s	protons	30
 phlú-lèng	pruning	30
@@ -21815,7 +21815,7 @@ khúi-jì-s	quizzes	30
 lé-lò͘	rarer	30
 lī-tak-tit	redacted	30
 lī-klet-tèng	regretting	30
-li-īm-pó͘-st	reimbursed	30
+li-īm-pó͘-s	reimbursed	30
 lé-nā-ve-t	renovate	30
 le-s-pā-lé-siùⁿ	respiration	30
 lī-s-tó͘-s	restores	30
@@ -21856,7 +21856,7 @@ thlém-s	trams	30
 thlé-mò͘	tremor	30
 thlí-phlit-s	triplets	30
 thúi-s-tò͘	twister	30
-an-ā-láun-st	unannounced	30
+an-ā-láun-s	unannounced	30
 ān-khá-vā-lèng	uncovering	30
 an-tā-vái-tit	undivided	30
 an-sā-tī-s-fak-tā-lì	unsatisfactory	30
@@ -21927,12 +21927,12 @@ tek-khā-tàn	decadent	30
 tā-khó͘-ì	decoy	30
 tī-fái-s	defies	30
 tī-mó͘-tit	demoted	30
-tī-phlé-vt	depraved	30
+tī-phlé-v	depraved	30
 te-lī-vé-siùⁿ	derivation	30
 te-je̍k-né-siàn-s	designations	30
 tī-thek-tā-pò͘	detectable	30
 tī-vī-é-siàn-s	deviations	30
-tái-st	diced	30
+tái-s	diced	30
 tī-s-klí-t-lì	discreetly	30
 tī-s-tó͘-siàn-s	distortions	30
 tī-vó͘-sì-s	divorces	30
@@ -22023,7 +22023,7 @@ ne-siā-nā-lí-s-tek	nationalistic	30
 nó͘-vā-s-nì-s	nervousness	30
 nū-lá-lā-chì-st	neurologist	30
 ne̍k	nik	30
-ná-cht	notched	30
+ná-ch	notched	30
 nat-me̍k	nutmeg	30
 a̍p-s-té-tlek-s	obstetrics	30
 a̍p-théⁿ-s	obtains	30
@@ -22095,7 +22095,7 @@ thā-hí-tì	tahiti	30
 thá-ma̍k	tarmac	30
 thā-né-sì-s	tenacious	30
 thái-ō͘-lì-s	tireless	30
-thú-st	toothed	30
+thú-s	toothed	30
 thlém-pò͘	tremble	30
 thlí-liàn-s	trillions	30
 thló͘-v	trove	30
@@ -22105,7 +22105,7 @@ an-tī-fáin	undefined	30
 ān-pha̍k	unpack	30
 o͘-pā-nī-jé-siùⁿ	urbanization	30
 ví-tho͘-t	vetoed	30
-vek-tā-mài-st	victimized	30
+vek-tā-mài-s	victimized	30
 oáⁿ-lai-t	wainwright	30
 oán-tò͘-s	wanders	30
 úi-khàn-s	weakens	30
@@ -22136,7 +22136,7 @@ páng-khò͘	banco	30
 pí-bèng	beaming	30
 pek-kit-s	bigots	30
 pái-ō͘-phe̍k	biopic	30
-plí-cht	bleached	30
+plí-ch	bleached	30
 pla̍t-s	bloods	30
 pla̍t	blot	30
 pó͘-t	bode	30
@@ -22147,7 +22147,7 @@ pú-s	boos	30
 pu-s-oa-jí	bourgeoisie	30
 pó͘-jò͘	bowser	30
 pó͘-ī-kha-tèng	boycotting	30
-plé-st	braced	30
+plé-s	braced	30
 plám-ùi-ch	bromwich	30
 pó͘-chèng	bulging	30
 pó͘-nò͘-s	burners	30
@@ -22230,7 +22230,7 @@ in-khlí-mā-ne-tèng	incriminating	30
 in-khiú-lī-pò͘	incurable	30
 in-fó͘-bàn-s	informants	30
 in-fō͘-met-tek-s	informatics	30
-in-flín-cht	infringed	30
+in-flín-ch	infringed	30
 in-hé-lèng	inhaling	30
 i-nú-mā-lī-pò͘	innumerable	30
 ín-sā-lò͘	insular	30
@@ -22288,7 +22288,7 @@ phín-chèng	pinching	30
 phó͘-ìn	pointe	30
 phō͘-st-phón-bàn	postponement	30
 phlī-khlú-t	preclude	30
-phlé-siā-lai-st	pressurized	30
+phlé-siā-lai-s	pressurized	30
 phlí-khlì	prickly	30
 phle̍k-s	pricks	30
 phlái-ā-lì	priory	30
@@ -22326,7 +22326,7 @@ s-ma̍k-s	smacks	30
 s-nú-khò͘	snooker	30
 só͘-lām-lì	solemnly	30
 só͘-s	sores	30
-s-plé-st	splashed	30
+s-plé-s	splashed	30
 s-pléⁿ	sprained	30
 s-kóa-tlìn-s	squadrons	30
 s-tá-lèng	starling	30
@@ -22392,7 +22392,7 @@ pā-lí-s-tà	barista	30
 pā-só͘-t	basalt	30
 pí-tèng-s	beatings	30
 pī-lé-tit	belated	30
-pā-khúi-st	bequeathed	30
+pā-khúi-s	bequeathed	30
 pet-tō͘-bàn	betterment	30
 pó͘-thlai-t	birthright	30
 plak-po̍t	blackboard	30
@@ -22401,7 +22401,7 @@ plá-thò͘-s	brothels	30
 pak-khai-s	buckeyes	30
 pá-fò͘-s	buffers	30
 pá-s	buffs	30
-pá-st	buzzed	30
+pá-s	buzzed	30
 pái-lo͘-s	bylaws	30
 pái-s-ten-tò͘	bystander	30
 khá-lō-tàn	carleton	30
@@ -22460,11 +22460,11 @@ flú-oān-sì	fluency	30
 flé-siò	fresher	30
 flak-tho͘-s	fructose	30
 fó͘-nī-sèng	furnishing	30
-ké-ō͘-vā-nai-st	galvanized	30
+ké-ō͘-vā-nai-s	galvanized	30
 kó͘	gaulle	30
 chi-ō͘-fí-jā-khò͘	geophysical	30
 klet-tī-e-tò͘-s	gladiators	30
-klé-pt	grasped	30
+klé-p	grasped	30
 klé-s	graze	30
 kló͘-ò͘	grower	30
 klán-ch	grunge	30
@@ -22473,7 +22473,7 @@ hé-chì-s	hatches	30
 het-lain	headlined	30
 hī-lé-liā-s-lì	hilariously	30
 hat-tò͘-t	huddled	30
-hāi-phá-thā-sai-st	hypothesized	30
+hāi-phá-thā-sai-s	hypothesized	30
 i-lá-s-tlī-tì-v	illustrative	30
 īm-pé-lān-sì-s	imbalances	30
 ím-phlī-vai-s	improvise	30
@@ -22566,7 +22566,7 @@ sā-phlé-nò͘-s	sopranos	30
 s-pé-lēng-lì	sparingly	30
 s-pe̍k	speck	30
 s-pe̍k-thak-khiā-lō͘-lì	spectacularly	30
-s-pái-st	spiced	30
+s-pái-s	spiced	30
 s-tó͘-s	stoves	30
 s-tlí-p	streep	30
 s-tái-lì-s	stylus	30
@@ -22585,7 +22585,7 @@ thlek-khèng	trekking	30
 thá-s-kàn	tuscan	30
 thú-thu	tutu	30
 ām-pí-lī-khò͘	umbilical	30
-ān-hín-cht	unhinged	30
+ān-hín-ch	unhinged	30
 ān-ín-tlī-s-tit	uninterested	30
 iú-tā-lìn	uterine	30
 vé-nī-sì-s	vanishes	30
@@ -22598,7 +22598,7 @@ oak-sèng	waxing	30
 úi-lò͘	wither	30
 óa-pò͘	wobble	30
 je̍t	zed	30
-ā-plí-cht	abridged	30
+ā-plí-ch	abridged	30
 ep-sān-sì-s	absences	30
 ā-khé-sià	acacia	30
 ā-tón	adorn	30
@@ -22681,7 +22681,7 @@ fó͘-phle	foreplay	30
 e-f-thi-phí	ftp	30
 káng-s-tà	gangsta	30
 ka̍p	garb	30
-ké-st	gassed	30
+ké-s	gassed	30
 chén-thai-ò-s	gentiles	30
 klén-sèng	glancing	30
 klō͘-khó͘-mà	glaucoma	30
@@ -22714,7 +22714,7 @@ khí-lā-klem	kilogram	30
 khám-pet	kombat	30
 khú-s	kush	30
 lén-lain	landline	30
-lé-st	lashed	30
+lé-s	lashed	30
 lé-chī-sle-t	legislate	30
 lai-pí-li-àn	liberian	30
 léng-kò͘	lingo	30
@@ -22774,7 +22774,7 @@ lī-tí-bèng	redeeming	30
 lī-flé-s-bàn-s	refreshments	30
 lī-í-siù	reissue	30
 lī-mé-t	remade	30
-lī-phó͘-st	repulsed	30
+lī-phó͘-s	repulsed	30
 lī-jí-s-tò͘	resistor	30
 lī-s-tlak-chò͘	restructure	30
 lī-vó͘-tèng	revolting	30
@@ -22792,7 +22792,7 @@ sí	seer	30
 sep-sì-s	sepsis	30
 siá-phā-lèng	sharpening	30
 siap-nì-s	sharpness	30
-sié-ò-vt	shelved	30
+sié-ò-v	shelved	30
 sip-phò͘	shipper	30
 sia̍p	shopped	30
 s-ké-chèng	sketching	30
@@ -22822,9 +22822,9 @@ thém-phàn-s	tampons	30
 thón-tèng	taunting	30
 the̍k	tec	30
 thén-tàn-s	tendons	30
-thé-lì-st	terraced	30
+thé-lì-s	terraced	30
 thé-s-tò͘-s	testers	30
-thlái-vt	thrived	30
+thlái-v	thrived	30
 thek-khò͘-t	tickled	30
 thá-phèng-s	toppings	30
 thlé-fī-khò͘-s	traffickers	30
@@ -22908,7 +22908,7 @@ já	czar	30
 tí-phò͘-s	depots	30
 tái-ò͘-s	dials	30
 tí-s-kaun-tèng	discounting	30
-tī-s-ó͘-kā-nai-st	disorganized	30
+tī-s-ó͘-kā-nai-s	disorganized	30
 tī-sé-mā-ne-tit	disseminated	30
 tī-já-ò-vs	dissolves	30
 tó͘-kì	doggie	30
@@ -22919,7 +22919,7 @@ tám-phlèng-s	dumplings	30
 ek-khiū-mé-nī-khò͘	ecumenical	30
 ī-lek-tlī-fī-khé-siùⁿ	electrification	30
 ēm-pet-tèng	embedding	30
-ēn-khé-st	encased	30
+ēn-khé-s	encased	30
 en-tō͘-thí-li-ò͘	endothelial	30
 ep-phā-sá-tek	episodic	30
 ek-s-pái-lì	expiry	30
@@ -22976,7 +22976,7 @@ mé-lit	mallet	30
 met-tā-s-tet-tek	metastatic	30
 miú	mew	30
 mi-lā-thé-lī-lì	militarily	30
-bín-st	minced	30
+bín-s	minced	30
 mí-s-he̍p	mishap	30
 mó͘-pì	moby	30
 mā-lé-sì-s	molasses	30
@@ -22996,7 +22996,7 @@ nó͘-sā-lì-s	nurseries	30
 ap-tī-mì-s	optimus	30
 áu-t-paun	outbound	30
 áu-t-po͘-s	outbursts	30
-au-t-só͘-st	outsourced	30
+au-t-só͘-s	outsourced	30
 ó͘-vā-lo͘-s	overalls	30
 o͘-vō͘-pháu-ot	overpowered	30
 o͘-vō͘-ū-o̍k	overworked	30
@@ -23020,12 +23020,12 @@ lī-páun-tèng	rebounding	30
 lī-flek-tò͘	reflector	30
 le-chā-bén-tò͘	regimental	30
 li-hā-pí-lā-the-t	rehabilitate	30
-lī-láun-st	renounced	30
-lī-ó͘-kā-nai-st	reorganized	30
+lī-láun-s	renounced	30
+lī-ó͘-kā-nai-s	reorganized	30
 lé-phlā-khì-s	replicas	30
 lí-lí-t	reread	30
 lī-ví-jī-tèng	revisiting	30
-lī-vá-ò-vt	revolved	30
+lī-vá-ò-v	revolved	30
 lek-kā-lī-s-lì	rigorously	30
 ló͘-ks	rogues	30
 lú-st	roost	30
@@ -23054,7 +23054,7 @@ s-tái-fò͘	stifle	30
 sak-khiā-lìn	succulent	30
 sú-phō͘-plì	superbly	30
 sú-phō͘-fō-oa-s	superfluous	30
-só͘-cht	surged	30
+só͘-ch	surged	30
 sō͘-phé-sì-s	surpasses	30
 soáⁿ	swain	30
 só͘-bèng	swarming	30
@@ -23123,7 +23123,7 @@ chhén-tit	chanted	30
 khlé-sī-khlì	classically	30
 khla̍k	clog	30
 khlap-pèng	clubbing	30
-khá-lā-nai-st	colonized	30
+khá-lā-nai-s	colonized	30
 kho͘-lám-piàn	columbian	30
 khám-phā-tīn-sì-s	competencies	30
 khan-fā-s-ké-siùⁿ	confiscation	30
@@ -23140,8 +23140,8 @@ tī-khep-phā-the-tit	decapitated	30
 tit-the-ch	detach	30
 tī-thá-lìn-s	deterrence	30
 tai-ā-lek-tlek	dielectric	30
-tī-s-pén-st	dispensed	30
-tí-s-tàn-st	distanced	30
+tī-s-pén-s	dispensed	30
+tí-s-tàn-s	distanced	30
 tī-s-té-st-fò͘	distasteful	30
 tó͘--m̄-s	dorms	30
 tú-kì	dougie	30
@@ -23149,7 +23149,7 @@ tlet-tèng	dreading	30
 tláu-ts	droughts	30
 tlú-ùi-t	druid	30
 ta̍t	dud	30
-ī-khli̍p-st	eclipsed	30
+ī-khli̍p-s	eclipsed	30
 ī-che̍k	eject	30
 é-ò͘	ell	30
 ém-plàm-s	emblems	30
@@ -23184,7 +23184,7 @@ ká	gar	30
 ke̍t	ged	30
 chi-nó͘-mek-s	genomics	30
 kú-f	goof	30
-klé-st	graced	30
+klé-s	graced	30
 klén-te̍t	grandad	30
 klén-ma-lò͘-s	grandmothers	30
 kú-lu-s	gurus	30
@@ -23266,19 +23266,19 @@ phō͘-sep-tì-v	perceptive	30
 phō͘-phé-chā-oe-tèng	perpetuating	30
 phī-é-nò͘-s	pianos	30
 phek-khò͘	picker	30
-phó͘-cht	poached	30
+phó͘-ch	poached	30
 phlī-khó͘-siā-nē-lì	precautionary	30
 phlī-sip-phī-the-tit	precipitated	30
 phlī-jái-t	preside	30
 phō͘-phó͘-ti̍t-li	purportedly	30
 lé-àn	rayon	30
-lī-sé-st	recessed	30
+lī-sé-s	recessed	30
 lé-khlā-s-lì	recklessly	30
 lī-tī-fáin	redefined	30
 lí-fla̍k-s	reflux	30
 lí-chā-nā-lì	regionally	30
 li-īn-s-té-t-bàn	reinstatement	30
-lī-léng-khùi-st	relinquished	30
+lī-léng-khùi-s	relinquished	30
 lé-nā-ve-tèng	renovating	30
 lī-thlí-vò͘	retriever	30
 lī-chit-tā-tì	rigidity	30
@@ -23308,7 +23308,7 @@ só͘-ī-pin-s	soybeans	30
 s-pot-s-bìn	sportsmen	30
 s-pló͘	sprawl	30
 s-pléng-po̍t	springboard	30
-s-kóa-st	squashed	30
+s-kóa-s	squashed	30
 s-kóa-tèng	squatting	30
 s-tó͘-s	stirs	30
 s-tón-ū-o͘	stonewall	30
@@ -23333,7 +23333,7 @@ an-tī-s-to̍p	undisturbed	30
 an-īn-fó͘--m̄	uninformed	30
 ān-kháin	unkind	30
 an-lī-s-pán-sì-v	unresponsive	30
-ān-s-ké-st	unscathed	30
+ān-s-ké-s	unscathed	30
 ān-sā-phó͘-tit	unsupported	30
 ú-jì	uzi	30
 vo̍t	vert	30
@@ -23384,7 +23384,7 @@ khám-s	calms	30
 khā-ló͘-lek	caloric	30
 khá-pai-t	carbide	30
 khá-bàn	carmine	30
-khé-vt	caved	30
+khé-v	caved	30
 khé-vòn-s	caverns	30
 chhé-bān-si̍p	chairmanship	30
 chhā-tá-nè	chardonnay	30
@@ -23642,7 +23642,7 @@ chhīm-phén-jì-s	chimpanzees	30
 chhám	chum	30
 sō͘-khé-tiàn	circadian	30
 khlé-lī-fai-s	clarifies	30
-khlén-st	cleansed	30
+khlén-s	cleansed	30
 khlé-bān-sì	clemency	30
 khla̍t-s	clots	30
 khá-tā-fai-t	codified	30
@@ -23670,8 +23670,8 @@ tī-só͘-nā-pò͘	discernible	30
 tī-s-chhá-chèng	discharging	30
 tī-s-kó͘-sì-s	discourses	30
 tī-s-plé-s	displace	30
-tī-s-plí-st	displeased	30
-tái-vt	dived	30
+tī-s-plí-s	displeased	30
+tái-v	dived	30
 tó͘-ch	doge	30
 to̍k	dogged	30
 tó͘-sèng	dosing	30
@@ -23722,7 +23722,7 @@ it-tiàm	idiom	30
 im-phó͘-sā-ne-tèng	impersonating	30
 im-phá-sā-plì	impossibly	30
 im-phlé-sī-v-lì	impressively	30
-in-tó͘-cht	indulged	30
+in-tó͘-ch	indulged	30
 i-ne̍k-s-pí-liàn-s	inexperience	30
 in-fī-lī-ó͘-lī-thi	inferiority	30
 in-fiú-lī-e-tit	infuriated	30
@@ -23751,7 +23751,7 @@ mak-sā-mà	maxima	30
 mā-khlé-làn	mcclellan	30
 me-thēm-fet-tā-bìn	methamphetamine	30
 mó͘-pā-lai-jèng	mobilizing	30
-má-tō͘-nai-st	modernized	30
+má-tō͘-nai-s	modernized	30
 báng-kò͘	mongol	30
 mó͘-tā-fai-t	mortified	30
 mó͘-siān-lì-s	motionless	30
@@ -23778,7 +23778,7 @@ phlám-s	plums	30
 pha-li-é-thā-lin	polyethylene	30
 phú-ch	pooch	30
 phú-lèng	pooling	30
-phá-phiā-lā-lai-st	popularized	30
+phá-phiā-lā-lai-s	popularized	30
 phā-s-té-lī-tì	posterity	30
 phá-s-chū-mì-s	posthumous	30
 pháun-s	pounce	30
@@ -23872,7 +23872,7 @@ e̍t-mái-s	admires	30
 ā-sí-liàn	assyrian	30
 ā-tí-siā-lèng	auditioning	30
 é-vā-tha-s	avatars	30
-ā-vén-cht	avenged	30
+ā-vén-ch	avenged	30
 ó͘-sām-ne-s	awesomeness	30
 éⁿ	ayn	30
 pā-lí-v-bàn	bereavement	30
@@ -24036,7 +24036,7 @@ sip-pia̍t-s	shipyards	30
 siá-vò͘-s	shovels	30
 sí-ot	silt	30
 sí-s-tō͘-hut	sisterhood	30
-s-ké-cht	sketched	30
+s-ké-ch	sketched	30
 s-má-klò͘	smuggler	30
 s-né-p	snape	30
 s-na̍p	snob	30
@@ -24071,7 +24071,7 @@ thlá-fò͘-s	truffles	30
 thón-the-pò͘	turntable	30
 án-tō͘-to̍k-s	underdogs	30
 an-tō͘-s-tén-tèng-s	understandings	30
-ān-tlé-st	undressed	30
+ān-tlé-s	undressed	30
 ā-lón-s	unknowns	30
 ia-lī-kóe-àn	uruguayan	30
 iu-óe-sé-t	usaid	30
@@ -24128,7 +24128,7 @@ pó͘-ī-ān-sì	buoyancy	30
 pó͘-klò͘-s	burglars	30
 pí-s-nī-su-bàn	businesswoman	30
 pat-tō͘-mi-ok	buttermilk	30
-pái-phe-st	bypassed	30
+pái-phe-s	bypassed	30
 khái	cai	30
 khēm-phé-nò͘-s	campaigners	30
 khé-nī-s-tò͘-s	canisters	30
@@ -24171,7 +24171,7 @@ tlím-ū-o̍k-s	dreamworks	30
 tlé-sèng-s	dressings	30
 í-s-tō͘-lì	easterly	30
 ī-tí-mà	edema	30
-ī-le̍p-st	elapsed	30
+ī-le̍p-s	elapsed	30
 īm-pháu-ò͘-s	empowers	30
 ēn-khó͘-t	encode	30
 én-tō͘-phlai-jèng	enterprising	30
@@ -24193,7 +24193,7 @@ kat-te-mit	goddammit	30
 kat-tem	goddamned	30
 klé-slen-s	grasslands	30
 kái-t-pu̍k	guidebook	30
-hé-vt	halved	30
+hé-v	halved	30
 hat-lain	hardline	30
 hé-s	haves	30
 hó͘-tèng	herding	30
@@ -24231,7 +24231,7 @@ mō͘-pit-tā-tì	morbidity	30
 mo͘-tī-phó͘-phì-s	multipurpose	30
 má-s-ket	muscat	30
 mat-tā-lèng	muttering	30
-né-chā-lī-lai-st	naturalized	30
+né-chā-lī-lai-s	naturalized	30
 né-vò͘	navel	30
 nī-én-tō͘-tho͘	neanderthal	30
 nái-tlek	nitric	30
@@ -24285,7 +24285,7 @@ slá-lì	slurry	30
 s-ma̍t-s	smarts	30
 són	sown	30
 s-pléng-khò͘-s	sprinkles	30
-s-té-st	stashed	30
+s-té-s	stashed	30
 s-tí-t	steed	30
 s-tín-s	stints	30
 s-tlóng-ho͘-ts	strongholds	30
@@ -24296,7 +24296,7 @@ sán-pon	sunburn	30
 sú-ni	suny	30
 só͘-v	swerve	30
 thém-phot	tampered	30
-thá-nì-st	tarnished	30
+thá-nì-s	tarnished	30
 thó͘-mài-ts	termites	30
 the-s-tek-khiā-lò͘	testicular	30
 thí-lò͘	tiller	30
@@ -24320,7 +24320,7 @@ an-īn-s-tó͘	uninstall	30
 oáng-khò͘	wanker	30
 óa-ch-bèn	watchmen	30
 ió-lo͘	yolo	30
-ā-fe̍k-st	affixed	29
+ā-fe̍k-s	affixed	29
 é-pa̍k-s	airbags	29
 ó͘-plai-t	albright	29
 é-ō͘-khā-lai	alkali	29
@@ -24362,18 +24362,18 @@ khān-sí-vā-plì	conceivably	29
 khān-khá-siàn-s	concussions	29
 kha-nā-thé-siùⁿ	connotation	29
 khan-s-tī-thu-siā-né-lī-tì	constitutionality	29
-khó͘-ft	coughed	29
+khó͘-f	coughed	29
 khá-s-tā-mai-jā-pò͘	customizable	29
 khá-s-pot	cuthbert	29
 tém-phò͘	damper	29
-tī-tú-st	deduced	29
+tī-tú-s	deduced	29
 tí-p-ū-o͘-tò͘	deepwater	29
 te̍p	dep	29
 tī-phá-jā-tho͘-lì	depository	29
 tú-s	deuce	29
 tāi-ak-kā-nā-lì	diagonally	29
 tek-khì	dickie	29
-ti-s-ā-phlú-vt	disapproved	29
+ti-s-ā-phlú-v	disapproved	29
 tī-s-kóa-lā-fai	disqualify	29
 tó͘	doh	29
 tó͘-nà	dona	29
@@ -24386,7 +24386,7 @@ i-lek-tlō͘-s-tet-tek	electrostatic	29
 īm-pe̍t	embed	29
 em-phā-thet-tek	empathetic	29
 é-miā-le-tò͘	emulator	29
-ēn-khám-phì-st	encompassed	29
+ēn-khám-phì-s	encompassed	29
 ēn-lí-s-tèng	enlisting	29
 ēn-lí-st-bàn	enlistment	29
 én-tlìn	entrant	29
@@ -24404,7 +24404,7 @@ fái-plì-s	fibrous	29
 fit-lèng	fiddling	29
 fek-se-tit	fixated	29
 flái-ò͘-s	friars	29
-ké-pt	gasped	29
+ké-p	gasped	29
 káu-siàn	gaussian	29
 kí-khì	geeky	29
 kó͘-èng-s	goings	29
@@ -24421,7 +24421,7 @@ háu-s-ho͘-tò͘	householder	29
 hiú-plì-s	hubris	29
 hū-lá	hurrah	29
 hi-s-té-lī-khlì	hysterically	29
-āi-tí-ā-lai-st	idealized	29
+āi-tí-ā-lai-s	idealized	29
 it-tī-ō͘-sin-khlet-tek	idiosyncratic	29
 i-mó͘-s	immerse	29
 i-mó͘-tò͘-s	immortals	29
@@ -24432,7 +24432,7 @@ ché-s	jas	29
 khá-sì-ch	kasich	29
 khit-tì	kiddie	29
 kháin-tì-st	kindest	29
-le̍p-st	lapsed	29
+le̍p-s	lapsed	29
 let-tā-thu-ts	latitudes	29
 lú-s	lures	29
 mak-khì	mackey	29
@@ -24449,7 +24449,7 @@ má-sì	mushy	29
 nep-phā-lí-s	nepalese	29
 nú-s-let-tò͘-s	newsletters	29
 ná-vā-sì-s	novices	29
-nó͘-st	nursed	29
+nó͘-s	nursed	29
 ó͘-khiū-lò͘	ocular	29
 ān-thá-lā-chì	ontology	29
 ó͘-lī-tho͘-lì	oratory	29
@@ -24474,7 +24474,7 @@ phlī-phó͘-siā-nā-lì	proportionally	29
 phó͘-chèng	purging	29
 lé-jò͘	raiser	29
 let-tā-fai	ratify	29
-li-ā-léⁿ-cht	rearranged	29
+li-ā-léⁿ-ch	rearranged	29
 li-ā-sáin	reassigned	29
 lī-khé-st	recast	29
 lī-khám-pī-làn	recombinant	29
@@ -24496,7 +24496,7 @@ set-tò͘-t	saddled	29
 sén-tò͘	sander	29
 sā-khé-s-tī-khlì	sarcastically	29
 s-kó͘-kha̍t	scorecard	29
-s-klú-tā-nai-st	scrutinized	29
+s-klú-tā-nai-s	scrutinized	29
 s-kám-pa̍k-s	scumbags	29
 sí-pe̍t	seabed	29
 sí-bàn	seamen	29
@@ -24572,7 +24572,7 @@ e-nī-s-thet-tek	anaesthetic	29
 en-tī-tī-phlé-sàn	antidepressant	29
 é-khōa-ta̍k	aqueduct	29
 a-khiā-lá-chī-khò͘	archeological	29
-é-st	assed	29
+é-s	assed	29
 ā-sé-sì-s	assesses	29
 ā-thlip-piā-tèng	attributing	29
 o͘-tī-ō͘-ví-jiū-ò͘	audiovisual	29
@@ -24634,7 +24634,7 @@ tái-èng	dyeing	29
 í-jì-s	eases	29
 é-siā-lan	echelon	29
 et-tā-fì-s	edifice	29
-īm-pó͘-st	embossed	29
+īm-pó͘-s	embossed	29
 īn-só͘-khò͘-t	encircled	29
 én-pho͘-ìn	endpoint	29
 īn-thé-ot	entailed	29
@@ -24678,7 +24678,7 @@ hám	homme	29
 hat-lì	hotly	29
 hiú-bān-lì	humanly	29
 há-s-pān-tlì	husbandry	29
-há-st	hushed	29
+há-s	hushed	29
 hāi-phó͘-pā-li	hyperbole	29
 hai-phā-thet-tī-khlì	hypothetically	29
 ai-piū-phló͘-fàn	ibuprofen	29
@@ -24767,7 +24767,7 @@ sen-sī-thí-vī-tì-s	sensitivities	29
 sep-phā-le-tò͘	separator	29
 se-khōa-s-tlé-siùⁿ	sequestration	29
 slé-ch-he-mò͘	sledgehammer	29
-slí-vt	sleeved	29
+slí-v	sleeved	29
 s-mat-lì	smartly	29
 s-nái-phèng	sniping	29
 só͘-khò͘	socal	29
@@ -24791,7 +24791,7 @@ tho͘-mō͘-tai-né-mek	thermodynamic	29
 thó͘-nì	thorny	29
 tho͘-thí-ì-s	tortillas	29
 thó͘-sì-s	tosses	29
-thlé-vò͘-st	traversed	29
+thlé-vò͘-s	traversed	29
 thlái-fò͘	trifle	29
 thlek-sì	trixie	29
 thoáin	twine	29
@@ -24904,7 +24904,7 @@ fā-si-lā-thé-siùⁿ	facilitation	29
 fé-ō-s-hu̍t	falsehood	29
 fó͘-sā-fai-t	falsified	29
 fēn-thé-jià	fantasia	29
-fó͘-tā-lai-st	fertilized	29
+fó͘-tā-lai-s	fertilized	29
 fái-fai-tèng	firefighting	29
 fái-s-to͘--m̄	firestorm	29
 flén-ch	flange	29
@@ -24959,7 +24959,7 @@ mé-chap-s	matchups	29
 mé-tit	mated	29
 mé-tlī-mo͘-nì	matrimony	29
 mā-chhú-s	matures	29
-mek-khā-nai-st	mechanized	29
+mek-khā-nai-s	mechanized	29
 bén-tèng	mending	29
 mó͘-sā-lā-s-lì	mercilessly	29
 mi-tiā-lá-lā-chì-st	meteorologist	29
@@ -25021,7 +25021,7 @@ lī-ví-jiā-nì-st	revisionist	29
 li̍p	ribbed	29
 la̍p-s	robs	29
 lat-bàn	rodman	29
-sep-pā-tha-st	sabotaged	29
+sep-pā-tha-s	sabotaged	29
 sé-chì-s	sages	29
 sá-kha	sarkar	29
 sā-thó͘-sì	satoshi	29
@@ -25048,7 +25048,7 @@ s-tip-phiā-lé-siùⁿ	stipulation	29
 s-tap-pōn-lì	stubbornly	29
 só͘-fai-t	sulfide	29
 sā-mé-siùⁿ	summation	29
-su-phō͘-ām-phó͘-st	superimposed	29
+su-phō͘-ām-phó͘-s	superimposed	29
 só͘-fā-sèng	surfacing	29
 thā-pló͘	tableau	29
 thé-bèng	taming	29
@@ -25060,12 +25060,12 @@ thlá-tò͘	trotter	29
 thlú-ùi-st	truest	29
 iu-oe-fó͘-s	ufos	29
 án-tō͘-phen-s	underpants	29
-án-tō͘-phlí-v-lì-cht	underprivileged	29
+án-tō͘-phlí-v-lì-ch	underprivileged	29
 an-tō͘-s-kó͘-s	underscores	29
-an-īm-phlé-st	unimpressed	29
+an-īm-phlé-s	unimpressed	29
 ān-lí-jā-nā-plì	unreasonably	29
 an-lī-lén-tèng	unrelenting	29
-ān-sú-phō͘-vai-st	unsupervised	29
+ān-sú-phō͘-vai-s	unsupervised	29
 vé-sò͘	vassal	29
 ve-chā-thé-tì-v	vegetative	29
 vái-èng	vying	29
@@ -25121,12 +25121,12 @@ khla-nā-lá-chī-khlì	chronologically	29
 chhám	chump	29
 khlém-phèng	clamping	29
 khlé-sèng	clashing	29
-khlén-cht	clenched	29
+khlén-ch	clenched	29
 khlá-kèng	clogging	29
 khló͘-v	clove	29
 khá-lām-pain	columbine	29
 khā-mé-mā-le-tit	commemorated	29
-khān-vó͘-cht	converged	29
+khān-vó͘-ch	converged	29
 kháun-tā-làn-s	countenance	29
 khlé-khlèng	crackling	29
 khló͘-s	crawls	29
@@ -25143,7 +25143,7 @@ tī-jái-ā-lèng	desiring	29
 tī-thó͘-mā-làn-s	determinants	29
 tī-ve-liū-óe-siùⁿ	devaluation	29
 tek-tā-thó͘-liò	dictatorial	29
-tí-chā-thai-st	digitized	29
+tí-chā-thai-s	digitized	29
 tī-s-ín-tlī-s-tit	disinterested	29
 ti-s-lī-s-pek-tèng	disrespecting	29
 tāi-sek-tit	dissected	29
@@ -25188,7 +25188,7 @@ hé-mō͘-s-mi-s	hammersmith	29
 hém-tàn-s	hamptons	29
 hén-khle-f-tit	handcrafted	29
 há-pīn-chò͘	harbinger	29
-há-nì-st	harnessed	29
+há-nì-s	harnessed	29
 há-vì-s	harvests	29
 het-sia̍t	headshot	29
 há-tā-lì	heartily	29
@@ -25232,7 +25232,7 @@ mé-làn-s	melons	29
 mó͘-chì-s	merges	29
 mí-tī-ò͘-s	meteors	29
 mī-s-īn-fó͘--m̄	misinformed	29
-mó͘-ft	morphed	29
+mó͘-f	morphed	29
 bám-pò͘	mumble	29
 má-mì-s	mummies	29
 ma-s-kā-thí-s	musketeers	29
@@ -25247,7 +25247,7 @@ ak-tā-kan	octagon	29
 á-phiā-làn	opulent	29
 ó͘-kā-nì-st	organist	29
 áu-tit	outed	29
-āu-t-s-tlé-cht	outstretched	29
+āu-t-s-tlé-ch	outstretched	29
 ó͘-vō͘-pé-lèng	overbearing	29
 phet-tèng	patting	29
 phek-tā-lī-ò͘	pectoral	29
@@ -25318,7 +25318,7 @@ thá-lō͘-fe	thoroughfare	29
 thlet-tèng	threading	29
 thlī-vó͘-sèng	traversing	29
 thlī-pek-khà	tribeca	29
-thlái-àm-ft	triumphed	29
+thlái-àm-f	triumphed	29
 thú-nò͘	tuner	29
 ān-tō͘-le-phlī-jén-tit	underrepresented	29
 án-tō͘-ve-liù-t	undervalued	29
@@ -25330,14 +25330,14 @@ an-ī-vén-fò͘	uneventful	29
 ān-phlá-fī-tā-pò͘	unprofitable	29
 an-lī-phó͘-tit	unreported	29
 ān-sáng	unsung	29
-váng-khùi-st	vanquished	29
+váng-khùi-s	vanquished	29
 vā-lá-sā-tì-s	velocities	29
 oet-tò͘	wetter	29
 ū-ó͘--m̄-ho͘	wormhole	29
 ié-lò͘-s	yellows	29
 jú-bèng	zooming	29
 ak-sēn-tit	accented	29
-ā-klí-vt	aggrieved	29
+ā-klí-v	aggrieved	29
 é-ō͘-pā-thla-s	albatross	29
 ā-lú-jiàn-s	allusions	29
 én-tlo͘-it-s	androids	29
@@ -25347,12 +25347,12 @@ en-tī-vái-lì-s	antivirus	29
 ā-léⁿ-chì-s	arranges	29
 ā-sém-plī-ben	assemblyman	29
 o͘-tā-khlet-tek	autocratic	29
-ó͘-tā-kle-ft	autographed	29
+ó͘-tā-kle-f	autographed	29
 pé-khā-lì-s	bakeries	29
 pó͘-lò͘	baller	29
 pén-f	banff	29
 pé-s-bàn-s	basements	29
-pā-lí-vt	bereaved	29
+pā-lí-v	bereaved	29
 pek-kā-lo͘	bigelow	29
 páin-tèng-s	bindings	29
 plak-khau-ts	blackouts	29
@@ -25383,7 +25383,7 @@ khān-vó͘-chèng	converging	29
 khó͘-lèng	corning	29
 khán-tlī-bàn	countryman	29
 khlém-phèng	cramping	29
-khlé-vt	craved	29
+khlé-v	craved	29
 khlé-s	craves	29
 khlá-ch	crutch	29
 khap-pot-s	cupboards	29
@@ -25403,7 +25403,7 @@ tī-tho̍t	deterred	29
 tī-vó͘-liàn	devonian	29
 tī-váu-ā-lèng	devouring	29
 tī-s-ā-klí-èng	disagreeing	29
-tī-s-īn-flén-chhai-st	disenfranchised	29
+tī-s-īn-flén-chhai-s	disenfranchised	29
 tī-s-īn-ké-ch	disengage	29
 tī-s-ó͘-lī-en-tit	disoriented	29
 tī-s-plé-sèng	displacing	29
@@ -25420,7 +25420,7 @@ ep-phā-tá-lī-ò͘	epidural	29
 ī-phí-sò͘	epistle	29
 ī-khóe-tèng	equating	29
 ó͘-s-thoai-ò͘	erstwhile	29
-ī-s-páu-st	espoused	29
+ī-s-páu-s	espoused	29
 e̍k-jó͘-siùⁿ	exertion	29
 e̍k-s-pén	expend	29
 fā-sí-lā-the-tò͘	facilitator	29
@@ -25485,7 +25485,7 @@ léng-kot	lingered	29
 lái-lèng-s	linings	29
 lō͘-khé-ò-s	locales	29
 mak-phai	magpie	29
-mā-thí-liā-lai-st	materialized	29
+mā-thí-liā-lai-s	materialized	29
 me-tlī-mó͘-niò	matrimonial	29
 mó͘	maul	29
 me̍k-nái-t	mcknight	29
@@ -25536,7 +25536,7 @@ phlá-phā-ke-tèng	propagating	29
 phlá-s-pot	prospered	29
 phlī-thek-tā-lit	protectorate	29
 sai-khā-phé-thek	psychopathic	29
-phá-ft	puffed	29
+phá-f	puffed	29
 lén-tām-nì-s	randomness	29
 le-sā-thé-siùⁿ	recitation	29
 li-khān-sit-tot	reconsidered	29
@@ -25598,7 +25598,7 @@ vén-tā-le-tit	ventilated	29
 ví-lī-chò͘	villager	29
 vō͘-chū-ū-ó͘-sò͘	virtuoso	29
 óe-ò͘	wail	29
-óe-cht	wedged	29
+óe-ch	wedged	29
 óe-ō͘-tò͘	welder	29
 oet-tèng	wetting	29
 oái-tī-lèng	whitening	29
@@ -25652,7 +25652,7 @@ chhé-u-bàn	chairwoman	29
 chhek-khot	checkered	29
 chhí-k-pon-s	cheekbones	29
 sī-lén-thlo͘	cilantro	29
-só͘-khām-sai-st	circumcised	29
+só͘-khām-sai-s	circumcised	29
 si-ai-thí	cit	29
 sí-vek-s	civics	29
 khlém	clamped	29
@@ -25711,7 +25711,7 @@ kú	ghoul	29
 kek-kò͘-t	giggled	29
 kí-mek-s	gimmicks	29
 klén-s-ten	grandstand	29
-klé-st	grazed	29
+klé-s	grazed	29
 klám-pā-lèng	grumbling	29
 kit-thá-lì-s	guitarists	29
 hé-ò-s	hales	29
@@ -25824,7 +25824,7 @@ s-pe̍k-thlá-mā-tò͘	spectrometer	29
 s-páu-tèng	spouting	29
 s-plé-k	sprague	29
 s-koán-tot	squandered	29
-s-té-lī-lai-st	sterilized	29
+s-té-lī-lai-s	sterilized	29
 s-tlep-phèng	strapping	29
 s-tán-s	stuns	29
 sap-s-pe-s	subspace	29
@@ -25842,7 +25842,7 @@ thé-lā-fo͘-nì	telephony	29
 thek-khàn	thickened	29
 thá-fì	toffee	29
 thá-mā-ho̍k	tomahawk	29
-thó͘-cht	torched	29
+thó͘-ch	torched	29
 thó͘-lì	torrey	29
 thlēn-sén-tàn-s	transcendence	29
 thlēn-s-klé-siùⁿ	transgression	29
@@ -25960,13 +25960,13 @@ fla̍k	frock	29
 chén-s	gens	29
 klú-tā-me-t	glutamate	29
 ká-plit	goblet	29
-klí-st	greased	29
+klí-s	greased	29
 chái-lo͘	gyro	29
 hén-sām-lì	handsomely	29
 hé-phlì-s	hapless	29
 há-nā-sèng	harnessing	29
 hí-sèng	hissing	29
-hí-cht	hitched	29
+hí-ch	hitched	29
 hiu-mā-ní-s-tek	humanistic	29
 hā-lé	hurray	29
 ai-khā-ná-klī-fì	iconography	29
@@ -26018,10 +26018,10 @@ a̍k	och	29
 ā-lí-chā-ne-tò͘	originator	29
 áu-t-fit-tò͘-s	outfitters	29
 o͘-vō͘-thlú	overthrew	29
-ak-sā-tai-st	oxidized	29
+ak-sā-tai-s	oxidized	29
 phén-hen-tò͘	panhandle	29
 phe-lī-tak-sī-khò͘	paradoxical	29
-phá-cht	parched	29
+phá-ch	parched	29
 phé-sī-ch-oe	passageway	29
 phé-t	pate	29
 phet-tān-lì	patently	29
@@ -26033,7 +26033,7 @@ phú-p	pooped	29
 phó͘-khiā-phain	porcupine	29
 phlái-ts	prides	29
 phlái-mā-sì	primacy	29
-phlāi-ó͘-lī-thai-st	prioritized	29
+phlāi-ó͘-lī-thai-s	prioritized	29
 phlāi-ó͘-lī-thai-jèng	prioritizing	29
 phló͘-p	probed	29
 sái-khō͘-so͘-siò	psychosocial	29
@@ -26047,15 +26047,15 @@ le-fā-lén-tàm-s	referendums	29
 lī-flak-tì-v	refractive	29
 lī-flak-tā-lì	refractory	29
 lī-klet-tā-plì	regrettably	29
-li-īn-tlī-tú-st	reintroduced	29
+li-īn-tlī-tú-s	reintroduced	29
 lī-phlí-v	reprieve	29
 lī-sā-phlái	resupply	29
-lī-só͘-fì-st	resurfaced	29
+lī-só͘-fì-s	resurfaced	29
 lī-thlak-siùⁿ	retraction	29
 lái-jò͘	riser	29
 lak-khì-s	ruckus	29
 sā-lá-mì	salami	29
-sén-tui-cht	sandwiched	29
+sén-tui-ch	sandwiched	29
 s-kó͘-ps	scopes	29
 s-klí-ch	screech	29
 s-kli̍p-s	scripps	29
@@ -26136,7 +26136,7 @@ pet-tā-lèng	battering	29
 pé-ō͘-chàn-s	belgians	29
 pím-pò͘	bimbo	29
 plak-me-ot	blackmailed	29
-plé-st	blazed	29
+plé-s	blazed	29
 pló͘-cha̍p-s	blowjobs	29
 pó͘-tò͘-s	boarders	29
 páng-ko͘	bongo	29
@@ -26174,7 +26174,7 @@ té-sì-s	dashes	29
 té-tli-bèng	daydreaming	29
 tí-sān-lì	decently	29
 tī-sen-tlī-lī-jé-siùⁿ	decentralization	29
-ti-khām-phó͘-st	decomposed	29
+ti-khām-phó͘-s	decomposed	29
 tī-khó͘-lìm	decorum	29
 té-ft	deft	29
 tī-thé-st	detest	29
@@ -26358,7 +26358,7 @@ sái-èng	sighing	29
 sla̍k	slog	29
 s-ma̍t	smut	29
 só͘-s	soars	29
-só͘-siā-lai-st	socialized	29
+só͘-siā-lai-s	socialized	29
 sa̍p	sop	29
 s-pái-lī-lèng	spiraling	29
 s-plái-s	splice	29
@@ -26383,14 +26383,14 @@ thó͘-phe-s	topaz	29
 thlek-s-tò͘	trickster	29
 thléng-khit-s	trinkets	29
 thlip-phò͘-s	triples	29
-thó͘-pō͘-chha-cht	turbocharged	29
+thó͘-pō͘-chha-ch	turbocharged	29
 thó͘-mā-le̍k	turmeric	29
-ān-chhé-lìn-cht	unchallenged	29
+ān-chhé-lìn-ch	unchallenged	29
 an-tā-lé-s-tī-me-tèng	underestimating	29
 ān-tlé-s	undress	29
 ān-ín-tlī-s-tèng	uninteresting	29
 ān-lé-vā-lèng	unraveling	29
-vén-tā-lai-st	vandalized	29
+vén-tā-lai-s	vandalized	29
 ve-nā-lé-siùⁿ	veneration	29
 vi-chā-lén-tì-s	vigilantes	29
 ví-s-tì-s	vistas	29
@@ -26512,7 +26512,7 @@ in-fó͘-tò͘	infertile	29
 in-flak-siàn-s	infractions	29
 in-chek-tò͘	injector	29
 in-sá-ō͘-vàn	insolvent	29
-in-thó͘-nā-lai-st	internalized	29
+in-thó͘-nā-lai-s	internalized	29
 i-lek-kiā-lō͘-lì	irregularly	29
 it-tā-le-tì-v	iterative	29
 cha̍t	jot	29
@@ -26539,7 +26539,7 @@ má-nā-lo̍k-s	monologues	29
 mó͘-tèng	moulding	29
 mo͘-tī-vé-lī-it	multivariate	29
 né-tò͘	nadir	29
-nú-tlī-lai-st	neutralized	29
+nú-tlī-lai-s	neutralized	29
 nó͘-t-phe̍t	notepad	29
 nū-mé-lī-khlì	numerically	29
 nat-khlak-khò͘	nutcracker	29
@@ -26561,7 +26561,7 @@ phlak-khèng	plucking	29
 phā-lú-t	pollute	29
 phlī-sí-t	precede	29
 phlī-khó͘-sì-s	precocious	29
-phli-khān-sí-vt	preconceived	29
+phli-khān-sí-v	preconceived	29
 phlī-tek-tò͘-s	predictors	29
 phlī-jám-chā-ùi-s	presumptuous	29
 phla-pā-pī-lí-s-tek	probabilistic	29
@@ -26579,7 +26579,7 @@ le-vī-ó͘-lì	ravioli	29
 lī-é-chàn-s	reagents	29
 lī-páun-tit	rebounded	29
 lī-tán	redone	29
-le-vā-lú-siā-nai-st	revolutionized	29
+le-vā-lú-siā-nai-s	revolutionized	29
 lek-khàn-s	ricans	29
 ló͘-v	rove	29
 sé-ō͘-vò͘	salvo	29
@@ -26592,7 +26592,7 @@ si-lā-oe̍t-s	silhouettes	29
 sí-mā-lèng	simmering	29
 sit-khàm-s	sitcoms	29
 s-mí-s	smears	29
-s-mú-st	smoothed	29
+s-mú-s	smoothed	29
 só͘-fì-s	sofas	29
 s-pé-chhu-là	spatula	29
 s-plái-sèng	splicing	29
@@ -26609,7 +26609,7 @@ sā-s-pén-s	suspends	29
 thap-phì-s	tapas	29
 thé-nā-bàn	tenement	29
 thet-tā-nì-s	tetanus	29
-thé-cht	thatched	29
+thé-ch	thatched	29
 thán	thon	29
 thlí-f-tì	thrifty	29
 thlām-pó͘-sì-s	thrombosis	29
@@ -26622,7 +26622,7 @@ thlái-au-t	tryout	29
 ān-plái-tò͘-t	unbridled	29
 an-tō͘-sí	undersea	29
 ān-fí-ō͘-tot	unfiltered	29
-an-ā-phó͘-st	unopposed	29
+an-ā-phó͘-s	unopposed	29
 vē-khé-siā-lèng	vacationing	29
 vém	vamp	29
 vé-sò͘-s	vassals	29
@@ -26826,7 +26826,7 @@ sláng	slung	28
 s-mé-ō͘-tò͘	smelter	28
 s-mú-s-nì-s	smoothness	28
 s-má-lò͘	smother	28
-s-ní-ft	sniffed	28
+s-ní-f	sniffed	28
 s-nó͘-tit	snorted	28
 s-pá-khì	sparky	28
 s-pan-tā-ní-ā-tì	spontaneity	28
@@ -26840,12 +26840,12 @@ s-tá-lēng-lì	stunningly	28
 só͘-lì	surly	28
 sú-chò͘-s	sutures	28
 súi-tā-nò͘-s	sweeteners	28
-sím-pā-lai-st	symbolized	28
+sím-pā-lai-s	symbolized	28
 thá-nì-s	tarnish	28
 thé-s-bàn	tasman	28
 the̍k	tek	28
 thó͘-mò͘	thermo	28
-thlé-st	thrashed	28
+thlé-s	thrashed	28
 lai-sé-ò-f	thyself	28
 thó͘-siùⁿ	torsion	28
 thá-s	tosh	28
@@ -26866,8 +26866,8 @@ an-tē-mā-khlet-tek	undemocratic	28
 an-īn-vái-tit	uninvited	28
 ān-lí-sèng	unleashing	28
 ā-nó͘-vèng	unnerving	28
-ān-phá-nì-st	unpunished	28
-ān-lek-khe̍k-nai-st	unrecognized	28
+ān-phá-nì-s	unpunished	28
+ān-lek-khe̍k-nai-s	unrecognized	28
 ān-thé-s-tit	untested	28
 ap-phèng	upping	28
 ia-lí-thlì	urethra	28
@@ -26971,7 +26971,7 @@ flá-phèng	flopping	28
 fú-t-s-ta-s	foodstuffs	28
 fō͘-kó͘	forego	28
 fō͘-thó͘-t	foretold	28
-fó͘-mā-lai-st	formalized	28
+fó͘-mā-lai-s	formalized	28
 fo͘-tā-fā-khé-siùⁿ	fortification	28
 fó͘-tlī-sì-s	fortresses	28
 flé-klīn-sì-s	fragrances	28
@@ -27070,7 +27070,7 @@ phlái-vit-s	privates	28
 phlō͘-ché-nī-tò͘	progenitor	28
 phlī-thek-siā-nì-st	protectionist	28
 phlái-s	pryce	28
-phó͘-st	pulsed	28
+phó͘-s	pulsed	28
 phō͘-phó͘-tèng	purporting	28
 khóa	qua	28
 khoan-tī-fā-khé-siùⁿ	quantification	28
@@ -27228,13 +27228,13 @@ fén	fen	28
 fit-tā-lò͘	fiddler	28
 flak-kèng	flagging	28
 fó͘	foal	28
-fō͘-khló͘-st	foreclosed	28
+fō͘-khló͘-s	foreclosed	28
 fō͘-lón	forlorn	28
 flak-bān-the-lì	fragmentary	28
 ke̍p	gab	28
 ké-thoe-s	gateways	28
 kó͘-tì	gaudy	28
-ké-st	gazed	28
+ké-s	gazed	28
 kó͘-lì	girlie	28
 ká-pò͘	gobble	28
 kat-s-pì-t	godspeed	28
@@ -27284,10 +27284,10 @@ lá-khlìn	laughlin	28
 lai-sān-sí-s	licensees	28
 ló͘-fò͘-s	loafers	28
 lím-fā-sai-ts	lymphocytes	28
-lín-cht	lynched	28
+lín-ch	lynched	28
 mā-nip-phiā-lé-siàn-s	manipulations	28
 má-chā-lìn	margarine	28
-mé-st	massed	28
+mé-s	massed	28
 mó͘-t	mauled	28
 mé-flau-ò͘	mayflower	28
 mí-ks	meeks	28
@@ -27304,7 +27304,7 @@ nú-tlī-ò-s	neutrals	28
 nú-s-nai-t	newsnight	28
 nái-nò͘-s	niners	28
 nó͘-mō͘-sì	normalcy	28
-ná-lì-st	nourished	28
+ná-lì-s	nourished	28
 ná-lī-sèng	nourishing	28
 ō͘-pí-chū-oe-lì-s	obituaries	28
 o͘-siā-nā-klé-fek	oceanographic	28
@@ -27328,7 +27328,7 @@ phó͘-tā-pò͘	potable	28
 pháu-t	pout	28
 phlí-se̍p-s	precepts	28
 phlit-tá-mā-lān-li	predominately	28
-phlái-vā-thai-st	privatized	28
+phlái-vā-thai-s	privatized	28
 phá-fèng	puffing	28
 pháng-k-chū-ò͘	punctual	28
 phá-nī-sì-s	punishes	28
@@ -27421,7 +27421,7 @@ e-ō͘-fé-ō͘-fà	alfalfa	28
 ēm-fet-tā-bin-s	amphetamines	28
 ā-phé-lìn	appellant	28
 á-khī-thai-ps	archetypes	28
-a̍k-st	axed	28
+a̍k-s	axed	28
 pak-ke̍t	baguette	28
 pá-pò͘-s	barbers	28
 páun-tì-s	bounties	28
@@ -27464,7 +27464,7 @@ tí-é-f-tap-pā-liú	dfw	28
 te̍k-s	diggs	28
 tín-chì	dingy	28
 ti-s-ā-phí-līn-sì-s	disappearances	28
-tī-s-īn-ké-cht	disengaged	28
+tī-s-īn-ké-ch	disengaged	28
 ti-sī-lú-jiān-bàn	disillusionment	28
 tī-s-pé-chèng	dispatching	28
 tó͘-f	dolph	28
@@ -27566,7 +27566,7 @@ phí-s-mi-ò͘	piecemeal	28
 phí-klit	piglet	28
 phlé-me-t	playmate	28
 phō͘-et-tek-s	poetics	28
-phā-lit-tī-sai-st	politicized	28
+phā-lit-tī-sai-s	politicized	28
 phli-tī-s-pā-jí-siùⁿ	predisposition	28
 phlī-flán-tò͘	prefrontal	28
 phlī-jó͘-vā-tì-s	preservatives	28
@@ -27612,21 +27612,21 @@ s-tí-fò͘	stiffer	28
 sap-the̍k-st	subtext	28
 sú-mà	summa	28
 sán-flau-ò͘-s	sunflowers	28
-su-phō͘-chhá-cht	supercharged	28
+su-phō͘-chhá-ch	supercharged	28
 siú-lī-tì	surety	28
 soet-phen-s	sweatpants	28
 súi-t-ha̍t-s	sweethearts	28
 sin-thak-tek	syntactic	28
 thó͘-khì	talkie	28
 tháng	thang	28
-thí-ā-lai-st	theorized	28
+thí-ā-lai-s	theorized	28
 thlá-s	thrusts	28
 tho͘-the-lā-thé-liā-ni-jàm	totalitarianism	28
 thlí-tā-sì-s	treatises	28
 an-ā-sú-bèng	unassuming	28
 an-tō͘-sé-khlī-the-lì	undersecretary	28
 an-īn-thé-lā-chā-pò͘	unintelligible	28
-ān-ó͘-kā-nai-st	unorganized	28
+ān-ó͘-kā-nai-s	unorganized	28
 a̍p-hó͘-ts	upholds	28
 iú-óe-sém-sí	usmc	28
 vé-tì	verdi	28
@@ -27706,8 +27706,8 @@ kho͘-ní-ò͘	corneal	28
 khō͘-ne̍t	cornet	28
 khlé-bèng	cramming	28
 khló͘-lò͘	crawler	28
-khlú-st	cruised	28
-khá-ft	cuffed	28
+khlú-s	cruised	28
+khá-f	cuffed	28
 sí-nek	cynic	28
 tí-bàn	daemon	28
 tém-phàn	dampen	28
@@ -27782,7 +27782,7 @@ chú-ōa-lò͘	jeweler	28
 chám-pò͘	jumble	28
 khé-phí-ém-chí	kpmg	28
 lé-pò͘-s	labors	28
-lé-cht	latched	28
+lé-ch	latched	28
 let-tā-mò͘	latimer	28
 léng-thàn	lengthen	28
 lí-nī-ī-chì-s	lineages	28
@@ -27829,7 +27829,7 @@ phláng-khit	plunkett	28
 phó͘--m̄-phī-ò͘	pompeo	28
 phán	pon	28
 phá-the-s	potash	28
-phli-tī-s-pó͘-st	predisposed	28
+phli-tī-s-pó͘-s	predisposed	28
 phlī-jén-tā-pò͘	presentable	28
 phlō͘-sé-siàn-s	processions	28
 phlī-láun-s-bàn-s	pronouncements	28
@@ -27870,7 +27870,7 @@ sín-thā-sai-jò͘	synthesizer	28
 thē-pú-s	taboos	28
 thé-lā-khàm-s	telecoms	28
 thém-phò͘-s	tempers	28
-thé-lī-lai-st	terrorized	28
+thé-lī-lai-s	terrorized	28
 thé-lī-lai-jèng	terrorizing	28
 thā-pet-tàn-s	tibetans	28
 thó͘-ne-ò-s	toenails	28
@@ -27882,14 +27882,14 @@ thlāi-fek-tà	trifecta	28
 thóa	trois	28
 thlám	trumped	28
 thúing-khā-lèng	twinkling	28
-an-tō͘-só͘-vt	underserved	28
+an-tō͘-só͘-v	underserved	28
 án-tō͘-thon-s	undertones	28
 ān-fé-nì-s	unfairness	28
 ān-úi-ō͘-tì	unwieldy	28
 iá-lī-ne-t	urinate	28
 iā-lá-lā-chì	urology	28
 vó͘-tā-plī-ò͘	vertebral	28
-ve̍k-st	vexed	28
+ve̍k-s	vexed	28
 vái-plè-ts	vibrates	28
 vī-é-ni-s	viennese	28
 vīn-ie̍t-s	vignettes	28
@@ -27900,7 +27900,7 @@ vó͘-it-s	voids	28
 oa̍k	whacked	28
 úi-s-pā-lo͘	whisperer	28
 oái-thoa-s	whitewash	28
-oái-thoa-st	whitewashed	28
+oái-thoa-s	whitewashed	28
 úi-ts	widths	28
 úing-s-pen	wingspan	28
 úin-tàn	winton	28
@@ -28025,15 +28025,15 @@ hó͘-pī-sai-t	herbicide	28
 hó͘--m̄-me-khò͘	homemaker	28
 hat-to̍k	hotdog	28
 ha̍t-s	hots	28
-hán-cht	hunched	28
+hán-ch	hunched	28
 hāi-í-nà	hyena	28
-hip-nā-thai-st	hypnotized	28
+hip-nā-thai-s	hypnotized	28
 ek-nái-tèng	igniting	28
 i-lú-mā-ne-ts	illuminates	28
 i-mā-chhú-lī-tì	immaturity	28
 im-phí-tèng	impeding	28
 im-phó͘-s-tò͘	impostor	28
-ín-sen-st	incensed	28
+ín-sen-s	incensed	28
 in-khlé-bàn	inclement	28
 ín-fā-len-sì-s	inferences	28
 in-ché-s-tèng	ingesting	28
@@ -28053,7 +28053,7 @@ lúm	loomed	28
 lá-v-cho͘-ì	lovejoy	28
 lá-s-tì	lusty	28
 met-tā-lèng	maddening	28
-mē-ō͘-ná-lì-st	malnourished	28
+mē-ō͘-ná-lì-s	malnourished	28
 mé-nà	manna	28
 mā-sá-jèng	massaging	28
 mā-thi-lī-é-ò͘	materiel	28
@@ -28169,10 +28169,10 @@ thlé-sā-pò͘	traceable	28
 thlái-t	trite	28
 thlái-au-ts	tryouts	28
 thá-s	tusks	28
-an-té-mì-cht	undamaged	28
+an-té-mì-ch	undamaged	28
 ān-pha̍k	unpacked	28
 iá-lī-ne-tèng	urinating	28
-ví-s-ōa-lai-st	visualized	28
+ví-s-ōa-lai-s	visualized	28
 vái-tà	vitae	28
 vó͘-khā-lì	vocally	28
 óa-ti	wadi	28
@@ -28269,7 +28269,7 @@ tū-oe̍t-s	duets	28
 é-miā-le-tit	emulated	28
 é-miā-le-tèng	emulating	28
 ēn-tó͘-fìn-s	endorphins	28
-īn-kló͘-st	engrossed	28
+īn-kló͘-s	engrossed	28
 ēn-thoáin	entwined	28
 ī-vak-khiā-óe-siàn-s	evacuations	28
 iú	ewe	28
@@ -28388,7 +28388,7 @@ phlī-phé-lèng	propelling	28
 phlī-phlái-ā-tì	propriety	28
 phlī-ví-jiā-nā-lì	provisionally	28
 let-tò͘-s	rattles	28
-lé-st	razed	28
+lé-s	razed	28
 lī-sái-tò͘-s	recitals	28
 li-khān-s-tlak-tèng	reconstructing	28
 lī-chu-vā-né-siùⁿ	rejuvenation	28
@@ -28454,8 +28454,8 @@ iú-mé-s	umass	28
 an-ā-pha-lā-chet-tek	unapologetic	28
 ān-khlé-sī-fai-t	unclassified	28
 an-khú	uncool	28
-ān-lá-vt	unloved	28
-ān-mé-kt	unmasked	28
+ān-lá-v	unloved	28
+ān-mé-k	unmasked	28
 ān-sái-t-lì	unsightly	28
 ap-the̍k	uptick	28
 ó͘-chiùⁿ	urchin	28
@@ -28484,7 +28484,7 @@ e-fō͘-mé-siàn-s	affirmations	28
 ā-lat-bàn-s	allotments	28
 é-niā-lò͘	annular	28
 ep-phā-thai-jò͘-s	appetizers	28
-ā-phlé-st	appraised	28
+ā-phlé-s	appraised	28
 ā-phlí-siā-pò͘	appreciable	28
 ā-só͘-siā-thi-v	associative	28
 ā-siú-li̍t-lì	assuredly	28
@@ -28499,7 +28499,7 @@ pó͘-siam	beauchamp	28
 pé-nā-fī-tèng	benefitting	28
 pā-né-vā-làn-s	benevolence	28
 pet-tā-lèng	bettering	28
-pī-úi-cht	bewitched	28
+pī-úi-ch	bewitched	28
 pí-ò͘	bil	28
 plé-jì-s	blazes	28
 plím	blimp	28
@@ -28628,7 +28628,7 @@ mō͘-sí	merci	28
 mí-lā-tā-li-jàm	militarism	28
 mí-lā-mi-tò͘-s	millimetres	28
 mī-s-fó͘-chàn-s	misfortunes	28
-mī-s-mé-cht	mismatched	28
+mī-s-mé-ch	mismatched	28
 mí-sì-s	missus	28
 mó͘-ep	moab	28
 má-tō͘-nai-jèng	modernizing	28
@@ -28723,7 +28723,7 @@ thó͘-tā-sì-s	tortoises	28
 thlen-s-ché-nek	transgenic	28
 thlí-mò͘	trimmer	28
 an-tō͘-s-ko̍t	underscored	28
-ān-tái-a̍k-nò͘-st	undiagnosed	28
+ān-tái-a̍k-nò͘-s	undiagnosed	28
 ā-ní-s	unease	28
 iu-nī-ví-jiùⁿ	univision	28
 an-lī-khoái-tit	unrequited	28
@@ -28779,7 +28779,7 @@ pá-lō͘-èng-s	borrowings	28
 páun-sò͘-s	bouncers	28
 pú-ùi-s	buoys	28
 khé-tì	cady	28
-khé-mā-fla-st	camouflaged	28
+khé-mā-fla-s	camouflaged	28
 khā-thí-jiùⁿ	cartesian	28
 khet-tā-lo̍k	catalogued	28
 khā-thé-s-tlī-fì-s	catastrophes	28
@@ -28876,12 +28876,12 @@ ma̍k-ní-fā-sān-lì	magnificently	28
 mak-nā-fai	magnify	28
 ma̍k-s	marques	28
 met-tā-to͘	matador	28
-ma̍k-st	maxed	28
+ma̍k-s	maxed	28
 mek-kā-thlan	megatron	28
 bén-thò͘	menthol	28
 mā-thá-tī-khā-lì	methodically	28
 mái-tā-lì	mightily	28
-mī-s-chá-cht	misjudged	28
+mī-s-chá-ch	misjudged	28
 má-nā-thon	monotone	28
 bān-s-tlá-sā-tì	monstrosity	28
 bón-s	mourns	28
@@ -28904,7 +28904,7 @@ a-phō͘-thú-nì-st	opportunist	28
 o͘-nā-bēn-thé-siùⁿ	ornamentation	28
 ó͘-vō͘-kho͘-t	overcoat	28
 ó͘-vō͘-lī-ak-siùⁿ	overreaction	28
-o͘-vō͘-iú-st	overused	28
+o͘-vō͘-iú-s	overused	28
 phé	pah	28
 phéⁿ-khi-lò͘	painkiller	28
 phén-jì	pansy	28
@@ -28915,8 +28915,8 @@ phet-tò͘	patter	28
 phí-lì-ch	peerage	28
 phí-s	peirce	28
 phō͘-mí-sì-v	permissive	28
-flé-st	phrased	28
-phí-st	pieced	28
+flé-s	phrased	28
+phí-s	pieced	28
 phit-bàn	pittman	28
 phlé-khè-t	placate	28
 phláu-t	ploughed	28
@@ -28927,7 +28927,7 @@ phlé-èng	preying	28
 phiú-lī-fai-èng	purifying	28
 phiú-lī-tàn-s	puritans	28
 khoa̍t-s	quads	28
-let-tī-khā-lai-st	radicalized	28
+let-tī-khā-lai-s	radicalized	28
 lém-pha̍t	rampart	28
 lí-p	reaped	28
 lí-sē-sì-s	recesses	28
@@ -28947,7 +28947,7 @@ léng-sai-t	ringside	28
 lí-vō͘-pang-k	riverbank	28
 la̍k	rog	28
 ló͘-lìn	ronin	28
-lú-ft	roofed	28
+lú-f	roofed	28
 láu-sì	rousey	28
 sé-s	safes	28
 s-káun-tlī-ò͘	scoundrel	28
@@ -29048,7 +29048,7 @@ plái-t-klum	bridegroom	28
 pú-ok	bulwark	28
 khén-ti̍t-lì	candidly	28
 khā-phé-là	cappella	28
-khep-sai-st	capsized	28
+khep-sai-s	capsized	28
 chhén	chien	28
 khān-sí-li-ā-tho͘-lì	conciliatory	28
 khán-tān-se-t	condensate	28
@@ -29056,7 +29056,7 @@ khán-tā-bàn-s	condiments	28
 khān-fá-lèng	conferring	28
 khān-ví-lèng	convening	28
 kho͘-lī-s-pán-tēng-lì	correspondingly	28
-khláu-cht	crouched	28
+khláu-ch	crouched	28
 khlái-pé-pì	crybaby	28
 kho͘-phā-pí-lī-tì	culpability	28
 tī-flek-tèng	deflecting	28
@@ -29068,7 +29068,7 @@ tāi-klé-s	digress	28
 ti-s-ā-phó͘-ìn-s	disappoints	28
 tí-s-kì-s	discus	28
 tī-s-téng-k-tī-v-lì	distinctively	28
-tāi-vó͘-cht	diverged	28
+tāi-vó͘-ch	diverged	28
 tlái-ò͘-s	dryers	28
 ī-lé-pli̍t-lì	elaborately	28
 é-lā-ve-ts	elevates	28
@@ -29087,7 +29087,7 @@ fā-sa̍t-s	facades	28
 fé-lèng	felling	28
 fé-s-tò͘	fester	28
 fiú-tèng	feuding	28
-fle̍k-st	flexed	28
+fle̍k-s	flexed	28
 flái-ui-ò͘	flywheel	28
 fó͘--m̄-s	foams	28
 fó͘-kón	foregone	28
@@ -29156,7 +29156,7 @@ ma-lī-tó͘-na	maradona	28
 mé-lī-khe-s	marrakech	28
 me̍k-flái	mcfly	28
 mā-khín-jì	mckinsey	28
-mé-s-mā-lai-st	mesmerized	28
+mé-s-mā-lai-s	mesmerized	28
 mí-ch	midge	28
 mí-ok-t	milked	28
 mí-s-fi̍t	misfit	28
@@ -29169,7 +29169,7 @@ miú-khì-s	mucous	28
 mo͘-há-làn	mulholland	28
 mó͘-mā-lèng	murmuring	28
 mái-ò͘	myer	28
-né-siā-nā-lai-st	nationalized	28
+né-siā-nā-lai-s	nationalized	28
 nū-thlí-nò͘-s	neutrinos	28
 ni̍p-s	nips	28
 at-po͘	oddball	28
@@ -29296,7 +29296,7 @@ plat-tì-t	bloodied	28
 pón-lì-s	boneless	28
 po͘-lī-é-lì-s	borealis	28
 pléⁿ-lì-s	brainless	28
-plí-cht	bridged	28
+plí-ch	bridged	28
 plái-tā-lèng	brightening	28
 plí-sò͘	bristle	28
 pó͘-k-he̍t	bulkhead	28
@@ -29317,7 +29317,7 @@ siep-phā-lon	chaperone	28
 khló͘-lī-fī-ò͘	chlorophyll	28
 khló͘-ī-s-tò͘	cloister	28
 khló͘-s	clothe	28
-khlá-cht	clutched	28
+khlá-ch	clutched	28
 khá-khlī-ò͘	cochlear	28
 khām-phlé-làn-s	complainants	28
 khan-khá-mā-tàn	concomitant	28
@@ -29346,7 +29346,7 @@ tím	dimmed	28
 téng-kò͘	dingo	28
 ti-s-ā-fek-tit	disaffected	28
 tī-s-há-tàn	disheartened	28
-ti-s-pā-jé-st	dispossessed	28
+ti-s-pā-jé-s	dispossessed	28
 tāi-sek-tèng	dissecting	28
 tā-mí-liàn-s	dominions	28
 tlím-len	dreamland	28
@@ -29354,7 +29354,7 @@ tám-fāun-tit	dumbfounded	28
 i-kā-thí-s-tī-khò͘	egotistical	28
 é-mā-lit	emirate	28
 ēn-khlá-s-tit	encrusted	28
-īn-thái-st	enticed	28
+īn-thái-s	enticed	28
 é-lī-tai-t	erudite	28
 é-s-chū-oe-lì-s	estuaries	28
 féⁿ-tì-st	faintest	28
@@ -29395,7 +29395,7 @@ in-tō͘-mí-tī-it-s	intermediates	28
 o̍k	irked	28
 cháng-k-ia̍t	junkyard	28
 chú-lì-s	jurists	28
-chak-s-tā-phó͘-st	juxtaposed	28
+chak-s-tā-phó͘-s	juxtaposed	28
 khé-nò͘-s	kennels	28
 khéng-sip	kingship	28
 lī-chit-tā-mai-s	legitimize	28
@@ -29433,7 +29433,7 @@ ná-jò͘-s	nozzles	28
 nú-khliā-thai-ts	nucleotides	28
 a̍p-s-khiú-lèng	obscuring	28
 ā-khlú-jiùⁿ	occlusion	28
-au-t-lí-vt	outlived	28
+au-t-lí-v	outlived	28
 ó͘-vō͘-to͘-sì-s	overdoses	28
 phe-lī-lí-kò͘	paralegal	28
 phe̍t	pared	28
@@ -29483,7 +29483,7 @@ s-ké-lap	scallop	28
 s-ké-vān-chò͘-s	scavengers	28
 s-kú-me-s-tò͘	schoolmaster	28
 s-kú-ū-o̍k	schoolwork	28
-s-kó͘-ft	scoffed	28
+s-kó͘-f	scoffed	28
 s-kó͘-phèng	scoping	28
 só͘-chò͘-s	searchers	28
 sí-t-lèng	seedling	28
@@ -29530,7 +29530,7 @@ thó͘-lèng	twirling	28
 ó͘-tī-mà	ultima	28
 án-tō͘-s-tat-tì	understudy	28
 ān-ká-tit	unguarded	28
-iú-niā-nai-st	unionized	28
+iú-niā-nai-s	unionized	28
 ān-sai-ān-thí-fek	unscientific	28
 vō͘-mí-liàn	vermilion	28
 vé-jī-khò͘-s	vesicles	28
@@ -29597,7 +29597,7 @@ khó͘-tī-ò͘-s	courtiers	27
 khlín-chèng	cringing	27
 khó͘-mī-ne-t	culminate	27
 khai-ā-hó͘-kà	cuyahoga	27
-tī-fé-st	defaced	27
+tī-fé-s	defaced	27
 tēn-tlit-tek	dendritic	27
 tī-phó͘-tèng	deporting	27
 tē-sā-khlé-siùⁿ	desecration	27
@@ -29712,7 +29712,7 @@ phló͘-khlī-é-siùⁿ	procreation	27
 phlī-chek-tì-v	projective	27
 phā-lé-mā-tò͘	pyramidal	27
 khoa̍k-s	quarks	27
-khó͘-st	quashed	27
+khó͘-s	quashed	27
 khúi-lì-t	queried	27
 khúi-vā-lèng	quivering	27
 láin-fo͘-lì-s	rainforests	27
@@ -29722,7 +29722,7 @@ lī-sí-vō͘-si̍p	receivership	27
 le̍t	redd	27
 lí-ta̍k-s	redux	27
 lī-fí-ò-s	refills	27
-lī-phlé-nì-st	replenished	27
+lī-phlé-nì-s	replenished	27
 lī-phlé-nī-s-bàn	replenishment	27
 lí-vā-tit	riveted	27
 lō͘-bén-tek-s	romantics	27
@@ -29749,13 +29749,13 @@ s-tó͘-chì-s	sturgis	27
 su-phā-līn-thén-tàn-s	superintendents	27
 sā-s-pén-tò͘-s	suspenders	27
 é-siú-iú	suu	27
-só͘-vt	swerved	27
+só͘-v	swerved	27
 sín-tī-khe-ts	syndicates	27
 thá-chek	tajik	27
 thé-mò͘	tamer	27
 thón-tit	taunted	27
 thé-vòn-s	taverns	27
-thí-ne-cht	teenaged	27
+thí-ne-ch	teenaged	27
 thā-met-tī-khlì	thematically	27
 thó͘-tèng	toting	27
 thlé-t-ma̍k	trademarked	27
@@ -29810,7 +29810,7 @@ páu	bough	27
 páun-tèng	bounding	27
 pláun	browned	27
 khá-phò͘	capo	27
-khet-tā-lai-st	catalyzed	27
+khet-tā-lai-s	catalyzed	27
 khé-tā-lò͘	caterer	27
 khé	cay	27
 sé-lī-pit	celibate	27
@@ -29834,7 +29834,7 @@ tī-fó͘-tèng	defaulting	27
 tī-thó͘-chàn-s	detergents	27
 tī-ve-la̍p-mé-nā-lì	developmentally	27
 tek-khì	dicky	27
-tī-fiú-st	diffused	27
+tī-fiú-s	diffused	27
 tín	dint	27
 tái-ā-si-s	dioceses	27
 ti-s-ā-klí-ā-pò͘	disagreeable	27
@@ -29947,7 +29947,7 @@ sai-khā-thé-lī-phì-st	psychotherapist	27
 phang-k-chū-óe-lī-tì	punctuality	27
 phá-lèng	purring	27
 lé-sì-s	rashes	27
-lī-pá-ft	rebuffed	27
+lī-pá-f	rebuffed	27
 lī-khú-phā-le-t	recuperate	27
 lī-vó͘-khèng	revoking	27
 lí-chi̍t-lì	rigidly	27
