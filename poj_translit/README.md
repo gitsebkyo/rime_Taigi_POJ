@@ -2,6 +2,24 @@
 
 English version: [README.en.md](README.en.md)（**尚為 v4 內容、未同步，以本中文版為準**）
 
+## 先唸唸看（不想看原理的人，從這裡開始）
+
+不用先學規則。下面是近五年的新詞和各專業的詞，用這套規則轉成白話字，**先照字面唸唸看**。唸得出來、聽起來像原文，就是這套系統要的效果；之後遇到類似的詞，你自己也能推得出來。想知道為什麼這樣寫，再往下看。
+
+| 領域 | 範例（英文 → POJ） |
+|---|---|
+| AI | chatbot **chhet-pat**；deepfake **tí-p-fe-k**；hallucination **hā-lu-sā-né-siùⁿ**；prompt **phlám**；transformer **thlēn-s-fó͘-mò͘** |
+| 醫療 | omicron **ó͘-mā-khlan**；paxlovid **pha̍k-sló͘-vit**；semaglutide **sí-mā-klat-thai-t**；monkeypox **báng-khī-pha̍k-s**；telehealth **thé-lī-he-ò-s** |
+| 加密／科技 | blockchain **plak-chhéⁿ**；stablecoin **s-té-pō͘-kho͘-ìn**；metaverse **mí-tā-vo͘-s** |
+| 社群 | doomscrolling **túm-s-klo͘-lèng**；deplatform **ti-phlet-fo͘--m̄**；influencer **ín-flū-oān-sò͘**；livestream **lái-v-s-tlim**；unfollow **an-fá-lò͘** |
+| 氣候 | greenwashing **klín-oa-sèng**；decarbonization **tī-khā-pā-nāi-jé-siùⁿ**；microplastics **mái-khlo͘-phle-s-tek-s**；rewilding **li-oái-ō͘-tèng**；hydrogen **hái-tlī-chiùⁿ**；biochar **pai-ó͘-chha** |
+| 生物 | mitochondria **mai-tā-khán-tlià**；chromosome **khló͘-mā-so͘--m̄**；photosynthesis **fo͘-tō͘-sín-thā-sì-s**；epigenetic **ep-phā-chā-net-tek**；biodiversity **pai-ō͘-tāi-vó͘-sā-tì** |
+| 醫學 | hypertension **hai-phō͘-thén-siùⁿ**；chemotherapy **khi-mō͘-thé-lī-phì**；antibiotic **en-tī-pāi-á-tek**；immunology **i-miū-ná-lā-chì**；neurotransmitter **nú-lo͘-tlēn-s-mit-tò͘** |
+| 化學 | polyethylene **pha-li-é-thā-lin**；hydrochloric **hái-tlo͘-khlo͘-lek**；formaldehyde **fō͘-mé-ō͘-tā-hai-t**；carbohydrate **kha-pō͘-hái-tle-t**；oxidation **ak-sā-té-siùⁿ** |
+| 物理 | semiconductor **se-mī-khān-tak-tò͘**；superconductor **sú-phō͘-khān-tak-tò͘**；electromagnetic **i-lek-tlō͘-ma̍k-net-tek**；thermodynamics **tho͘-mō͘-tai-né-mek-s**；neutrino **nū-thlí-nò͘** |
+
+> 連字號隔開的單獨子音（如 tests → thé-s-t-s）是只念子音、不加母音；要不要合併連字號由使用者自己決定。
+
 本文件記錄英文、日文新詞與專業詞如何轉成 POJ，**重點放在每一個決定是怎麼來的**：台語沒有的發音怎麼處理、不同的音寫成同一個字怎麼辨別、同一個 IPA 為什麼有時寫法不同。目前版本是 **v6**（2026-12-17）。規則是一版一版疊加上來的，**只保留 v6**；v4 到 v6 的演進過程寫在下面「版本演進」，更早的版本請看 git 歷史。
 
 規則全部在 JSON 裡，由 `poj_translit.py` 執行，同一個詞不論誰來轉結果都一樣：
