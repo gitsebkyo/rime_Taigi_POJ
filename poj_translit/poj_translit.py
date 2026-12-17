@@ -853,6 +853,18 @@ class English:
                                  ''.join(c['p'] for c in s['coda']) for s in S)
         return C.geminate(res)
 
+    def ization(self, w):
+        """後綴 -ization／-isation（2026-12-17，使用者同意）：查 stem+ize 的 CMU 讀音，
+        把尾端 AY? Z 換成 AY0 Z EY1 SH AH0 N（與 decarbonization 同型）。"""
+        m = re.fullmatch(r'(.{3,})(?:ization|isation)', w)
+        if not m: return None
+        for suf in ('ize', 'ise'):
+            q = self.lookup(m.group(1) + suf)
+            if q:
+                if len(q) >= 3 and q[-1] == 'Z' and q[-2][:2] == 'AY':
+                    return q[:-2] + ['AY0', 'Z', 'EY1', 'SH', 'AH0', 'N']
+        return None
+
     @staticmethod
     def strip_ed(w, ph):
         """v6.1（2026-12-17，使用者）：-ed 結尾的詞，詞尾的過去式／定語 t、d 不讀進來，詞幹照原形處理
@@ -889,6 +901,8 @@ class English:
                     if e:
                         words.append(self.word_ipa(e, auto=False)); ipas.append(self.last_ipa); continue
                     p = self.lookup(w.lower())
+                if not p:
+                    p = self.ization(w.lower())
                 if not p:
                     raise ValueError('CMU 辭典查不到，也拆不成已知的字：' + w + '（請用 --ipa 給音標）')
                 self._spell = w.lower(); self._alts = self.cmu().get(w.lower(), []); i = self.arpa_to_ipa(self.strip_ed(w.lower(), p)); self._spell = ''; self._alts = []; words.append(self.word_ipa(i, auto=True)); ipas.append(self.last_ipa)
