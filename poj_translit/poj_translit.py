@@ -172,7 +172,7 @@ class Core:
                 l = self.onset(c)[0]
             if l and (not out or out[-1] != l):
                 out.append(l)
-        return ''.join(out[-2:])
+        return out      # v6.3：每個裸子音單獨一個位置，用連字號隔開（-s-t-s），不再限制兩個
 
     def map_syllable(self, s, tight=None, geminate_next=None, bare=False, o_m=False):
         """一個 IPA 音節 → [(POJ 音節, 'main'/'ep'/'bare')]"""
@@ -189,7 +189,7 @@ class Core:
             onset, g2 = self.onset(on[-1]); extra = on[:-1]
             if g2: glide = g2
         if bare and extra:
-            out.append((self.bare(extra), 'bare'))
+            out.extend((l, 'bare') for l in self.bare(extra))
         else:
             for c in extra:
                 out.append((self.epenthetic(c), 'ep'))
@@ -283,14 +283,17 @@ class Core:
         if bare:
             fric = set(R['epenthesis']['audible'])
             if rest:
-                idx = max((i for i, c in enumerate(rest) if c in fric), default=0)
+                # 從第一個擦音開始全留（lives v-s、tests s-t-s、asks s-k-s）；擦音前不除阻的塞音／鼻音不寫（friends d）。ng + k 的 k 要留（thanks k-s）
+                idx = min((i for i, c in enumerate(rest) if c in fric), default=0)
+                if ocoda == 'ng' and rest[:1] == ['k']:
+                    idx = 0
                 rest = rest[idx:]
             if any(c in R['coda_vocalize'] for c in rest):      # 少數 r+暗 l（gnarled）走舊規則
                 out.append((self.extra_syllable(rest, vowel=R['epenthesis']['after_dark_l']), 'ep')); rest = []
             if pend or rest:
-                out.append((self.bare(rest, pre=[pend] if pend else []), 'bare'))
+                out.extend((l, 'bare') for l in self.bare(rest, pre=[pend] if pend else []))
             if rest_o:
-                out.append((self.bare(rest_o), 'bare'))
+                out.extend((l, 'bare') for l in self.bare(rest_o))
             return out
         if rest:
             out.append((self.extra_syllable(rest), 'ep'))
