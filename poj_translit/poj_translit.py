@@ -23,7 +23,7 @@ def checked(base):
 # ================================================================ 共用核心
 class Core:
     def __init__(self):
-        self.R = load('ipa_to_poj_core_v4.json')
+        self.R = load('ipa_to_poj_core_v6.json')
         self.legal = set(self.R['legal_finals'])
         self.legal_poj = set(self.legal)          # 傳統 POJ 的韻
         self.ov = {}
@@ -244,7 +244,7 @@ class Core:
         else:
             v = self.add_glide(glide, base_v)
         # 母音＋韻尾的特別對應（照 IPA 母音選最接近的合法韻：ɪ+塞音 → ek…）
-        had_coda = bool(coda)
+        had_coda = bool(coda); ocoda = coda
         pend = ''          # 長母音接塞音：塞音獨立成純子音音節（sheep sī-p）
         ov = R['vowel_coda_overrides'].get(s['nuc'][0]['p']) if len(s['nuc']) == 1 and not tails else None
         ipav0 = s['nuc'][0]['p']
@@ -257,6 +257,8 @@ class Core:
             elif glide == 'w' and tense:
                 b = ov[coda]
                 v, coda = ('u' + b if b.startswith('i') else self.add_glide('w', b)), ''
+        if s.get('syllabic') == 'n':
+            out.append((onset + 'n', 'bare')); return out      # 成音節 n：裸子音（button pa̍t-n），不補母音、不標調
         if s.get('syllabic'):
             v, coda = s['syllabic'], ''
         if tails:
@@ -274,8 +276,10 @@ class Core:
                 if R['denasalize_on'] and onset in R['denasalize'] and re.search(r'[aeiou].*(m|n|ng)h?$', rime):
                     onset = R['denasalize'][onset]          # 台語 m/n/ng 聲母不接鼻音韻尾：month → bānh
                 out.append((onset + rime, 'main'))
+
         if rest and had_coda and not any(c in R['epenthesis']['audible'] for c in rest):
-            rest = []      # 韻尾後面只剩塞音（bank、act）：英語這些塞音不除阻，併掉
+            # 韻尾後面只剩塞音（act、band、signed）：英語不除阻，併掉。唯一例外：ng + k（think théng-k）——k 是 [ŋ] 的環境，不寫音會變 thíng
+            rest = rest[-1:] if (ocoda == 'ng' and rest[-1:] == ['k']) else []
         if bare:
             fric = set(R['epenthesis']['audible'])
             if rest:
@@ -778,7 +782,9 @@ class English:
         last = S[-1]
         if (len(S) > 1 and last['stress'] == '0' and len(last['nuc']) == 1 and last['nuc'][0]['p'] in self.R['syllabic_nasal']['vowels']
                 and [c['p'] for c in last['coda']] == ['n'] and (last['on'] or not S[-2]['coda'])):   # ruin lū-ńg
-            last['syllabic'] = 'ng'
+            last['syllabic'] = 'n'
+            if not (last['on'] and last['on'][-1]['p'] in self.R['syllabic_nasal']['palatals']):
+                del last['syllabic']       # v6：不是 -tion 就不用成音節 n，照 CMU 的母音＋n 寫（button pa̍t-tan）
             pal = self.R['syllabic_nasal'].get('after_palatal')
             if pal and last['on'] and last['on'][-1]['p'] in self.R['syllabic_nasal']['palatals']:
                 last['syllabic'] = pal      # 顎化音後：-tion [ʃən] → siúⁿ（POJ 的 si 本來就唸 [ɕi]）

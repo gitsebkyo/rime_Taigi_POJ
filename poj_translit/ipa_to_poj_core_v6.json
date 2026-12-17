@@ -409,10 +409,10 @@
  "vowel_coda_overrides": {
   "ɪ": {
    "p": "ip",
-   "t": "ek",
+   "t": "it",
    "k": "ek",
-   "m": "eng",
-   "n": "eng",
+   "m": "im",
+   "n": "in",
    "ng": "eng"
   },
   "æ": {
