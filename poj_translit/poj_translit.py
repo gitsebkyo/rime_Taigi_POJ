@@ -850,14 +850,13 @@ class English:
                                  ''.join(c['p'] for c in s['coda']) for s in S)
         return C.geminate(res)
 
-    def drop_past_t(self, w, syl):
-        """v6.1（2026-12-17，使用者）：-ed 結尾的詞，詞尾純子音音節裡過去式／定語的 t 不寫（asked é-k、changed chhéⁿ-ch）。
-        -st、-ts、-ks、-ps 這類來自詞根或複數、x 的子音群保留。"""
-        if len(w) > 3 and w.endswith('ed') and syl and syl[-1][1] is None:
-            b = syl[-1][0]
-            if len(b) > 1 and b.endswith('t'):
-                syl = list(syl); syl[-1] = (b[:-1], None)
-        return syl
+    @staticmethod
+    def strip_ed(w, ph):
+        """v6.1（2026-12-17，使用者）：-ed 結尾的詞，詞尾的過去式／定語 t、d 不讀進來，詞幹照原形處理
+        （asked → ask 的 é-sk 去掉 t，不是把 ask+t 的子音群擠掉 s）。-ed 前面是母音（visited、need）時 d 是音節的一部分，不動。"""
+        if len(w) > 3 and w.endswith('ed') and len(ph) > 2 and ph[-1] in ('T', 'D') and not ph[-2][-1:].isdigit():
+            return ph[:-1]
+        return ph
 
     def convert(self, text, ipa=False):
         words, ipas = [], []
@@ -879,8 +878,8 @@ class English:
                 if split:
                     sy, ip = [], []
                     for n, part in enumerate(split):
-                        sy += self.word_ipa(self.arpa_to_ipa(part), auto=True, final=n == len(split) - 1); ip.append(self.last_ipa)
-                    words.append(self.drop_past_t(w.lower(), C_geminate(sy))); ipas.append('+'.join(ip)); continue
+                        sy += self.word_ipa(self.arpa_to_ipa(self.strip_ed(w.lower(), part) if n == len(split) - 1 else part), auto=True, final=n == len(split) - 1); ip.append(self.last_ipa)
+                    words.append(C_geminate(sy)); ipas.append('+'.join(ip)); continue
                 p = self.lookup(w.lower(), whole=True)
                 if not p:
                     e = self.wiktionary(w.lower()) or self.espeak(w.lower())
@@ -889,7 +888,7 @@ class English:
                     p = self.lookup(w.lower())
                 if not p:
                     raise ValueError('CMU 辭典查不到，也拆不成已知的字：' + w + '（請用 --ipa 給音標）')
-                self._spell = w.lower(); self._alts = self.cmu().get(w.lower(), []); i = self.arpa_to_ipa(p); self._spell = ''; self._alts = []; words.append(self.drop_past_t(w.lower(), self.word_ipa(i, auto=True))); ipas.append(self.last_ipa)
+                self._spell = w.lower(); self._alts = self.cmu().get(w.lower(), []); i = self.arpa_to_ipa(self.strip_ed(w.lower(), p)); self._spell = ''; self._alts = []; words.append(self.word_ipa(i, auto=True)); ipas.append(self.last_ipa)
         poj, code = self.C.render(words)
         return ' '.join(ipas), poj, code
 
