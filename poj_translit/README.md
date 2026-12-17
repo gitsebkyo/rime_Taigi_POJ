@@ -90,6 +90,7 @@ python3 poj_translit.py ja カメラ          ← 日文
 - **問題**：gas、texts、spring。補母音（gasu）就是日式唸法。
 - **決定（2026-12-05）：純子音音節**。多出來的子音用連字號獨立出來，**不加母音、不標調**（gas → ké-s；spring → s-pléng；sheep → sí-p）。
 - **v6 的寫法（2026-12-17，使用者定案）：每個裸子音單獨一個位置，用連字號隔開，不限制個數，也不把子音擠在一起**（just → chá-s-t、tests → thé-s-t-s、thanks → tháng-k-s、asks → é-s-k-s）。理由：POJ 讀不出 -ngk、-kst 這種組合，一個位置寫一個子音最清楚；詞根本來有的子音也不會被擠掉。**連字號要不要合併（s-t 寫成 st）由使用者自己決定**，我們追求的是發音與系統上的可行性，不規定書寫的合併方式。
+  - **為什麼不補母音（i、o、uh）**（使用者 2026-12-17 補充）：台灣現行的外來語寫法常見 tests → thé-suh-thò-suh 或 thé-sih-thò-suh、thanks → tháng-khu-suh、loves → lá-buh-suh。但要補 i、o 還是 uh，**沒有任何發音上的理由**，只是各人習慣；實務上這些補的母音也常被唸成中央母音（ə），並不是真的唸 i 或 o。補母音還會多出音節、改變英語重音與節奏，所以我們不補，只留下原音有的子音（這也是「不採韓日式補母音」的依據）。
   - 曾經的版本把裸子音限制在兩個子音以內，結果複數與第三人稱詞根的子音被擠掉（tests → thé-s、loves → lá-s，而 test 是 thé-st、love 是 lá-v），v6.3 取消這個限制。
 - **-ed 的 t、d 不寫，詞幹照原形（2026-12-17 合法性檢視後）**：檢視發現舊的兩個以上子音裸子音還有 1,719 個字，其中一批是過去式或定語的 -ed（received → lī-sí-vt、changed → chhéⁿ-cht、asked → é-kt）。使用者決定：**-ed 結尾的詞，詞尾的過去式 t／d 不讀進來，詞幹照原形處理**（received → lī-sí-v、changed → chhéⁿ-ch；asked → é-sk，和 ask 一致）。**原形本來就有的子音不能當成連續尾部子音擠掉**（asked 的 s 是 ask 的 s）。-ed 前面是母音的（visited、need）d 是音節的一部分，不動。可能是轉成形容詞的定語也一併處理。**其他保留**：詞根的 -st（just → chá-s-t）、複數與第三人稱的 -s（states → s-té-t-s）、x 的 -ks（不能刪）、-ps、-sk、-sp，詞根本來有的子音都保留。
 - **相關**：非鼻音韻尾後只剩的塞音不寫（act → a̍k、signed → sáin、band → pén）。曾經試過補 t（signed → sáin-t、act → a̍k-t），**否決**，因為沒有人在過去式刻意唸 -t。唯一例外：**ng + k 補一個 k**（think → théng-k、bank → páng-k），因為 k 是 [ŋ] 的環境，不寫會變 thíng。
