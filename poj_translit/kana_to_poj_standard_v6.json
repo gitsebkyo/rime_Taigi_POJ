@@ -2,8 +2,8 @@
  "meta": {
   "name": "Japanese Kana to POJ via IPA",
   "version": "4.0.0",
-  "description": "Kana -> broad IPA following the Wikipedia Japanese IPA key (Help:IPA/Japanese) -> narrow IPA -> POJ through ipa_to_poj_core_v4.json. Tones come from the Tokyo pitch accent. No loanword custom is copied; the MOE list is used only as an outside comparison.",
-  "core": "ipa_to_poj_core_v4.json"
+  "description": "Kana -> broad IPA following the Wikipedia Japanese IPA key (Help:IPA/Japanese) -> narrow IPA -> POJ through ipa_to_poj_core_v6.json. Tones come from the Tokyo pitch accent. No loanword custom is copied; the MOE list is used only as an outside comparison.",
+  "core": "ipa_to_poj_core_v6.json"
  },
  "changes_from_v3": [
   "v3 mapped kana straight to POJ by habit. v4 goes kana -> IPA -> POJ, so the same IPA phone always gives the same POJ letters as in English.",

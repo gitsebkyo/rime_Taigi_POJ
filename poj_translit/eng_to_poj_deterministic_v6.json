@@ -2,8 +2,8 @@
  "meta": {
   "name": "Deterministic English to POJ via IPA",
   "version": "4.0.0",
-  "description": "English word -> broad IPA (CMU Pronouncing Dictionary; words not in CMU: split into whole CMU words, else Wiktionary IPA, else espeak-ng; or IPA typed in) -> narrow IPA -> syllables -> POJ through ipa_to_poj_core_v4.json. Stress -> tone (default: sandhi-reversed).",
-  "core": "ipa_to_poj_core_v4.json"
+  "description": "English word -> broad IPA (CMU Pronouncing Dictionary; words not in CMU: split into whole CMU words, else Wiktionary IPA, else espeak-ng; or IPA typed in) -> narrow IPA -> syllables -> POJ through ipa_to_poj_core_v6.json. Stress -> tone (default: sandhi-reversed).",
+  "core": "ipa_to_poj_core_v6.json"
  },
  "changes_from_v3": [
   "The phone tables (consonants, vowels) moved to the shared core file, so English and Japanese can no longer drift apart. v3 had two copies (ARPAbet and IPA) that already disagreed: the syllabic 'AH0 L -> ò͘' rule existed only for ARPAbet.",

@@ -378,7 +378,7 @@ def core():
 # ================================================================ 日文
 class Kana:
     def __init__(self):
-        self.R = load('kana_to_poj_standard_v4.json')
+        self.R = load('kana_to_poj_standard_v6.json')
         self.C = core()
         self.table = {ud.normalize('NFC', k): v for k, v in self.R['kana_to_ipa'].items()}
         self.opt = dict(self.R['options'])
@@ -550,7 +550,7 @@ class Kana:
 # ================================================================ 英文
 class English:
     def __init__(self):
-        self.R = load('eng_to_poj_deterministic_v4.json')
+        self.R = load('eng_to_poj_deterministic_v6.json')
         self.C = core()
         self._cmu = None
         self.legal_on = {tuple(x.split()) for x in self.R['legal_onsets']}
