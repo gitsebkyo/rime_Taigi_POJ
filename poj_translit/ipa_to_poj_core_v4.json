@@ -408,7 +408,7 @@
  "code_format": "Rime code as in taigi_poj: letters + tone digit per syllable, o͘ -> oo (kha1 me3 la3).",
  "vowel_coda_overrides": {
   "ɪ": {
-   "p": "ek",
+   "p": "ip",
    "t": "ek",
    "k": "ek",
    "m": "eng",

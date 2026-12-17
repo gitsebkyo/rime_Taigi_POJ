@@ -90,7 +90,9 @@
   "W": "w",
   "Y": "j",
   "Z": "z",
-  "ZH": "ʒ"
+  "ZH": "ʒ",
+  "AX0": "ʌ",
+  "AX": "ʌ"
  },
  "english_diphthongs": [
   "aɪ",
@@ -419,12 +421,10 @@
    "θ",
    "ð",
    "f",
-   "v",
-   "p",
-   "b"
+   "v"
   ],
   "becomes": "ɪ",
-  "note": "Position + stress, not letter mapping: an unstressed schwa in a syllable closed by an obstruent is pronounced [ɪ] (acid [ˈæsɪd] -> é-sek, basket, method mé-thek). Before l, r, m, n and at word end it stays [ə] -> a / o͘ (pizza, lemon, Google kú-kò͘)."
+  "note": "Position + stress, not letter mapping: an unstressed schwa in a syllable closed by an obstruent is pronounced [ɪ] (acid [ˈæsɪd] -> é-sek, basket, method mé-thek). Before l, r, m, n and at word end it stays [ə] -> a / o͘ (pizza, lemon, Google kú-kò͘). v5: p、b 前不弱化成 ɪ（up-、-ap-：ʌp 寫 ap，不寫 ek）。"
  },
  "suffixes": {
   "er": "ER0",
