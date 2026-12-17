@@ -64,6 +64,7 @@ Download: https://rime.im
 | `squirrel.custom.yaml` | 鼠鬚管（macOS）外觀，非必要 |
 
 **注意 Notes**
+
 * 需要支援 Lua 的 Rime（鼠鬚管 1.0 以上、小狼毫 0.15 以上）。舊版的 `rime.lua` 已不需要，請刪掉。
 * 注音反查用的是 `iridium_bpmf`（銥注音）方案與 `iridium_bpmf_ext` 詞庫，本倉庫沒有附；沒有裝的話其他功能照常，只是 `~` 反查不能用。`default.custom.yaml` 的方案清單也列了 `iridium_bpmf`，沒有的話刪掉那一行。
 * `squirrel.custom.yaml` 的字型設為粉圓 (Huninn)，因為蘋方等系統字型沒有 o͘ 的點（U+0358），會顯示成方框。請先到 [justfont/open-huninn-font](https://github.com/justfont/open-huninn-font) 或 Google Fonts 下載安裝粉圓。
@@ -83,6 +84,7 @@ Requires a Lua-enabled Rime build. Bopomofo lookup depends on the `iridium_bpmf`
 
 ### 1. 基本打法
 直接輸入拼音字母，隨後接著 **數字 (1-9)** 定調。
+
 * **範例**：想打「台灣」，輸入 `tai5oan5`。
 * **效果**：編輯區即時顯示 `tâi oân`，候選欄出現對應字供選擇。
 
@@ -119,6 +121,7 @@ Requires a Lua-enabled Rime build. Bopomofo lookup depends on the `iridium_bpmf`
 
 ### 開源致謝與聲明 (Acknowledgements)
 本專案為衍生作品，主架構與功能參考並修改自多個現有 Rime 方案。
+
 * **架構參考**：參考自多位多語種開發者的 Rime 基礎配置，自行編寫而成。
 * **資料來源**：詞庫參考並整合了 PhahTaigi、信望愛台語文資料及多方公開字典。
 * **詞頻與語料**：寫台文 (PhahTaiBun) 詞頻、台灣教會公報白話字文獻 (Taiwanese-Corpus/Khin-hoan_2010_pojbh)、iCorpus 臺華平行新聞語料、ChhoeTaigi 整理的辭典資料（甘字典、台華線頂對照典、教育部臺灣閩南語常用詞辭典）、iTaigi、教育部臺灣閩南語推薦用字。
@@ -127,6 +130,7 @@ Requires a Lua-enabled Rime build. Bopomofo lookup depends on the `iridium_bpmf`
 MIT License 只適用於本倉庫的程式與設定（`.lua`、`.schema.yaml`、`.custom.yaml`）。字典與語料衍生的資料（`.dict.yaml`、`taigi_poj_abbr.txt`）依各來源的授權，其中部分為 CC BY-NC-SA／CC BY-ND，**僅供個人非商業使用**。
 
 This project is a derivative work under the MIT License.
+
 * **Architecture**: Based on various multilingual Rime configurations with significant custom modifications.
 * **Data Sources**: Integrated from FHL Taiwanese data, PhahTaiBun, Taiwan Church News POJ corpus, iCorpus, ChhoeTaigi dictionaries, iTaigi and various public dictionaries.
 * The MIT License covers code and configuration only. Dictionary and corpus-derived data keep their original licenses (some CC BY-NC-SA / CC BY-ND): personal, non-commercial use only.
@@ -165,6 +169,7 @@ This project is a derivative work under the MIT License.
 ## 未來展望 Roadmap
 *還有一些小bug，但rime切分字功能有限，請使用者全拼確保輸入正確。
 *尊重字典，有些詞匯可能是百年前的讀音或用法，不予以修正，有限加入當代用法。(眼睛吃不消)
+
 - [ ] 持續擴充功能性詞典 (Expand functional lexicons).
 - [x] 優化模糊輸入的權重 (Optimize fuzzy input weighting).
 - [ ] 口語語料（目前語料偏書面，日常口語句子的簡拼進步較少）。
